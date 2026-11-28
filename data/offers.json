@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:51:06.087Z",
+  "updatedAt": "2026-11-28T23:12:32.189Z",
   "offers": [
     {
       "id": "58205100450",
@@ -16,18 +16,17 @@
       "hot": true
     },
     {
-      "id": "22494941454",
-      "title": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
-      "price": 44.9,
-      "originalPrice": 59.9,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
-      "url": "https://s.shopee.com.br/W8W8lO2sZ",
+      "id": "58258953900",
+      "title": "Kit 2 Trenas Profissionais 10m Fita Métrica Aço Carbono Alta Precisão, Revestimento Fluorescente com Trava",
+      "price": 38.9,
+      "originalPrice": 117.88,
+      "discountPercent": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mnbb3iu4ya6aeb",
+      "url": "https://s.shopee.com.br/5VXFusExnY",
       "rating": 4.9,
-      "salesCount": 10482,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza",
+      "salesCount": 377,
+      "seller": "ManufaturaPrecisa",
+      "category": "Ferramentas",
       "hot": true
     },
     {
@@ -60,47 +59,19 @@
       "category": "Beleza"
     },
     {
-      "id": "19598142136",
-      "title": "Ollie Protetor Solar em Bastão Com Cor FPS 95",
-      "price": 118.15,
-      "originalPrice": 139,
-      "discountPercent": 15,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9517ntc6nc2e8",
-      "url": "https://s.shopee.com.br/1qdtam5mXK",
-      "rating": 5,
-      "salesCount": 2739,
-      "official": true,
-      "seller": "meuollie",
-      "category": "Beleza"
-    },
-    {
-      "id": "22892800438",
-      "title": "Espelho Decorativo Adnet 40cm Couro Alça Suporte Banheiro Sala Quarto Escritório",
-      "price": 35.9,
-      "originalPrice": 51,
-      "discountPercent": 29.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqhtqt3x8gsi9e",
-      "url": "https://s.shopee.com.br/3LShNNdEvq",
-      "rating": 4.8,
-      "salesCount": 1864,
-      "official": true,
-      "seller": "Abstract Decora",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/1BOCnUenes",
+      "id": "58217669744",
+      "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
+      "price": 18,
+      "originalPrice": 23.98,
+      "discountPercent": 24.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mstl4ht3lqf6a0",
+      "url": "https://s.shopee.com.br/3qOxyWwDRi",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 612,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
+      "salesCount": 998,
+      "seller": "Lunexis",
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "58263021202",
@@ -115,6 +86,21 @@
       "salesCount": 3479,
       "seller": "BRILHO NOVO BR",
       "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "55465012839",
+      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+      "price": 16.88,
+      "originalPrice": 23.87,
+      "discountPercent": 29.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
+      "url": "https://s.shopee.com.br/5VXE9hzXRp",
+      "rating": 4.9,
+      "salesCount": 447,
+      "official": true,
+      "seller": "mypetone",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -143,21 +129,6 @@
       "salesCount": 4057,
       "seller": "TRADENO ECOMERCE",
       "category": "Eletrônicos",
-      "hot": true
-    },
-    {
-      "id": "23194269838",
-      "title": "Promoção Pijama Curto Em Malha Blogueirinha Short e Blusa Amamentação",
-      "price": 27.9,
-      "originalPrice": 35.86,
-      "discountPercent": 22.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mt5xrstn3h1ide",
-      "url": "https://s.shopee.com.br/4VeelYPKNc",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1445,
-      "seller": "LF & LG Pijamas 3",
-      "category": "Moda",
       "hot": true
     },
     {
@@ -190,46 +161,18 @@
       "hot": true
     },
     {
-      "id": "58219341014",
-      "title": "Escova Secadora Mondial ES-02-BI 1200W",
-      "price": 84.11,
-      "originalPrice": 112.1,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257s-mtqptq2pwirpa0",
-      "url": "https://s.shopee.com.br/9V3LHCnJxq",
-      "rating": 4.9,
-      "salesCount": 1079,
-      "official": true,
-      "seller": "Magalu",
-      "category": "Beleza"
-    },
-    {
-      "id": "47053971674",
-      "title": "Ventilador Torre Climatizador Ventisol Clit Abastece 3,6 Litros 5 em 1 Silencioso",
-      "price": 288.1,
-      "originalPrice": 354.99,
-      "discountPercent": 18.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mivobz12jx1e76",
-      "url": "https://s.shopee.com.br/8AXx8M5Hec",
-      "rating": 4.9,
-      "salesCount": 1644,
-      "official": true,
-      "seller": "Melhor para Você",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/8KrNKmNotY",
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/5VXE8J3OyU",
       "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2726,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
+      "rating": 4.8,
+      "salesCount": 491,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
     },
     {
       "id": "57208357922",
@@ -245,34 +188,6 @@
       "official": true,
       "seller": "Belin Life ",
       "category": "Ferramentas"
-    },
-    {
-      "id": "41781797063",
-      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
-      "price": 19.92,
-      "originalPrice": 23.98,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
-      "url": "https://s.shopee.com.br/50avMQSxyk",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 53,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
-    },
-    {
-      "id": "23398654174",
-      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
-      "price": 49.9,
-      "originalPrice": 58.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
-      "url": "https://s.shopee.com.br/7VIGLEVrog",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3280,
-      "seller": "MUNDO INFANTIL ",
-      "category": "Moda"
     }
   ]
 }
