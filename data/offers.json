@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-11-29T18:34:15.517Z",
+  "updatedAt": "2026-11-29T18:56:30.376Z",
   "offers": [
+    {
+      "id": "22494941454",
+      "title": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
+      "price": 44.9,
+      "originalPrice": 59.9,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
+      "url": "https://s.shopee.com.br/50b0JbqTiO",
+      "rating": 4.9,
+      "salesCount": 10482,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "47810770730",
       "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
@@ -28,8 +43,7 @@
       "salesCount": 1432,
       "official": true,
       "seller": "Cicatribem oficial",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "19598142136",
@@ -43,7 +57,65 @@
       "salesCount": 2739,
       "official": true,
       "seller": "meuollie",
-      "category": "Beleza",
+      "category": "Beleza"
+    },
+    {
+      "id": "22892800438",
+      "title": "Espelho Decorativo Adnet 40cm Couro Alça Suporte Banheiro Sala Quarto Escritório",
+      "price": 35.9,
+      "originalPrice": 51,
+      "discountPercent": 29.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqhtqt3x8gsi9e",
+      "url": "https://s.shopee.com.br/8VAsNdFDLg",
+      "rating": 4.8,
+      "salesCount": 1864,
+      "official": true,
+      "seller": "Abstract Decora",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 52.99,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/8KrS9H117g",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 612,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "21135940174",
+      "title": "Fone de ouvido Headset Gamer para Jogos Xbox One Ps4 Celular Pc com Microfone LC-862",
+      "price": 39.96,
+      "originalPrice": 90.96,
+      "discountPercent": 56.1,
+      "imageUrl": "https://cf.shopee.com.br/file/bd9c7cc4a4f13e10b38af3025e8f4b27",
+      "url": "https://s.shopee.com.br/W8aouTgbe",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 413,
+      "seller": "Ankco Shop",
+      "category": "Eletrônicos",
+      "hot": true
+    },
+    {
+      "id": "58263021202",
+      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
+      "price": 45.9,
+      "originalPrice": 59.8,
+      "discountPercent": 23.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
+      "url": "https://s.shopee.com.br/114rPo28Fg",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3479,
+      "seller": "BRILHO NOVO BR",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -62,19 +134,62 @@
       "hot": true
     },
     {
-      "id": "56168786435",
-      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
-      "price": 29.9,
-      "originalPrice": 38.87,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
-      "url": "https://s.shopee.com.br/40iSzMttsd",
-      "rating": 5,
-      "salesCount": 2779,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
+      "id": "20999580796",
+      "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
+      "price": 39.99,
+      "originalPrice": 49.58,
+      "discountPercent": 19.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
+      "url": "https://s.shopee.com.br/6q2eOZd9rK",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4057,
+      "seller": "TRADENO ECOMERCE",
+      "category": "Eletrônicos"
+    },
+    {
+      "id": "58200848418",
+      "title": "Soquete Universal 7-19mm com Adaptador para Furadeira Chave Catraca Parafuso Porca Multiuso",
+      "price": 26.9,
+      "originalPrice": 40.15,
+      "discountPercent": 33,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mosjh3aueh3730",
+      "url": "https://s.shopee.com.br/AUvxFWc4iP",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1496,
+      "seller": "Kero Kero LTDA",
+      "category": "Ferramentas",
       "hot": true
+    },
+    {
+      "id": "23194269838",
+      "title": "Promoção Pijama Curto Em Malha Blogueirinha Short e Blusa Amamentação",
+      "price": 27.9,
+      "originalPrice": 35.86,
+      "discountPercent": 22.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mt5xrstn3h1ide",
+      "url": "https://s.shopee.com.br/8fUIXp5Q6V",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1445,
+      "seller": "LF & LG Pijamas 3",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "58219341014",
+      "title": "Escova Secadora Mondial ES-02-BI 1200W",
+      "price": 84.11,
+      "originalPrice": 112.1,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257s-mtqptq2pwirpa0",
+      "url": "https://s.shopee.com.br/4Veja9UxzE",
+      "rating": 4.9,
+      "salesCount": 1079,
+      "official": true,
+      "seller": "Magalu",
+      "category": "Beleza"
     },
     {
       "id": "47053971674",
@@ -88,8 +203,7 @@
       "salesCount": 1644,
       "official": true,
       "seller": "Melhor para Você",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     }
   ]
 }
