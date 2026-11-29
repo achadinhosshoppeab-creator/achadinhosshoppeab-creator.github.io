@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:43:22.089Z",
+  "updatedAt": "2026-11-29T06:14:44.485Z",
   "offers": [
     {
       "id": "58205100450",
@@ -85,6 +85,21 @@
       "official": true,
       "seller": "meuollie",
       "category": "Beleza"
+    },
+    {
+      "id": "22892800438",
+      "title": "Espelho Decorativo Adnet 40cm Couro Alça Suporte Banheiro Sala Quarto Escritório",
+      "price": 35.9,
+      "originalPrice": 51,
+      "discountPercent": 29.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqhtqt3x8gsi9e",
+      "url": "https://s.shopee.com.br/8VAsNdFDLg",
+      "rating": 4.8,
+      "salesCount": 1864,
+      "official": true,
+      "seller": "Abstract Decora",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "47856315499",
@@ -211,8 +226,7 @@
       "salesCount": 2779,
       "official": true,
       "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "23194269838",
