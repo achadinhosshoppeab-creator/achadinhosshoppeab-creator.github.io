@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:13:28.288Z",
+  "updatedAt": "2026-11-29T13:35:34.448Z",
   "offers": [
     {
       "id": "58258953900",
@@ -16,6 +16,35 @@
       "hot": true
     },
     {
+      "id": "58203832002",
+      "title": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
+      "price": 215.87,
+      "originalPrice": 259.04,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mt9ls90xgete65",
+      "url": "https://s.shopee.com.br/40iT1U2eCF",
+      "rating": 4.9,
+      "salesCount": 1432,
+      "official": true,
+      "seller": "Cicatribem oficial",
+      "category": "Beleza"
+    },
+    {
+      "id": "22892800438",
+      "title": "Espelho Decorativo Adnet 40cm Couro Alça Suporte Banheiro Sala Quarto Escritório",
+      "price": 35.9,
+      "originalPrice": 51,
+      "discountPercent": 29.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqhtqt3x8gsi9e",
+      "url": "https://s.shopee.com.br/8VAsNdFDLg",
+      "rating": 4.8,
+      "salesCount": 1864,
+      "official": true,
+      "seller": "Abstract Decora",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "47856315499",
       "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
       "price": 39.99,
@@ -27,8 +56,7 @@
       "rating": 4.9,
       "salesCount": 612,
       "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "21135940174",
@@ -61,6 +89,36 @@
       "hot": true
     },
     {
+      "id": "58263021202",
+      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
+      "price": 45.9,
+      "originalPrice": 59.8,
+      "discountPercent": 23.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
+      "url": "https://s.shopee.com.br/114rPo28Fg",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3479,
+      "seller": "BRILHO NOVO BR",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "23798178107",
+      "title": "Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M, G e GG - Maison Plus",
+      "price": 15.9,
+      "originalPrice": 19.9,
+      "discountPercent": 20.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvhv2o7wtfk77",
+      "url": "https://s.shopee.com.br/9fMpjc7ZIC",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3719,
+      "seller": "Maison Plus",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "20999580796",
       "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
       "price": 39.99,
@@ -74,6 +132,35 @@
       "seller": "TRADENO ECOMERCE",
       "category": "Eletrônicos",
       "hot": true
+    },
+    {
+      "id": "23194269838",
+      "title": "Promoção Pijama Curto Em Malha Blogueirinha Short e Blusa Amamentação",
+      "price": 27.9,
+      "originalPrice": 35.86,
+      "discountPercent": 22.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mt5xrstn3h1ide",
+      "url": "https://s.shopee.com.br/8fUIXp5Q6V",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1445,
+      "seller": "LF & LG Pijamas 3",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "21098988899",
+      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
+      "price": 99.98,
+      "originalPrice": 119.98,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
+      "url": "https://s.shopee.com.br/6AmxZLYS4L",
+      "rating": 4.9,
+      "salesCount": 3432,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "52653471245",
@@ -91,20 +178,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22197286720",
-      "title": "Esfregão Flat Mop com Balde,com Cabo Extensivel Inox,2 Refils giratório de limpeza Esfregão.",
-      "price": 45.99,
-      "originalPrice": 69.68,
-      "discountPercent": 34,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlz35wjk8g7be0",
-      "url": "https://s.shopee.com.br/20xObdlC9X",
-      "rating": 4.6,
-      "salesCount": 1227,
-      "seller": "Formiga Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58219341014",
       "title": "Escova Secadora Mondial ES-02-BI 1200W",
       "price": 84.11,
@@ -116,8 +189,7 @@
       "salesCount": 1079,
       "official": true,
       "seller": "Magalu",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "47053971674",
@@ -148,33 +220,19 @@
       "category": "Ferramentas"
     },
     {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
+      "id": "57208357922",
+      "title": "Jogo Escovas de Aço para Furadeira e Parafusadeira Limpeza Ferrugem Luatek 3 ou 6 Peças",
+      "price": 15.96,
+      "originalPrice": 19.95,
       "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/3g5canGUv8",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2726,
-      "seller": "AB STORE - ME",
-      "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "23398654174",
-      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
-      "price": 49.9,
-      "originalPrice": 58.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
-      "url": "https://s.shopee.com.br/1BOHcBv4vs",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mmrx40p02t4xd5",
+      "url": "https://s.shopee.com.br/60TXN6bwHZ",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 3280,
-      "seller": "MUNDO INFANTIL ",
-      "category": "Moda"
+      "salesCount": 1916,
+      "official": true,
+      "seller": "Belin Life ",
+      "category": "Ferramentas"
     }
   ]
 }
