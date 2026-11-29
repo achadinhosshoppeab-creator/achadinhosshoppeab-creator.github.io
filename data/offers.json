@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:17:28.015Z",
+  "updatedAt": "2026-11-29T07:48:06.396Z",
   "offers": [
     {
       "id": "58205100450",
@@ -186,6 +186,19 @@
       "official": true,
       "seller": "mypetone",
       "category": "Pet e bebê"
+    },
+    {
+      "id": "58203926630",
+      "title": "Kit Casa Cheirosa Hanami Difusor de Ambiente Água Perfumada Vela Aromática Perfume Para Casa",
+      "price": 79.99,
+      "originalPrice": 95.9,
+      "discountPercent": 16.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mq6p7zd0114x14",
+      "url": "https://s.shopee.com.br/3qP2n0QbX1",
+      "rating": 4.9,
+      "salesCount": 461,
+      "seller": "HANAMI Aromas",
+      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
