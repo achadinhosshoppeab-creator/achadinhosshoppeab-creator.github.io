@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:31:02.111Z",
+  "updatedAt": "2026-11-29T12:52:32.660Z",
   "offers": [
     {
       "id": "58258953900",
@@ -61,18 +61,19 @@
       "hot": true
     },
     {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/8KrS9H117g",
+      "id": "21135940174",
+      "title": "Fone de ouvido Headset Gamer para Jogos Xbox One Ps4 Celular Pc com Microfone LC-862",
+      "price": 39.96,
+      "originalPrice": 90.96,
+      "discountPercent": 56.1,
+      "imageUrl": "https://cf.shopee.com.br/file/bd9c7cc4a4f13e10b38af3025e8f4b27",
+      "url": "https://s.shopee.com.br/W8aouTgbe",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 612,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
+      "rating": 4.7,
+      "salesCount": 413,
+      "seller": "Ankco Shop",
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
       "id": "58217669744",
@@ -103,20 +104,6 @@
       "seller": "BRILHO NOVO BR",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "23798178107",
-      "title": "Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M, G e GG - Maison Plus",
-      "price": 15.9,
-      "originalPrice": 19.9,
-      "discountPercent": 20.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvhv2o7wtfk77",
-      "url": "https://s.shopee.com.br/9fMpjc7ZIC",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3719,
-      "seller": "Maison Plus",
-      "category": "Casa e organização"
     },
     {
       "id": "55465012839",
@@ -161,62 +148,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "23194269838",
-      "title": "Promoção Pijama Curto Em Malha Blogueirinha Short e Blusa Amamentação",
-      "price": 27.9,
-      "originalPrice": 35.86,
-      "discountPercent": 22.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mt5xrstn3h1ide",
-      "url": "https://s.shopee.com.br/8fUIXp5Q6V",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1445,
-      "seller": "LF & LG Pijamas 3",
-      "category": "Moda"
-    },
-    {
-      "id": "22197286720",
-      "title": "Esfregão Flat Mop com Balde,com Cabo Extensivel Inox,2 Refils giratório de limpeza Esfregão.",
-      "price": 45.99,
-      "originalPrice": 69.68,
-      "discountPercent": 34,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlz35wjk8g7be0",
-      "url": "https://s.shopee.com.br/20xObdlC9X",
-      "rating": 4.6,
-      "salesCount": 1227,
-      "seller": "Formiga Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58219341014",
-      "title": "Escova Secadora Mondial ES-02-BI 1200W",
-      "price": 84.11,
-      "originalPrice": 112.1,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257s-mtqptq2pwirpa0",
-      "url": "https://s.shopee.com.br/4Veja9UxzE",
-      "rating": 4.9,
-      "salesCount": 1079,
-      "official": true,
-      "seller": "Magalu",
-      "category": "Beleza"
-    },
-    {
-      "id": "47053971674",
-      "title": "Ventilador Torre Climatizador Ventisol Clit Abastece 3,6 Litros 5 em 1 Silencioso",
-      "price": 288.1,
-      "originalPrice": 354.99,
-      "discountPercent": 18.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mivobz12jx1e76",
-      "url": "https://s.shopee.com.br/4VejaEBHOD",
-      "rating": 4.9,
-      "salesCount": 1644,
-      "official": true,
-      "seller": "Melhor para Você",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58209212381",
       "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
       "price": 17.98,
@@ -228,6 +159,35 @@
       "rating": 4.8,
       "salesCount": 491,
       "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
+    },
+    {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/3g5canGUv8",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 2726,
+      "seller": "AB STORE - ME",
+      "category": "Moda"
+    },
+    {
+      "id": "57208357922",
+      "title": "Jogo Escovas de Aço para Furadeira e Parafusadeira Limpeza Ferrugem Luatek 3 ou 6 Peças",
+      "price": 15.96,
+      "originalPrice": 19.95,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mmrx40p02t4xd5",
+      "url": "https://s.shopee.com.br/60TXN6bwHZ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1916,
+      "official": true,
+      "seller": "Belin Life ",
       "category": "Ferramentas"
     }
   ]
