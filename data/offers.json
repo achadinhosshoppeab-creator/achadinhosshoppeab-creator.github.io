@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:54:02.053Z",
+  "updatedAt": "2026-11-29T10:25:09.038Z",
   "offers": [
     {
       "id": "58205100450",
@@ -30,35 +30,6 @@
       "hot": true
     },
     {
-      "id": "22494941454",
-      "title": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
-      "price": 44.9,
-      "originalPrice": 59.9,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
-      "url": "https://s.shopee.com.br/50b0JbqTiO",
-      "rating": 4.9,
-      "salesCount": 10482,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "47810770730",
-      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
-      "price": 21.9,
-      "originalPrice": 27.9,
-      "discountPercent": 21.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
-      "url": "https://s.shopee.com.br/3B9Lzf1VzV",
-      "rating": 4.8,
-      "salesCount": 2350,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58203832002",
       "title": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
       "price": 215.87,
@@ -87,20 +58,6 @@
       "category": "Beleza"
     },
     {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/8KrS9H117g",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 612,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
-    },
-    {
       "id": "21135940174",
       "title": "Fone de ouvido Headset Gamer para Jogos Xbox One Ps4 Celular Pc com Microfone LC-862",
       "price": 39.96,
@@ -127,7 +84,8 @@
       "rating": 4.9,
       "salesCount": 998,
       "seller": "Lunexis",
-      "category": "Pet e bebê"
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "58263021202",
@@ -156,7 +114,8 @@
       "rating": 4.9,
       "salesCount": 3719,
       "seller": "Maison Plus",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "55465012839",
@@ -259,20 +218,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22197286720",
-      "title": "Esfregão Flat Mop com Balde,com Cabo Extensivel Inox,2 Refils giratório de limpeza Esfregão.",
-      "price": 45.99,
-      "originalPrice": 69.68,
-      "discountPercent": 34,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlz35wjk8g7be0",
-      "url": "https://s.shopee.com.br/20xObdlC9X",
-      "rating": 4.6,
-      "salesCount": 1227,
-      "seller": "Formiga Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58219341014",
       "title": "Escova Secadora Mondial ES-02-BI 1200W",
       "price": 84.11,
@@ -315,20 +260,6 @@
       "category": "Ferramentas"
     },
     {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/3g5canGUv8",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2726,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
-    },
-    {
       "id": "57208357922",
       "title": "Jogo Escovas de Aço para Furadeira e Parafusadeira Limpeza Ferrugem Luatek 3 ou 6 Peças",
       "price": 15.96,
@@ -342,20 +273,6 @@
       "official": true,
       "seller": "Belin Life ",
       "category": "Ferramentas"
-    },
-    {
-      "id": "23398654174",
-      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
-      "price": 49.9,
-      "originalPrice": 58.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
-      "url": "https://s.shopee.com.br/1BOHcBv4vs",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3280,
-      "seller": "MUNDO INFANTIL ",
-      "category": "Moda"
     }
   ]
 }
