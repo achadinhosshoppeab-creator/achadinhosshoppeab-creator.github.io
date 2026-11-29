@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:04:01.989Z",
+  "updatedAt": "2026-11-29T02:36:14.025Z",
   "offers": [
     {
       "id": "58205100450",
@@ -16,19 +16,47 @@
       "hot": true
     },
     {
-      "id": "58257250172",
-      "title": "Principia Kit Hidratação Corporal Dupla c/ Loção Hidratante LH-02 500ml + Creme Hidratante CH-02 454g",
-      "price": 75.59,
-      "originalPrice": 107.99,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mm0tuogwuebq30",
-      "url": "https://s.shopee.com.br/3qOxyTOEF0",
+      "id": "58258953900",
+      "title": "Kit 2 Trenas Profissionais 10m Fita Métrica Aço Carbono Alta Precisão, Revestimento Fluorescente com Trava",
+      "price": 38.9,
+      "originalPrice": 117.88,
+      "discountPercent": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mnbb3iu4ya6aeb",
+      "url": "https://s.shopee.com.br/5VXFusExnY",
       "rating": 4.9,
-      "salesCount": 1968,
+      "salesCount": 377,
+      "seller": "ManufaturaPrecisa",
+      "category": "Ferramentas",
+      "hot": true
+    },
+    {
+      "id": "22494941454",
+      "title": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
+      "price": 44.9,
+      "originalPrice": 59.9,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
+      "url": "https://s.shopee.com.br/W8W8lO2sZ",
+      "rating": 4.9,
+      "salesCount": 10482,
       "official": true,
-      "seller": "Principia Skincare",
+      "seller": "KOKESHI OFICIAL",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "47810770730",
+      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
+      "price": 21.9,
+      "originalPrice": 27.9,
+      "discountPercent": 21.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
+      "url": "https://s.shopee.com.br/1W13BzBQRC",
+      "rating": 4.8,
+      "salesCount": 2350,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização"
     },
     {
       "id": "58203832002",
@@ -70,6 +98,20 @@
       "rating": 4.9,
       "salesCount": 612,
       "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "22892800438",
+      "title": "Espelho Decorativo Adnet 40cm Couro Alça Suporte Banheiro Sala Quarto Escritório",
+      "price": 35.9,
+      "originalPrice": 50.45,
+      "discountPercent": 28.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqhtqt3x8gsi9e",
+      "url": "https://s.shopee.com.br/3LShNNdEvq",
+      "rating": 4.8,
+      "salesCount": 1864,
+      "official": true,
+      "seller": "Abstract Decora",
       "category": "Casa e organização",
       "hot": true
     },
@@ -104,6 +146,34 @@
       "hot": true
     },
     {
+      "id": "55465012839",
+      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+      "price": 16.88,
+      "originalPrice": 23.87,
+      "discountPercent": 29.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
+      "url": "https://s.shopee.com.br/5VXE9hzXRp",
+      "rating": 4.9,
+      "salesCount": 447,
+      "official": true,
+      "seller": "mypetone",
+      "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "58203926630",
+      "title": "Kit Casa Cheirosa Hanami Difusor de Ambiente Água Perfumada Vela Aromática Perfume Para Casa",
+      "price": 79.99,
+      "originalPrice": 95.9,
+      "discountPercent": 16.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mq6p7zd0114x14",
+      "url": "https://s.shopee.com.br/1LhcznrMqw",
+      "rating": 4.9,
+      "salesCount": 461,
+      "seller": "HANAMI Aromas",
+      "category": "Casa e organização"
+    },
+    {
       "id": "20999580796",
       "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
       "price": 39.99,
@@ -115,8 +185,7 @@
       "rating": 4.9,
       "salesCount": 4057,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos",
-      "hot": true
+      "category": "Eletrônicos"
     },
     {
       "id": "56168786435",
@@ -132,6 +201,20 @@
       "seller": "Perfumaria Sumirê",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "23194269838",
+      "title": "Promoção Pijama Curto Em Malha Blogueirinha Short e Blusa Amamentação",
+      "price": 27.9,
+      "originalPrice": 35.86,
+      "discountPercent": 22.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mt5xrstn3h1ide",
+      "url": "https://s.shopee.com.br/4VeelYPKNc",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1445,
+      "seller": "LF & LG Pijamas 3",
+      "category": "Moda"
     },
     {
       "id": "21098988899",
@@ -191,6 +274,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/5VXE8J3OyU",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 491,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
+    },
+    {
       "id": "22897647269",
       "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
       "price": 19.97,
@@ -202,8 +299,7 @@
       "rating": 4.6,
       "salesCount": 2726,
       "seller": "AB STORE - ME",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "57208357922",
@@ -221,18 +317,18 @@
       "category": "Ferramentas"
     },
     {
-      "id": "23398654174",
-      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
-      "price": 49.9,
-      "originalPrice": 58.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
-      "url": "https://s.shopee.com.br/7VIGLEVrog",
+      "id": "41781797063",
+      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
+      "price": 19.92,
+      "originalPrice": 23.98,
+      "discountPercent": 16.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
+      "url": "https://s.shopee.com.br/50avMQSxyk",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 3280,
-      "seller": "MUNDO INFANTIL ",
-      "category": "Moda"
+      "salesCount": 53,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
     }
   ]
 }
