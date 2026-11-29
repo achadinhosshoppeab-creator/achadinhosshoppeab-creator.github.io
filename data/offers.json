@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:38:53.318Z",
+  "updatedAt": "2026-11-29T04:09:50.471Z",
   "offers": [
     {
       "id": "58205100450",
@@ -65,7 +65,7 @@
       "originalPrice": 259.04,
       "discountPercent": 16.7,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mt9ls90xgete65",
-      "url": "https://s.shopee.com.br/5AuQNVGGBv",
+      "url": "https://s.shopee.com.br/40iT1U2eCF",
       "rating": 4.9,
       "salesCount": 1432,
       "official": true,
@@ -85,6 +85,21 @@
       "official": true,
       "seller": "meuollie",
       "category": "Beleza"
+    },
+    {
+      "id": "22892800438",
+      "title": "Espelho Decorativo Adnet 40cm Couro Alça Suporte Banheiro Sala Quarto Escritório",
+      "price": 35.9,
+      "originalPrice": 51,
+      "discountPercent": 29.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqhtqt3x8gsi9e",
+      "url": "https://s.shopee.com.br/8VAsNdFDLg",
+      "rating": 4.8,
+      "salesCount": 1864,
+      "official": true,
+      "seller": "Abstract Decora",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "47856315499",
@@ -114,6 +129,20 @@
       "seller": "Ankco Shop",
       "category": "Eletrônicos",
       "hot": true
+    },
+    {
+      "id": "58217669744",
+      "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
+      "price": 18,
+      "originalPrice": 23.98,
+      "discountPercent": 24.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mstl4ht3lqf6a0",
+      "url": "https://s.shopee.com.br/9zzgAa4B05",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 998,
+      "seller": "Lunexis",
+      "category": "Pet e bebê"
     },
     {
       "id": "58263021202",
@@ -178,7 +207,7 @@
       "originalPrice": 49.58,
       "discountPercent": 19.3,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
-      "url": "https://s.shopee.com.br/AAJ6KY9f14",
+      "url": "https://s.shopee.com.br/6q2eOZd9rK",
       "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 4057,
@@ -272,20 +301,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22197286720",
-      "title": "Esfregão Flat Mop com Balde,com Cabo Extensivel Inox,2 Refils giratório de limpeza Esfregão.",
-      "price": 45.99,
-      "originalPrice": 69.68,
-      "discountPercent": 34,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlz35wjk8g7be0",
-      "url": "https://s.shopee.com.br/20xObdlC9X",
-      "rating": 4.6,
-      "salesCount": 1227,
-      "seller": "Formiga Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58219341014",
       "title": "Escova Secadora Mondial ES-02-BI 1200W",
       "price": 84.11,
@@ -326,20 +341,6 @@
       "salesCount": 491,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/3g5canGUv8",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2726,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
     },
     {
       "id": "57208357922",
