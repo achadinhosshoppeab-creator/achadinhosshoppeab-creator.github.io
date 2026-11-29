@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-29T16:04:14.205Z",
+  "updatedAt": "2026-11-29T16:26:39.981Z",
   "offers": [
+    {
+      "id": "58205100450",
+      "title": "Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidratação e Rejuvenescimento",
+      "price": 19.8,
+      "originalPrice": 37.96,
+      "discountPercent": 47.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mr6ljjt0iyo71e",
+      "url": "https://s.shopee.com.br/2VtfCb8sjH",
+      "rating": 4.8,
+      "salesCount": 2467,
+      "seller": "Ela&Ela",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "22494941454",
       "title": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
@@ -15,34 +29,6 @@
       "seller": "KOKESHI OFICIAL",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "58203832002",
-      "title": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
-      "price": 215.87,
-      "originalPrice": 259.04,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mt9ls90xgete65",
-      "url": "https://s.shopee.com.br/40iT1U2eCF",
-      "rating": 4.9,
-      "salesCount": 1432,
-      "official": true,
-      "seller": "Cicatribem oficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "19598142136",
-      "title": "Ollie Protetor Solar em Bastão Com Cor FPS 95",
-      "price": 118.15,
-      "originalPrice": 139,
-      "discountPercent": 15,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9517ntc6nc2e8",
-      "url": "https://s.shopee.com.br/2gD5OuCEdq",
-      "rating": 5,
-      "salesCount": 2739,
-      "official": true,
-      "seller": "meuollie",
-      "category": "Beleza"
     },
     {
       "id": "22892800438",
@@ -60,6 +46,51 @@
       "hot": true
     },
     {
+      "id": "21135940174",
+      "title": "Fone de ouvido Headset Gamer para Jogos Xbox One Ps4 Celular Pc com Microfone LC-862",
+      "price": 39.96,
+      "originalPrice": 90.96,
+      "discountPercent": 56.1,
+      "imageUrl": "https://cf.shopee.com.br/file/bd9c7cc4a4f13e10b38af3025e8f4b27",
+      "url": "https://s.shopee.com.br/W8aouTgbe",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 413,
+      "seller": "Ankco Shop",
+      "category": "Eletrônicos",
+      "hot": true
+    },
+    {
+      "id": "58217669744",
+      "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
+      "price": 18,
+      "originalPrice": 23.98,
+      "discountPercent": 24.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mstl4ht3lqf6a0",
+      "url": "https://s.shopee.com.br/9zzgAa4B05",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 998,
+      "seller": "Lunexis",
+      "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "58263021202",
+      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
+      "price": 45.9,
+      "originalPrice": 59.8,
+      "discountPercent": 23.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
+      "url": "https://s.shopee.com.br/114rPo28Fg",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3479,
+      "seller": "BRILHO NOVO BR",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "23798178107",
       "title": "Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M, G e GG - Maison Plus",
       "price": 15.9,
@@ -71,7 +102,21 @@
       "rating": 4.9,
       "salesCount": 3719,
       "seller": "Maison Plus",
-      "category": "Casa e organização",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "55465012839",
+      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+      "price": 16.88,
+      "originalPrice": 23.87,
+      "discountPercent": 29.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
+      "url": "https://s.shopee.com.br/qlRDbe0dk",
+      "rating": 4.9,
+      "salesCount": 447,
+      "official": true,
+      "seller": "mypetone",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -86,7 +131,21 @@
       "rating": 4.9,
       "salesCount": 4057,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos",
+      "category": "Eletrônicos"
+    },
+    {
+      "id": "58200848418",
+      "title": "Soquete Universal 7-19mm com Adaptador para Furadeira Chave Catraca Parafuso Porca Multiuso",
+      "price": 26.9,
+      "originalPrice": 40.15,
+      "discountPercent": 33,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mosjh3aueh3730",
+      "url": "https://s.shopee.com.br/AUvxFWc4iP",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1496,
+      "seller": "Kero Kero LTDA",
+      "category": "Ferramentas",
       "hot": true
     },
     {
@@ -101,8 +160,50 @@
       "salesCount": 3432,
       "official": true,
       "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
+    },
+    {
+      "id": "52653471245",
+      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
+      "url": "https://s.shopee.com.br/2VtfCh6SVr",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 933,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "58219341014",
+      "title": "Escova Secadora Mondial ES-02-BI 1200W",
+      "price": 84.11,
+      "originalPrice": 112.1,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257s-mtqptq2pwirpa0",
+      "url": "https://s.shopee.com.br/4Veja9UxzE",
+      "rating": 4.9,
+      "salesCount": 1079,
+      "official": true,
+      "seller": "Magalu",
+      "category": "Beleza"
+    },
+    {
+      "id": "47053971674",
+      "title": "Ventilador Torre Climatizador Ventisol Clit Abastece 3,6 Litros 5 em 1 Silencioso",
+      "price": 288.1,
+      "originalPrice": 354.99,
+      "discountPercent": 18.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mivobz12jx1e76",
+      "url": "https://s.shopee.com.br/4VejaEBHOD",
+      "rating": 4.9,
+      "salesCount": 1644,
+      "official": true,
+      "seller": "Melhor para Você",
+      "category": "Casa e organização"
     },
     {
       "id": "22897647269",
@@ -116,39 +217,7 @@
       "rating": 4.6,
       "salesCount": 2726,
       "seller": "AB STORE - ME",
-      "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "57208357922",
-      "title": "Jogo Escovas de Aço para Furadeira e Parafusadeira Limpeza Ferrugem Luatek 3 ou 6 Peças",
-      "price": 15.96,
-      "originalPrice": 19.95,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mmrx40p02t4xd5",
-      "url": "https://s.shopee.com.br/60TXN6bwHZ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1916,
-      "official": true,
-      "seller": "Belin Life ",
-      "category": "Ferramentas",
-      "hot": true
-    },
-    {
-      "id": "23398654174",
-      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
-      "price": 49.9,
-      "originalPrice": 58.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
-      "url": "https://s.shopee.com.br/1BOHcBv4vs",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3280,
-      "seller": "MUNDO INFANTIL ",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     }
   ]
 }
