@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:09:50.471Z",
+  "updatedAt": "2026-11-29T04:41:02.765Z",
   "offers": [
     {
       "id": "58205100450",
@@ -226,8 +226,7 @@
       "salesCount": 2779,
       "official": true,
       "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "23194269838",
@@ -301,6 +300,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22197286720",
+      "title": "Esfregão Flat Mop com Balde,com Cabo Extensivel Inox,2 Refils giratório de limpeza Esfregão.",
+      "price": 45.99,
+      "originalPrice": 69.68,
+      "discountPercent": 34,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlz35wjk8g7be0",
+      "url": "https://s.shopee.com.br/20xObdlC9X",
+      "rating": 4.6,
+      "salesCount": 1227,
+      "seller": "Formiga Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "58219341014",
       "title": "Escova Secadora Mondial ES-02-BI 1200W",
       "price": 84.11,
@@ -341,6 +354,20 @@
       "salesCount": 491,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
+    },
+    {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/3g5canGUv8",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 2726,
+      "seller": "AB STORE - ME",
+      "category": "Moda"
     },
     {
       "id": "57208357922",
