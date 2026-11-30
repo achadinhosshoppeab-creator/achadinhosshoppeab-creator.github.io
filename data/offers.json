@@ -1,6 +1,35 @@
 {
-  "updatedAt": "2026-11-30T22:17:19.747Z",
+  "updatedAt": "2026-11-30T22:39:27.891Z",
   "offers": [
+    {
+      "id": "19259956668",
+      "title": "Kit 2 Abajur Clássico de Cabeceira MDF Madeira Luminária de Mesa Quarto Sala Decoração",
+      "price": 49.8,
+      "originalPrice": 118.57,
+      "discountPercent": 58,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mvz24twvo64j32",
+      "url": "https://s.shopee.com.br/9pgInC23vr",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 925,
+      "seller": "Haute Decor",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "58258953900",
+      "title": "Kit 2 Trenas Profissionais 10m Fita Métrica Aço Carbono Alta Precisão, Revestimento Fluorescente com Trava",
+      "price": 38.9,
+      "originalPrice": 117.88,
+      "discountPercent": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mnbb3iu4ya6aeb",
+      "url": "https://s.shopee.com.br/2LaF0N3ALD",
+      "rating": 4.9,
+      "salesCount": 376,
+      "seller": "ManufaturaPrecisa",
+      "category": "Ferramentas",
+      "hot": true
+    },
     {
       "id": "58201935471",
       "title": "Tapete Antiderrapante Box Banheiro Luxo Vazado Idoso IVALAR 40x50 cm",
@@ -16,20 +45,18 @@
       "hot": true
     },
     {
-      "id": "47465815591",
-      "title": "Carregador Portátil 20000mAh ANJGG Powerbank com Fio e Indução",
-      "price": 45.99,
-      "originalPrice": 94.99,
-      "discountPercent": 51.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258p-mrqj8l1jctms3c",
-      "url": "https://s.shopee.com.br/60TXN0MLpt",
-      "hasVariantPrices": true,
+      "id": "13337095644",
+      "title": "Kit 10 Cuecas Boxer Polo Wear Masculina Microfibra Sort",
+      "price": 99.9,
+      "originalPrice": 119.9,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/47873ec3c570cc79c856d4a83487cfc6",
+      "url": "https://s.shopee.com.br/9V3PXVuI5Z",
       "rating": 4.8,
-      "salesCount": 4299,
+      "salesCount": 2246,
       "official": true,
-      "seller": "JORTAN",
-      "category": "Eletrônicos",
-      "hot": true
+      "seller": "UP UNDERWEAR",
+      "category": "Moda"
     },
     {
       "id": "22693731888",
@@ -46,32 +73,61 @@
       "category": "Beleza"
     },
     {
-      "id": "19299247231",
-      "title": "Clareador de Manchas para Virilha, Axilas e Melasma 60g - Creme Clareador - Cicatribem",
-      "price": 127.43,
-      "originalPrice": 152.88,
-      "discountPercent": 16.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mt9j3qlxvif741",
-      "url": "https://s.shopee.com.br/1gKZhDa9WI",
+      "id": "18797677549",
+      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
+      "price": 184.9,
+      "originalPrice": 274.46,
+      "discountPercent": 32.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
+      "url": "https://s.shopee.com.br/3VmCORrTJ0",
       "rating": 4.9,
-      "salesCount": 3533,
+      "salesCount": 957,
       "official": true,
-      "seller": "Cicatribem oficial",
+      "seller": "Beleza Renovada Oficial",
       "category": "Beleza"
     },
     {
-      "id": "18698826077",
-      "title": "Parafusadeira Furadeira Sem Fio 12V Com Maleta Brocas e Acessórios BPF 12K3 Wap",
-      "price": 104.9,
-      "originalPrice": 148.7,
-      "discountPercent": 29.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvdh-lkbb0guky0lu75",
-      "url": "https://s.shopee.com.br/9zzgebdyjK",
-      "rating": 4.9,
-      "salesCount": 1716,
+      "id": "22892800438",
+      "title": "Espelho Decorativo Adnet 40cm Couro Alça Suporte Banheiro Sala Quarto Escritório",
+      "price": 35.9,
+      "originalPrice": 51,
+      "discountPercent": 29.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqhtqt3x8gsi9e",
+      "url": "https://s.shopee.com.br/8VAsNdFDLg",
+      "rating": 4.8,
+      "salesCount": 1673,
       "official": true,
-      "seller": "Eletricario Loja Oficial",
-      "category": "Ferramentas"
+      "seller": "Abstract Decora",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 52.99,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/8KrS9H117g",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 609,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "20199608460",
+      "title": "Secador De Cabelo Profissional Lizze Extreme",
+      "price": 320.9,
+      "originalPrice": 458.99,
+      "discountPercent": 30.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
+      "url": "https://s.shopee.com.br/1LhhoSzihP",
+      "rating": 5,
+      "salesCount": 945,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
     },
     {
       "id": "58263021202",
@@ -85,8 +141,7 @@
       "rating": 4.9,
       "salesCount": 3275,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
@@ -102,6 +157,19 @@
       "seller": "TRADENO ECOMERCE",
       "category": "Eletrônicos",
       "hot": true
+    },
+    {
+      "id": "58203926630",
+      "title": "Kit Casa Cheirosa Hanami Difusor de Ambiente Água Perfumada Vela Aromática Perfume Para Casa",
+      "price": 79.99,
+      "originalPrice": 95.9,
+      "discountPercent": 16.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mq6p7zd0114x14",
+      "url": "https://s.shopee.com.br/3qP2n0QbX1",
+      "rating": 4.9,
+      "salesCount": 463,
+      "seller": "HANAMI Aromas",
+      "category": "Casa e organização"
     },
     {
       "id": "22698935244",
@@ -129,37 +197,7 @@
       "salesCount": 2292,
       "official": true,
       "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58200848418",
-      "title": "Soquete Universal 7-19mm com Adaptador para Furadeira Chave Catraca Parafuso Porca Multiuso",
-      "price": 26.9,
-      "originalPrice": 40.15,
-      "discountPercent": 33,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mosjh3aueh3730",
-      "url": "https://s.shopee.com.br/AUvxFWc4iP",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1393,
-      "seller": "Kero Kero LTDA",
-      "category": "Ferramentas",
-      "hot": true
-    },
-    {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 49.99,
-      "originalPrice": 63.99,
-      "discountPercent": 21.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/7pvBYImffn",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1638,
-      "seller": "YiMarket",
-      "category": "Ferramentas"
+      "category": "Beleza"
     },
     {
       "id": "21098988899",
@@ -189,6 +227,20 @@
       "official": true,
       "seller": "LuvinCo",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22197286720",
+      "title": "Esfregão Flat Mop com Balde,com Cabo Extensivel Inox,2 Refils giratório de limpeza Esfregão.",
+      "price": 45.99,
+      "originalPrice": 69.68,
+      "discountPercent": 34,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlz35wjk8g7be0",
+      "url": "https://s.shopee.com.br/20xObdlC9X",
+      "rating": 4.6,
+      "salesCount": 1116,
+      "seller": "Formiga Brasil",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "23793879757",
@@ -222,18 +274,32 @@
       "hot": true
     },
     {
-      "id": "41781797063",
-      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
-      "price": 19.92,
-      "originalPrice": 23.98,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
-      "url": "https://s.shopee.com.br/3g5caaQ9Ec",
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/5fqgyUqTZX",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 51,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "rating": 4.8,
+      "salesCount": 468,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
+    },
+    {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/3g5canGUv8",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 2707,
+      "seller": "AB STORE - ME",
+      "category": "Moda"
     },
     {
       "id": "23398654174",
