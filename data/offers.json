@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:58:41.756Z",
+  "updatedAt": "2026-11-30T04:29:49.834Z",
   "offers": [
     {
       "id": "58205100450",
@@ -42,6 +42,21 @@
       "salesCount": 1214,
       "seller": "Cat Company",
       "category": "Beleza"
+    },
+    {
+      "id": "58201935471",
+      "title": "Tapete Antiderrapante Box Banheiro Luxo Vazado Idoso IVALAR 40x50 cm",
+      "price": 21.88,
+      "originalPrice": 43.76,
+      "discountPercent": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi979t7hnke91b",
+      "url": "https://s.shopee.com.br/9zzhmf1Sr8",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 1486,
+      "seller": "IVALAR",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "22494941454",
@@ -212,8 +227,7 @@
       "rating": 4.9,
       "salesCount": 4059,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos",
-      "hot": true
+      "category": "Eletrônicos"
     },
     {
       "id": "55465012839",
@@ -355,6 +369,20 @@
       "seller": "Formiga Brasil",
       "category": "Casa e organização",
       "hot": true
+    },
+    {
+      "id": "23593551607",
+      "title": "Guarda Chuva Automático Portátil À Prova Vento UV Resistente e Protetor Solar Grande Dobrável",
+      "price": 34.88,
+      "originalPrice": 42.4,
+      "discountPercent": 17.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mp241zogbfnl20",
+      "url": "https://s.shopee.com.br/3qP2n37nGz",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3279,
+      "seller": "SUMARS",
+      "category": "Beleza"
     },
     {
       "id": "22493863963",
