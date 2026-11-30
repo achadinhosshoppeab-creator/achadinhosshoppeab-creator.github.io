@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:01:07.857Z",
+  "updatedAt": "2026-11-30T05:32:51.055Z",
   "offers": [
     {
       "id": "58205100450",
@@ -257,20 +257,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "58251353658",
-      "title": "Varal De Chão Com Abas Dobrável Aço Secalux 12kg Varal de Apartamento Retratil",
-      "price": 50.9,
-      "originalPrice": 59.9,
-      "discountPercent": 15,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqf3kve4phd06",
-      "url": "https://s.shopee.com.br/1LhhoPEbW2",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 5887,
-      "seller": "Big_ecommerce",
-      "category": "Casa e organização"
-    },
-    {
       "id": "56168786435",
       "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
       "price": 29.9,
@@ -326,6 +312,21 @@
       "official": true,
       "seller": "Perfumaria Sumirê",
       "category": "Beleza"
+    },
+    {
+      "id": "52653471245",
+      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
+      "url": "https://s.shopee.com.br/2VtfCh6SVr",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 950,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
     },
     {
       "id": "22197286720",
