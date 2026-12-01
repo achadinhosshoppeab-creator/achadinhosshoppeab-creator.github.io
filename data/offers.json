@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:15:00.255Z",
+  "updatedAt": "2026-12-01T18:35:47.477Z",
   "offers": [
     {
       "id": "27438255053",
@@ -14,21 +14,8 @@
       "salesCount": 1421,
       "official": true,
       "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
-    },
-    {
-      "id": "47810770730",
-      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
-      "price": 21.9,
-      "originalPrice": 27.9,
-      "discountPercent": 21.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
-      "url": "https://s.shopee.com.br/3B9Lzf1VzV",
-      "rating": 4.8,
-      "salesCount": 1919,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "28867680104",
@@ -46,34 +33,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58201935471",
-      "title": "Tapete Antiderrapante Box Banheiro Luxo Vazado Idoso IVALAR 40x50 cm",
-      "price": 29.9,
-      "originalPrice": 43.97,
-      "discountPercent": 32,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi979t7hnke91b",
-      "url": "https://s.shopee.com.br/9zziLrmOLj",
-      "rating": 4.7,
-      "salesCount": 1454,
-      "seller": "IVALAR",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "23093147604",
-      "title": "Mini Ventilador Portátil De Mão Fofa Kawaii Com Led Recarregavel Usb",
-      "price": 19.49,
-      "originalPrice": 49.97,
-      "discountPercent": 61,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-lxv5eqg8ewcoa2",
-      "url": "https://s.shopee.com.br/9zziXhkfvy",
-      "rating": 4.7,
-      "salesCount": 922,
-      "seller": "ZSZ_brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "52664692788",
       "title": "Kriska Desodorante Colônia Miniatura 25 ml",
       "price": 39.95,
@@ -85,7 +44,23 @@
       "salesCount": 862,
       "official": true,
       "seller": "NATURA",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 52.99,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/8KrS9H117g",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 609,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "58213134129",
@@ -103,63 +78,6 @@
       "hot": true
     },
     {
-      "id": "9743783509",
-      "title": "Chapéu Panamá Shantung Palha com Faixa Preta Unissex",
-      "price": 31.43,
-      "originalPrice": 37.9,
-      "discountPercent": 17.1,
-      "imageUrl": "https://cf.shopee.com.br/file/e5f932e92739e1407a943c717eab7fa1",
-      "url": "https://s.shopee.com.br/70M4b1U0VZ",
-      "rating": 4.8,
-      "salesCount": 1184,
-      "seller": "Chapelaria Vintage",
-      "category": "Moda"
-    },
-    {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 20.16,
-      "originalPrice": 27.89,
-      "discountPercent": 27.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/AKcWWuTwzx",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4930,
-      "seller": "Larsul",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 20.16,
-      "originalPrice": 27.89,
-      "discountPercent": 27.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/9fMpjgWULt",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4572,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "49461335892",
-      "title": "Kit 5 Suportes de Parede para Pendurar Capacete de Moto Bike Gancho para Jaqueta Boné Chaves e Acessórios",
-      "price": 19.58,
-      "originalPrice": 30.12,
-      "discountPercent": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mosfeesglyx276",
-      "url": "https://s.shopee.com.br/2VthLqkSJK",
-      "rating": 4.9,
-      "salesCount": 1019,
-      "seller": "GAARC",
-      "category": "Moda",
-      "hot": true
-    },
-    {
       "id": "58263021202",
       "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
       "price": 45.9,
@@ -171,35 +89,36 @@
       "rating": 4.9,
       "salesCount": 3275,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/2qWVbEOOYo",
+      "id": "40752263772",
+      "title": "Modelador de Cachos Mondial Infinity EM-12 Bivolt",
+      "price": 62.59,
+      "originalPrice": 77.99,
+      "discountPercent": 19.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82593-mr1jcmxkxkw76f",
+      "url": "https://s.shopee.com.br/40iSzMpZIB",
       "rating": 4.9,
-      "salesCount": 6598,
+      "salesCount": 782,
       "official": true,
-      "seller": "Cerave - Loja Oficial",
+      "seller": "LOI BRASIL",
       "category": "Beleza"
     },
     {
-      "id": "55465012839",
-      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
-      "price": 16.88,
-      "originalPrice": 23.87,
-      "discountPercent": 29.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
-      "url": "https://s.shopee.com.br/40iWqCVSlJ",
+      "id": "22698935244",
+      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
+      "price": 25,
+      "originalPrice": 29.99,
+      "discountPercent": 16.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
+      "url": "https://s.shopee.com.br/9AQczd8fO3",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 373,
-      "official": true,
-      "seller": "mypetone",
-      "category": "Pet e bebê"
+      "salesCount": 726,
+      "seller": "EXEED SHOPPING",
+      "category": "Eletrônicos"
     },
     {
       "id": "22003404130",
@@ -214,35 +133,6 @@
       "official": true,
       "seller": "Alumínio Nacional",
       "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "20999580796",
-      "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
-      "price": 39.88,
-      "originalPrice": 49.58,
-      "discountPercent": 19.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
-      "url": "https://s.shopee.com.br/6q2eOZd9rK",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4066,
-      "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos"
-    },
-    {
-      "id": "58200848418",
-      "title": "Soquete Universal 7-19mm com Adaptador para Furadeira Chave Catraca Parafuso Porca Multiuso",
-      "price": 26.9,
-      "originalPrice": 40.15,
-      "discountPercent": 33,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mosjh3aueh3730",
-      "url": "https://s.shopee.com.br/AUvxFWc4iP",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1393,
-      "seller": "Kero Kero LTDA",
-      "category": "Ferramentas",
       "hot": true
     },
     {
@@ -272,7 +162,8 @@
       "salesCount": 3828,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "54967366461",
@@ -300,7 +191,22 @@
       "rating": 4.6,
       "salesCount": 2707,
       "seller": "AB STORE - ME",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "41781797063",
+      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
+      "price": 19.92,
+      "originalPrice": 23.98,
+      "discountPercent": 16.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
+      "url": "https://s.shopee.com.br/3g5caaQ9Ec",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 51,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "23398654174",
