@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:30:15.132Z",
+  "updatedAt": "2026-12-01T09:00:43.887Z",
   "offers": [
     {
       "id": "19259956668",
@@ -13,34 +13,6 @@
       "salesCount": 925,
       "seller": "Haute Decor",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58205100450",
-      "title": "Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidratação e Rejuvenescimento",
-      "price": 19.8,
-      "originalPrice": 37.96,
-      "discountPercent": 47.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mw6111t38rgi27",
-      "url": "https://s.shopee.com.br/2VtfCb8sjH",
-      "rating": 4.8,
-      "salesCount": 2631,
-      "seller": "Ela&Ela",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58258953900",
-      "title": "Kit 2 Trenas Profissionais 10m Fita Métrica Aço Carbono Alta Precisão, Revestimento Fluorescente com Trava",
-      "price": 38.9,
-      "originalPrice": 117.88,
-      "discountPercent": 67,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mnbb3iu4ya6aeb",
-      "url": "https://s.shopee.com.br/2LaF0N3ALD",
-      "rating": 4.9,
-      "salesCount": 376,
-      "seller": "ManufaturaPrecisa",
-      "category": "Ferramentas",
       "hot": true
     },
     {
@@ -115,21 +87,6 @@
       "category": "Beleza"
     },
     {
-      "id": "29776165755",
-      "title": "CELIMAX Pore+Dark Spot Brightening Cream 35ml, 60ml",
-      "price": 108.68,
-      "originalPrice": 135.85,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mvr04p8rtyq2c4",
-      "url": "https://s.shopee.com.br/qlRDXFE6n",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1904,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
-    },
-    {
       "id": "28867680104",
       "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
       "price": 74.99,
@@ -155,7 +112,8 @@
       "rating": 4.7,
       "salesCount": 1454,
       "seller": "IVALAR",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "23093147604",
@@ -255,7 +213,8 @@
       "rating": 4.9,
       "salesCount": 4572,
       "seller": "Life Hack Homeware",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "49461335892",
@@ -286,20 +245,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/2qWVbEOOYo",
-      "rating": 4.9,
-      "salesCount": 6598,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "40752263772",
       "title": "Modelador de Cachos Mondial Infinity EM-12 Bivolt",
       "price": 62.59,
@@ -312,20 +257,6 @@
       "official": true,
       "seller": "LOI BRASIL",
       "category": "Beleza"
-    },
-    {
-      "id": "55465012839",
-      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
-      "price": 16.88,
-      "originalPrice": 23.87,
-      "discountPercent": 29.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
-      "url": "https://s.shopee.com.br/qlRDbe0dk",
-      "rating": 4.9,
-      "salesCount": 373,
-      "official": true,
-      "seller": "mypetone",
-      "category": "Pet e bebê"
     },
     {
       "id": "22698935244",
@@ -370,21 +301,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "58200848418",
-      "title": "Soquete Universal 7-19mm com Adaptador para Furadeira Chave Catraca Parafuso Porca Multiuso",
-      "price": 26.9,
-      "originalPrice": 40.15,
-      "discountPercent": 33,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mosjh3aueh3730",
-      "url": "https://s.shopee.com.br/AUvxFWc4iP",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1393,
-      "seller": "Kero Kero LTDA",
-      "category": "Ferramentas",
-      "hot": true
-    },
-    {
       "id": "58212047034",
       "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
       "price": 49.99,
@@ -397,34 +313,6 @@
       "salesCount": 1638,
       "seller": "YiMarket",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22693100347",
-      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
-      "price": 89.9,
-      "originalPrice": 115.99,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
-      "url": "https://s.shopee.com.br/80EdvPt5bv",
-      "rating": 4.9,
-      "salesCount": 2110,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
-    },
-    {
-      "id": "21098988899",
-      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
-      "price": 99.98,
-      "originalPrice": 119.98,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
-      "url": "https://s.shopee.com.br/6AmxZLYS4L",
-      "rating": 4.9,
-      "salesCount": 3487,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
     },
     {
       "id": "13111211968",
@@ -441,48 +329,33 @@
       "category": "Cozinha"
     },
     {
-      "id": "23793879757",
-      "title": "Daily T-shirt Insider",
-      "price": 75,
-      "originalPrice": 104.25,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvt-mimqxqykqcxw8f",
-      "url": "https://s.shopee.com.br/114rPtHmQo",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 8814,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda"
-    },
-    {
-      "id": "29031605598",
-      "title": "Bota Feminina GiGiL Montaria Cano Alto Bico Fino Salto Bloco Detalhe Metal Elegante Sofisticado",
-      "price": 49.99,
-      "originalPrice": 69.99,
-      "discountPercent": 28.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m84ygycx0nhte8",
-      "url": "https://s.shopee.com.br/5fqh2j3R1H",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 943,
-      "official": true,
-      "seller": "GiGiL",
-      "category": "Moda"
-    },
-    {
-      "id": "58209212381",
-      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
-      "price": 17.98,
-      "originalPrice": 21.98,
-      "discountPercent": 18.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
-      "url": "https://s.shopee.com.br/5fqgyUqTZX",
+      "id": "23098428261",
+      "title": "Kit 1/3/5/8 Discos Diamantado 100mm p/ Cerâmica/Vidro/Porcelanato Areia 15mm c/ Anel 20mm",
+      "price": 23.99,
+      "originalPrice": 35.9,
+      "discountPercent": 33.2,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260n-mliqcuxma1hg70",
+      "url": "https://s.shopee.com.br/7VIL9geevv",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 468,
-      "seller": "PENGFA TECH LTDA",
-      "category": "Ferramentas"
+      "salesCount": 2935,
+      "seller": "K7mart",
+      "category": "Ferramentas",
+      "hot": true
+    },
+    {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/3g5canGUv8",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 2707,
+      "seller": "AB STORE - ME",
+      "category": "Moda"
     },
     {
       "id": "41781797063",
