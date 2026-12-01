@@ -1,48 +1,19 @@
 {
-  "updatedAt": "2026-12-01T22:10:25.821Z",
+  "updatedAt": "2026-12-01T22:31:00.885Z",
   "offers": [
     {
-      "id": "19259956668",
-      "title": "Kit 2 Abajur Clássico de Cabeceira MDF Madeira Luminária de Mesa Quarto Sala Decoração",
-      "price": 49.8,
-      "originalPrice": 118.57,
-      "discountPercent": 58,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mvz24twvo64j32",
-      "url": "https://s.shopee.com.br/9pgInC23vr",
-      "hasVariantPrices": true,
+      "id": "47810770730",
+      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
+      "price": 21.9,
+      "originalPrice": 27.9,
+      "discountPercent": 21.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
+      "url": "https://s.shopee.com.br/3B9Lzf1VzV",
       "rating": 4.8,
-      "salesCount": 981,
-      "seller": "Haute Decor",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58205100450",
-      "title": "Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidratação e Rejuvenescimento",
-      "price": 19.9,
-      "originalPrice": 37.96,
-      "discountPercent": 47.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mw6111t38rgi27",
-      "url": "https://s.shopee.com.br/gS4qYBjEU",
-      "rating": 4.8,
-      "salesCount": 2739,
-      "seller": "Ela&Ela",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58201935471",
-      "title": "Tapete Antiderrapante Box Banheiro Luxo Vazado Idoso IVALAR 40x50 cm",
-      "price": 29.9,
-      "originalPrice": 43.97,
-      "discountPercent": 32,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi979t7hnke91b",
-      "url": "https://s.shopee.com.br/9zziLrmOLj",
-      "rating": 4.7,
-      "salesCount": 1431,
-      "seller": "IVALAR",
-      "category": "Casa e organização",
-      "hot": true
+      "salesCount": 1748,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização"
     },
     {
       "id": "23093147604",
@@ -57,20 +28,6 @@
       "seller": "ZSZ_brasil",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "52664692788",
-      "title": "Kriska Desodorante Colônia Miniatura 25 ml",
-      "price": 39.95,
-      "originalPrice": 54,
-      "discountPercent": 26,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259a-mr0o1qwmce1841",
-      "url": "https://s.shopee.com.br/60TZWHB8HS",
-      "rating": 4.9,
-      "salesCount": 870,
-      "official": true,
-      "seller": "NATURA",
-      "category": "Beleza"
     },
     {
       "id": "47856315499",
@@ -100,19 +57,6 @@
       "seller": "NEJ SHOP",
       "category": "Cozinha",
       "hot": true
-    },
-    {
-      "id": "9743783509",
-      "title": "Chapéu Panamá Shantung Palha com Faixa Preta Unissex",
-      "price": 31.43,
-      "originalPrice": 37.9,
-      "discountPercent": 17.1,
-      "imageUrl": "https://cf.shopee.com.br/file/e5f932e92739e1407a943c717eab7fa1",
-      "url": "https://s.shopee.com.br/70M4b1U0VZ",
-      "rating": 4.8,
-      "salesCount": 1194,
-      "seller": "Chapelaria Vintage",
-      "category": "Moda"
     },
     {
       "id": "21299367155",
@@ -145,35 +89,6 @@
       "hot": true
     },
     {
-      "id": "18797677549",
-      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
-      "price": 233.29,
-      "originalPrice": 274.46,
-      "discountPercent": 15,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
-      "url": "https://s.shopee.com.br/3VmCORrTJ0",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 974,
-      "official": true,
-      "seller": "Beleza Renovada Oficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "49461335892",
-      "title": "Kit 5 Suportes de Parede para Pendurar Capacete de Moto Bike Gancho para Jaqueta Boné Chaves e Acessórios",
-      "price": 19.58,
-      "originalPrice": 30.12,
-      "discountPercent": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mosfeesglyx276",
-      "url": "https://s.shopee.com.br/2VthLqkSJK",
-      "rating": 4.9,
-      "salesCount": 1006,
-      "seller": "GAARC",
-      "category": "Moda",
-      "hot": true
-    },
-    {
       "id": "58263021202",
       "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
       "price": 45.9,
@@ -185,7 +100,8 @@
       "rating": 4.9,
       "salesCount": 3240,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "58216689260",
@@ -202,18 +118,19 @@
       "category": "Beleza"
     },
     {
-      "id": "40752263772",
-      "title": "Modelador de Cachos Mondial Infinity EM-12 Bivolt",
-      "price": 62.59,
-      "originalPrice": 77.99,
-      "discountPercent": 19.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82593-mr1jcmxkxkw76f",
-      "url": "https://s.shopee.com.br/40iSzMpZIB",
+      "id": "55465012839",
+      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+      "price": 16.88,
+      "originalPrice": 23.87,
+      "discountPercent": 29.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
+      "url": "https://s.shopee.com.br/40iWqCVSlJ",
       "rating": 4.9,
-      "salesCount": 747,
+      "salesCount": 353,
       "official": true,
-      "seller": "LOI BRASIL",
-      "category": "Beleza"
+      "seller": "mypetone",
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "22698935244",
@@ -241,7 +158,8 @@
       "salesCount": 489,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "20999580796",
@@ -258,18 +176,18 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "21098988899",
-      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
-      "price": 99.98,
-      "originalPrice": 119.98,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
-      "url": "https://s.shopee.com.br/6AmxZLYS4L",
+      "id": "21299179885",
+      "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
+      "price": 589,
+      "originalPrice": 699,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba",
+      "url": "https://s.shopee.com.br/1qdyPGrqSW",
       "rating": 4.9,
-      "salesCount": 3520,
+      "salesCount": 634,
       "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
+      "seller": "Eletricario Loja Oficial",
+      "category": "Ferramentas"
     },
     {
       "id": "13111211968",
@@ -279,6 +197,7 @@
       "discountPercent": 19.6,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
       "url": "https://s.shopee.com.br/7fblv5JSh3",
+      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 3711,
       "official": true,
@@ -286,18 +205,19 @@
       "category": "Cozinha"
     },
     {
-      "id": "22493863963",
-      "title": "The Perfect Top Insider",
-      "price": 74,
-      "originalPrice": 99,
-      "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd52-m7wmqucrqn5354",
-      "url": "https://s.shopee.com.br/8KrS9MGjZe",
-      "rating": 4.9,
-      "salesCount": 9605,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda"
+      "id": "23098428261",
+      "title": "Kit 1/3/5/8 Discos Diamantado 100mm p/ Cerâmica/Vidro/Porcelanato Areia 15mm c/ Anel 20mm",
+      "price": 23.99,
+      "originalPrice": 35.9,
+      "discountPercent": 33.2,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260n-mliqcuxma1hg70",
+      "url": "https://s.shopee.com.br/7VIL9geevv",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2949,
+      "seller": "K7mart",
+      "category": "Ferramentas",
+      "hot": true
     },
     {
       "id": "54967366461",
@@ -314,31 +234,31 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58209212381",
-      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
-      "price": 17.98,
-      "originalPrice": 21.98,
-      "discountPercent": 18.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
-      "url": "https://s.shopee.com.br/5VXKcxlt9f",
+      "id": "41781797063",
+      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
+      "price": 19.92,
+      "originalPrice": 23.98,
+      "discountPercent": 16.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
+      "url": "https://s.shopee.com.br/3g5caaQ9Ec",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 478,
-      "seller": "PENGFA TECH LTDA",
-      "category": "Ferramentas"
+      "rating": 4.9,
+      "salesCount": 53,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
     },
     {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/3g5canGUv8",
+      "id": "23398654174",
+      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
+      "price": 49.9,
+      "originalPrice": 58.9,
+      "discountPercent": 15.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
+      "url": "https://s.shopee.com.br/1BOHcBv4vs",
       "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2728,
-      "seller": "AB STORE - ME",
+      "rating": 4.9,
+      "salesCount": 3199,
+      "seller": "MUNDO INFANTIL ",
       "category": "Moda"
     }
   ]
