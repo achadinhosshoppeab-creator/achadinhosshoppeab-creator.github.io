@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:21:12.465Z",
+  "updatedAt": "2026-12-01T05:52:41.098Z",
   "offers": [
     {
       "id": "19259956668",
@@ -482,6 +482,21 @@
       "salesCount": 9441,
       "official": true,
       "seller": "INSIDER",
+      "category": "Moda"
+    },
+    {
+      "id": "29031605598",
+      "title": "Bota Feminina GiGiL Montaria Cano Alto Bico Fino Salto Bloco Detalhe Metal Elegante Sofisticado",
+      "price": 49.99,
+      "originalPrice": 69.99,
+      "discountPercent": 28.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m84ygycx0nhte8",
+      "url": "https://s.shopee.com.br/5fqh2j3R1H",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 943,
+      "official": true,
+      "seller": "GiGiL",
       "category": "Moda"
     },
     {
