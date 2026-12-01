@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:18:57.620Z",
+  "updatedAt": "2026-12-01T04:49:34.563Z",
   "offers": [
     {
       "id": "19259956668",
@@ -456,6 +456,21 @@
       "category": "Cozinha"
     },
     {
+      "id": "23793879757",
+      "title": "Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
+      "url": "https://s.shopee.com.br/114rPtHmQo",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 8814,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda"
+    },
+    {
       "id": "22493863963",
       "title": "The Perfect Top Insider",
       "price": 74,
@@ -525,6 +540,20 @@
       "salesCount": 51,
       "seller": "YELLOW LASER 3",
       "category": "Presentes e papelaria"
+    },
+    {
+      "id": "23398654174",
+      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
+      "price": 49.9,
+      "originalPrice": 58.9,
+      "discountPercent": 15.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
+      "url": "https://s.shopee.com.br/1BOHcBv4vs",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3208,
+      "seller": "MUNDO INFANTIL ",
+      "category": "Moda"
     }
   ]
 }
