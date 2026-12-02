@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:56:32.976Z",
+  "updatedAt": "2026-12-02T10:27:11.388Z",
   "offers": [
     {
       "id": "29564832567",
@@ -29,20 +29,6 @@
       "salesCount": 981,
       "seller": "Haute Decor",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58205100450",
-      "title": "Creme Firmador com Colágeno e Q10 250ml - Firmeza, Hidratação e Rejuvenescimento",
-      "price": 19.8,
-      "originalPrice": 37.96,
-      "discountPercent": 47.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mw6111t38rgi27",
-      "url": "https://s.shopee.com.br/3qP7ZmttLS",
-      "rating": 4.8,
-      "salesCount": 2739,
-      "seller": "Ela&Ela",
-      "category": "Beleza",
       "hot": true
     },
     {
@@ -100,7 +86,8 @@
       "rating": 4.7,
       "salesCount": 1431,
       "seller": "IVALAR",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "52664692788",
@@ -159,36 +146,6 @@
       "category": "Moda"
     },
     {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 20.16,
-      "originalPrice": 27.89,
-      "discountPercent": 27.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/W8fbZigTq",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4692,
-      "seller": "Larsul",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 20.16,
-      "originalPrice": 27.89,
-      "discountPercent": 27.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/gS5nsi38v",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4503,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "18797677549",
       "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
       "price": 233.29,
@@ -232,20 +189,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/8VAx8Ng7ec",
-      "rating": 4.9,
-      "salesCount": 6758,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "40752263772",
       "title": "Modelador de Cachos Mondial Infinity EM-12 Bivolt",
       "price": 62.59,
@@ -274,20 +217,6 @@
       "category": "Pet e bebê"
     },
     {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 45.99,
-      "originalPrice": 63.99,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/2VtjzExKrZ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1656,
-      "seller": "YiMarket",
-      "category": "Ferramentas"
-    },
-    {
       "id": "22003404130",
       "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
       "price": 26.97,
@@ -299,7 +228,8 @@
       "salesCount": 489,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "20999580796",
@@ -345,34 +275,6 @@
       "hot": true
     },
     {
-      "id": "21299179885",
-      "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
-      "price": 589,
-      "originalPrice": 699,
-      "discountPercent": 15.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba",
-      "url": "https://s.shopee.com.br/gS5ns03J9",
-      "rating": 4.9,
-      "salesCount": 634,
-      "official": true,
-      "seller": "Eletricario Loja Oficial",
-      "category": "Ferramentas"
-    },
-    {
-      "id": "21098988899",
-      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
-      "price": 99.98,
-      "originalPrice": 119.98,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
-      "url": "https://s.shopee.com.br/qlW0HW3QW",
-      "rating": 4.9,
-      "salesCount": 3520,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
-    },
-    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -403,6 +305,21 @@
       "category": "Cozinha"
     },
     {
+      "id": "23793879757",
+      "title": "Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuv-mimqz9sdyk8zd7",
+      "url": "https://s.shopee.com.br/9Kk4A5JxSl",
+      "rating": 4.9,
+      "salesCount": 8683,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "22493863963",
       "title": "The Perfect Top Insider",
       "price": 74,
@@ -418,45 +335,18 @@
       "category": "Moda"
     },
     {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/2BGtamLR4P",
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/LpFPRA4rO",
       "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2728,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
-    },
-    {
-      "id": "18999242314",
-      "title": "Óculos Vr Box 2.0 Realidade Virtual + Controle Cardboard 3d Bluetooth",
-      "price": 47.44,
-      "originalPrice": 56.97,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zk-mkjftt3hslc700",
-      "url": "https://s.shopee.com.br/4fyEZIzvIM",
-      "rating": 4.5,
-      "salesCount": 1139,
-      "seller": "LuxeElectra",
-      "category": "Eletrônicos"
-    },
-    {
-      "id": "23398654174",
-      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
-      "price": 49.9,
-      "originalPrice": 58.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
-      "url": "https://s.shopee.com.br/7fbq8s4tAu",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3199,
-      "seller": "MUNDO INFANTIL ",
-      "category": "Moda"
+      "rating": 4.8,
+      "salesCount": 478,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
     }
   ]
 }
