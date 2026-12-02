@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:41:12.801Z",
+  "updatedAt": "2026-12-02T15:01:07.808Z",
   "offers": [
     {
       "id": "19259956668",
@@ -14,77 +14,6 @@
       "salesCount": 981,
       "seller": "Haute Decor",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "47810770730",
-      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
-      "price": 21.9,
-      "originalPrice": 27.9,
-      "discountPercent": 21.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
-      "url": "https://s.shopee.com.br/3g5hNJYASd",
-      "rating": 4.8,
-      "salesCount": 1748,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "52664692788",
-      "title": "Kriska Desodorante Colônia Miniatura 25 ml",
-      "price": 39.95,
-      "originalPrice": 54,
-      "discountPercent": 26,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259a-mr0o1qwmce1841",
-      "url": "https://s.shopee.com.br/AUw26dTRPX",
-      "rating": 4.9,
-      "salesCount": 870,
-      "official": true,
-      "seller": "NATURA",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/9fMuWMOSuH",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 454,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "9743783509",
-      "title": "Chapéu Panamá Shantung Palha com Faixa Preta Unissex",
-      "price": 31.43,
-      "originalPrice": 37.9,
-      "discountPercent": 17.1,
-      "imageUrl": "https://cf.shopee.com.br/file/e5f932e92739e1407a943c717eab7fa1",
-      "url": "https://s.shopee.com.br/2Vtk1VOVz1",
-      "rating": 4.8,
-      "salesCount": 1194,
-      "seller": "Chapelaria Vintage",
-      "category": "Moda"
-    },
-    {
-      "id": "49461335892",
-      "title": "Kit 5 Suportes de Parede para Pendurar Capacete de Moto Bike Gancho para Jaqueta Boné Chaves e Acessórios",
-      "price": 19.58,
-      "originalPrice": 30.12,
-      "discountPercent": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mosfeesglyx276",
-      "url": "https://s.shopee.com.br/1LhmdMSxLo",
-      "rating": 4.9,
-      "salesCount": 1006,
-      "seller": "GAARC",
-      "category": "Moda",
       "hot": true
     },
     {
@@ -129,21 +58,23 @@
       "rating": 4.9,
       "salesCount": 4151,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos"
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
-      "id": "21098988899",
-      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
-      "price": 99.98,
-      "originalPrice": 119.98,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
-      "url": "https://s.shopee.com.br/qlW0HW3QW",
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 23.69,
+      "originalPrice": 30.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/40iXlwAUo1",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 3520,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
+      "salesCount": 1977,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "13111211968",
@@ -158,36 +89,7 @@
       "salesCount": 3711,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
-      "id": "23793879757",
-      "title": "Daily T-shirt Insider",
-      "price": 75,
-      "originalPrice": 104.25,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zte-mimqypxh1jwm67",
-      "url": "https://s.shopee.com.br/9Kk4A5JxSl",
-      "rating": 4.9,
-      "salesCount": 8683,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "22493863963",
-      "title": "The Perfect Top Insider",
-      "price": 74,
-      "originalPrice": 99,
-      "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mg4ozi8uwhsa2c",
-      "url": "https://s.shopee.com.br/114wCcUkYp",
-      "rating": 4.9,
-      "salesCount": 9605,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -202,7 +104,23 @@
       "rating": 4.6,
       "salesCount": 2728,
       "seller": "AB STORE - ME",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "23398654174",
+      "title": "Calça Jeans Infantil  Wide Leg Cargo Black Juvenil 6 ao 14  ALTO PADRÃO LINHA PREMIUM",
+      "price": 49.9,
+      "originalPrice": 58.9,
+      "discountPercent": 15.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhur5wacvep7d",
+      "url": "https://s.shopee.com.br/7fbq8s4tAu",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3199,
+      "seller": "MUNDO INFANTIL ",
+      "category": "Moda",
+      "hot": true
     }
   ]
 }
