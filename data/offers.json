@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:24:49.832Z",
+  "updatedAt": "2026-12-02T09:56:32.976Z",
   "offers": [
     {
       "id": "29564832567",
@@ -47,7 +47,7 @@
     },
     {
       "id": "27438255053",
-      "title": "Ampola LILYEVE Grow:Turn Exosome Brush , 9 Tipos/30ml , 100ml (Prime , Cápsula De Colágeno Rosa , Ácido Hialurônico Azul , Ouro 5X , Black Plus , Peptídeo De Cafeína , BIOTIN RED GINSENG PDRN)",
+      "title": "LILYEVE Grow : Ampola Turn Brush 10 Tipos/30ml , 100ml , Recarga 90ml (Exosome , Prime , Colágeno Rosa , Hialurônico Azul , Ouro 5X , Black Plus , Peptídeo De Cafeína , Biotina Ginseng Vermelho PDRN)",
       "price": 55.99,
       "originalPrice": 74.31,
       "discountPercent": 24.7,
@@ -59,6 +59,20 @@
       "official": true,
       "seller": "GLORY OF SEOUL",
       "category": "Beleza"
+    },
+    {
+      "id": "47810770730",
+      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
+      "price": 21.9,
+      "originalPrice": 27.9,
+      "discountPercent": 21.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
+      "url": "https://s.shopee.com.br/3g5hNJYASd",
+      "rating": 4.8,
+      "salesCount": 1748,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização"
     },
     {
       "id": "28867680104",
@@ -260,6 +274,20 @@
       "category": "Pet e bebê"
     },
     {
+      "id": "58212047034",
+      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
+      "price": 45.99,
+      "originalPrice": 63.99,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
+      "url": "https://s.shopee.com.br/2VtjzExKrZ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1656,
+      "seller": "YiMarket",
+      "category": "Ferramentas"
+    },
+    {
       "id": "22003404130",
       "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
       "price": 26.97,
@@ -286,6 +314,20 @@
       "salesCount": 4151,
       "seller": "TRADENO ECOMERCE",
       "category": "Eletrônicos"
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 23.69,
+      "originalPrice": 30.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/40iXlwAUo1",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1977,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização"
     },
     {
       "id": "58200848418",
@@ -361,20 +403,6 @@
       "category": "Cozinha"
     },
     {
-      "id": "23793879757",
-      "title": "Daily T-shirt Insider",
-      "price": 75,
-      "originalPrice": 104.25,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvr-mimqzej64v0h61",
-      "url": "https://s.shopee.com.br/9Kk4A5JxSl",
-      "rating": 4.9,
-      "salesCount": 8683,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda"
-    },
-    {
       "id": "22493863963",
       "title": "The Perfect Top Insider",
       "price": 74,
@@ -388,20 +416,6 @@
       "official": true,
       "seller": "INSIDER",
       "category": "Moda"
-    },
-    {
-      "id": "58209212381",
-      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
-      "price": 17.98,
-      "originalPrice": 21.98,
-      "discountPercent": 18.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
-      "url": "https://s.shopee.com.br/LpFPRA4rO",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 478,
-      "seller": "PENGFA TECH LTDA",
-      "category": "Ferramentas"
     },
     {
       "id": "22897647269",
