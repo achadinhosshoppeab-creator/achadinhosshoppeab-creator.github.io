@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:40:06.570Z",
+  "updatedAt": "2026-12-03T04:11:46.781Z",
   "offers": [
     {
       "id": "19259956668",
@@ -85,20 +85,6 @@
       "salesCount": 5527,
       "official": true,
       "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
-    },
-    {
-      "id": "58211442575",
-      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
-      "price": 33.1,
-      "originalPrice": 49.28,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
-      "url": "https://s.shopee.com.br/50b6WZgO5O",
-      "rating": 5,
-      "salesCount": 774,
-      "official": true,
-      "seller": "NATURA",
       "category": "Beleza"
     },
     {
@@ -260,20 +246,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/20xUxDsIwo",
-      "rating": 4.9,
-      "salesCount": 6883,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "55465012839",
       "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
       "price": 16.88,
@@ -300,6 +272,20 @@
       "official": true,
       "seller": "GiGiL",
       "category": "Moda"
+    },
+    {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 26.97,
+      "originalPrice": 39.2,
+      "discountPercent": 31.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/70MAyW6Zro",
+      "rating": 4.8,
+      "salesCount": 481,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
     },
     {
       "id": "20999580796",
@@ -342,20 +328,6 @@
       "salesCount": 1999,
       "seller": "Ulife.Loja.Oficial",
       "category": "Casa e organização"
-    },
-    {
-      "id": "23892413591",
-      "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
-      "price": 94.9,
-      "originalPrice": 119.98,
-      "discountPercent": 20.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsjz9ggk6xot07",
-      "url": "https://s.shopee.com.br/LpGy0Fos5",
-      "rating": 4.9,
-      "salesCount": 1887,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
     },
     {
       "id": "21098988899",
@@ -443,20 +415,6 @@
       "salesCount": 2755,
       "seller": "AB STORE - ME",
       "category": "Moda"
-    },
-    {
-      "id": "41781797063",
-      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
-      "price": 19.92,
-      "originalPrice": 23.98,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
-      "url": "https://s.shopee.com.br/907FHtS6Wz",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 59,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
     }
   ]
 }
