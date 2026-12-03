@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:42:38.531Z",
+  "updatedAt": "2026-12-03T05:14:15.198Z",
   "offers": [
     {
       "id": "19259956668",
@@ -160,36 +160,6 @@
       "category": "Moda"
     },
     {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 20.16,
-      "originalPrice": 27.89,
-      "discountPercent": 27.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/1qe4knQtql",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4549,
-      "seller": "Larsul",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 20.16,
-      "originalPrice": 27.89,
-      "discountPercent": 27.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/2LaLLiOzpu",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4448,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "49461335892",
       "title": "Kit 5 Suportes de Parede para Pendurar Capacete de Moto Bike Gancho para Jaqueta Boné Chaves e Acessórios",
       "price": 19.58,
@@ -233,20 +203,6 @@
       "hot": true
     },
     {
-      "id": "41401579365",
-      "title": "Kit 3 Potes De Vidro Hermético P, M e G Refratário",
-      "price": 30.99,
-      "originalPrice": 39.99,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mu3yqb7qw9vn2e",
-      "url": "https://s.shopee.com.br/BVqljXFEX",
-      "rating": 4.9,
-      "salesCount": 4346,
-      "official": true,
-      "seller": "SELLNEEDS",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58216689260",
       "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
       "price": 105.99,
@@ -259,6 +215,20 @@
       "official": true,
       "seller": "Cerave - Loja Oficial",
       "category": "Beleza"
+    },
+    {
+      "id": "55465012839",
+      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+      "price": 16.88,
+      "originalPrice": 23.87,
+      "discountPercent": 29.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
+      "url": "https://s.shopee.com.br/9AQfUS7fhJ",
+      "rating": 4.9,
+      "salesCount": 348,
+      "official": true,
+      "seller": "mypetone",
+      "category": "Pet e bebê"
     },
     {
       "id": "9315675115",
@@ -286,7 +256,8 @@
       "salesCount": 481,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "20999580796",
@@ -303,20 +274,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "21299179885",
-      "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
-      "price": 549.9,
-      "originalPrice": 681.5,
-      "discountPercent": 19.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba",
-      "url": "https://s.shopee.com.br/907FHwmPTu",
-      "rating": 4.9,
-      "salesCount": 640,
-      "official": true,
-      "seller": "Eletricario Loja Oficial",
-      "category": "Ferramentas"
-    },
-    {
       "id": "18997982042",
       "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
       "price": 23.69,
@@ -329,6 +286,20 @@
       "salesCount": 1999,
       "seller": "Ulife.Loja.Oficial",
       "category": "Casa e organização"
+    },
+    {
+      "id": "21299179885",
+      "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
+      "price": 549.9,
+      "originalPrice": 664,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba",
+      "url": "https://s.shopee.com.br/907FHwmPTu",
+      "rating": 4.9,
+      "salesCount": 640,
+      "official": true,
+      "seller": "Eletricario Loja Oficial",
+      "category": "Ferramentas"
     },
     {
       "id": "23892413591",
@@ -386,7 +357,8 @@
       "salesCount": 8571,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "22493863963",
@@ -396,7 +368,6 @@
       "discountPercent": 25.3,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd4k-m7wmqzkvz4x3e4",
       "url": "https://s.shopee.com.br/70MAuRLGOj",
-      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 9815,
       "official": true,
