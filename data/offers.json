@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-03T15:24:42.364Z",
+  "updatedAt": "2026-12-03T15:46:36.155Z",
   "offers": [
+    {
+      "id": "19259956668",
+      "title": "Kit 2 Abajur Clássico de Cabeceira MDF Madeira Luminária de Mesa Quarto Sala Decoração",
+      "price": 49.8,
+      "originalPrice": 118.57,
+      "discountPercent": 58,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mvz24twvo64j32",
+      "url": "https://s.shopee.com.br/7fbs56PgOi",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1017,
+      "seller": "Haute Decor",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "47810770730",
+      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
+      "price": 21.9,
+      "originalPrice": 27.9,
+      "discountPercent": 21.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
+      "url": "https://s.shopee.com.br/AKccuSnAZV",
+      "rating": 4.8,
+      "salesCount": 1653,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "28867680104",
+      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
+      "price": 74.99,
+      "originalPrice": 92.68,
+      "discountPercent": 19.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
+      "url": "https://s.shopee.com.br/1BONxfn59a",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1799,
+      "official": true,
+      "seller": "GLORY OF SEOUL",
+      "category": "Beleza"
+    },
+    {
+      "id": "43133292290",
+      "title": "Celimax The Vita A Retinal Shot Tightening Dual Cream 50ml",
+      "price": 157,
+      "originalPrice": 193,
+      "discountPercent": 18.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mruwqdhh4d1j2a",
+      "url": "https://s.shopee.com.br/6fjKVmS8zx",
+      "rating": 5,
+      "salesCount": 352,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza"
+    },
+    {
+      "id": "25293647491",
+      "title": "Celimax The Vita A Retinal Shot Tightening Booster 15ml",
+      "price": 111,
+      "originalPrice": 136,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-825ai-mr9pynhmd43k22",
+      "url": "https://s.shopee.com.br/1qe4khtn9A",
+      "rating": 5,
+      "salesCount": 14938,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza"
+    },
     {
       "id": "58211442575",
       "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
@@ -17,6 +89,49 @@
       "hot": true
     },
     {
+      "id": "22794335804",
+      "title": "Espelho Redondo Decorativo com Moldura Para Sala Quarto Banheiro",
+      "price": 33.99,
+      "originalPrice": 82.9,
+      "discountPercent": 59,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmeyzj2nqivc6",
+      "url": "https://s.shopee.com.br/1LhoBx31Wl",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 702,
+      "seller": "HJL Company",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "58213134129",
+      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
+      "price": 22.99,
+      "originalPrice": 39.99,
+      "discountPercent": 42.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
+      "url": "https://s.shopee.com.br/7Kz1KxyK8g",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 414,
+      "seller": "NEJ SHOP",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "9743783509",
+      "title": "Chapéu Panamá Shantung Palha com Faixa Preta Unissex",
+      "price": 31.43,
+      "originalPrice": 37.9,
+      "discountPercent": 17.1,
+      "imageUrl": "https://cf.shopee.com.br/file/e5f932e92739e1407a943c717eab7fa1",
+      "url": "https://s.shopee.com.br/30q294eoVi",
+      "rating": 4.8,
+      "salesCount": 1219,
+      "seller": "Chapelaria Vintage",
+      "category": "Moda"
+    },
+    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 29.67,
@@ -28,7 +143,21 @@
       "salesCount": 2513,
       "official": true,
       "seller": "Primacial",
-      "category": "Beleza",
+      "category": "Beleza"
+    },
+    {
+      "id": "20999381894",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 20.16,
+      "originalPrice": 27.89,
+      "discountPercent": 27.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
+      "url": "https://s.shopee.com.br/2LaLLiOzpu",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4448,
+      "seller": "Life Hack Homeware",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -47,18 +176,61 @@
       "hot": true
     },
     {
-      "id": "55465012839",
-      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
-      "price": 16.88,
-      "originalPrice": 23.87,
-      "discountPercent": 29.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
-      "url": "https://s.shopee.com.br/6VPv83B2Np",
+      "id": "58212047034",
+      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
+      "price": 42.99,
+      "originalPrice": 63.99,
+      "discountPercent": 32.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
+      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 348,
+      "salesCount": 1680,
+      "seller": "YiMarket",
+      "category": "Ferramentas",
+      "hot": true
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/20xUxDsIwo",
+      "rating": 4.9,
+      "salesCount": 6883,
       "official": true,
-      "seller": "mypetone",
-      "category": "Pet e bebê",
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
+      "id": "9315675115",
+      "title": "Bota Texana GiGiL Feminina Cano Alto Salto Médio Western Bordada",
+      "price": 93.49,
+      "originalPrice": 113.8,
+      "discountPercent": 17.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
+      "url": "https://s.shopee.com.br/AKccsZYUXh",
+      "rating": 4.9,
+      "salesCount": 379,
+      "official": true,
+      "seller": "GiGiL",
+      "category": "Moda"
+    },
+    {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 26.97,
+      "originalPrice": 39.2,
+      "discountPercent": 31.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/70MAyW6Zro",
+      "rating": 4.8,
+      "salesCount": 481,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -73,8 +245,21 @@
       "rating": 4.9,
       "salesCount": 4299,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos",
-      "hot": true
+      "category": "Eletrônicos"
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 23.69,
+      "originalPrice": 30.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/gS7OiA1Pa",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1999,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização"
     },
     {
       "id": "52653471245",
@@ -89,8 +274,7 @@
       "salesCount": 996,
       "official": true,
       "seller": "LuvinCo",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     }
   ]
 }
