@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:45:08.447Z",
+  "updatedAt": "2026-12-03T06:17:24.117Z",
   "offers": [
     {
       "id": "19259956668",
@@ -430,20 +430,6 @@
       "salesCount": 480,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/6An3uv6IRB",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2755,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
     },
     {
       "id": "41781797063",
