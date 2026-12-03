@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-03T02:05:36.718Z",
+  "updatedAt": "2026-12-03T02:37:10.426Z",
   "offers": [
-    {
-      "id": "19259956668",
-      "title": "Kit 2 Abajur Clássico de Cabeceira MDF Madeira Luminária de Mesa Quarto Sala Decoração",
-      "price": 49.8,
-      "originalPrice": 118.57,
-      "discountPercent": 58,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mvz24twvo64j32",
-      "url": "https://s.shopee.com.br/8pnnWpjEi5",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1017,
-      "seller": "Haute Decor",
-      "category": "Casa e organização",
-      "hot": true
-    },
     {
       "id": "27438255053",
       "title": "LILYEVE Grow : Ampola Turn Brush 10 Tipos/30ml , 100ml , Recarga 90ml (Exosome , Prime , Colágeno Rosa , Hialurônico Azul , Ouro 5X , Black Plus , Peptídeo De Cafeína , Biotina Ginseng Vermelho PDRN)",
@@ -30,6 +15,20 @@
       "official": true,
       "seller": "GLORY OF SEOUL",
       "category": "Beleza"
+    },
+    {
+      "id": "47810770730",
+      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
+      "price": 21.9,
+      "originalPrice": 27.9,
+      "discountPercent": 21.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
+      "url": "https://s.shopee.com.br/3g5hNJYASd",
+      "rating": 4.8,
+      "salesCount": 1653,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização"
     },
     {
       "id": "28867680104",
@@ -62,20 +61,6 @@
       "hot": true
     },
     {
-      "id": "58201935471",
-      "title": "Tapete Antiderrapante Box Banheiro Luxo Vazado Idoso IVALAR 40x50 cm",
-      "price": 29.9,
-      "originalPrice": 43.97,
-      "discountPercent": 32,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi979t7hnke91b",
-      "url": "https://s.shopee.com.br/6q2jiN2FCy",
-      "rating": 4.7,
-      "salesCount": 1417,
-      "seller": "IVALAR",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "47856315499",
       "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
       "price": 39.99,
@@ -88,6 +73,21 @@
       "salesCount": 643,
       "seller": "R.s.arranjosdecor",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22794335804",
+      "title": "Espelho Redondo Decorativo com Moldura Para Sala Quarto Banheiro",
+      "price": 33.99,
+      "originalPrice": 82.9,
+      "discountPercent": 59,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmeyzj2nqivc6",
+      "url": "https://s.shopee.com.br/7VIQogjP2T",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 702,
+      "seller": "HJL Company",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "58213134129",
@@ -103,6 +103,19 @@
       "seller": "NEJ SHOP",
       "category": "Cozinha",
       "hot": true
+    },
+    {
+      "id": "9743783509",
+      "title": "Chapéu Panamá Shantung Palha com Faixa Preta Unissex",
+      "price": 31.43,
+      "originalPrice": 37.9,
+      "discountPercent": 17.1,
+      "imageUrl": "https://cf.shopee.com.br/file/e5f932e92739e1407a943c717eab7fa1",
+      "url": "https://s.shopee.com.br/2Vtk1VOVz1",
+      "rating": 4.8,
+      "salesCount": 1219,
+      "seller": "Chapelaria Vintage",
+      "category": "Moda"
     },
     {
       "id": "52664692788",
@@ -149,6 +162,20 @@
       "hot": true
     },
     {
+      "id": "49461335892",
+      "title": "Kit 5 Suportes de Parede para Pendurar Capacete de Moto Bike Gancho para Jaqueta Boné Chaves e Acessórios",
+      "price": 19.58,
+      "originalPrice": 30.12,
+      "discountPercent": 35,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mosfeesglyx276",
+      "url": "https://s.shopee.com.br/1LhmdMSxLo",
+      "rating": 4.9,
+      "salesCount": 992,
+      "seller": "GAARC",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "58263021202",
       "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
       "price": 45.9,
@@ -160,8 +187,78 @@
       "rating": 4.9,
       "salesCount": 3228,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "58212047034",
+      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
+      "price": 42.99,
+      "originalPrice": 63.99,
+      "discountPercent": 32.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
+      "url": "https://s.shopee.com.br/2VtjzExKrZ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1680,
+      "seller": "YiMarket",
+      "category": "Ferramentas",
       "hot": true
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/8VAx8Ng7ec",
+      "rating": 4.9,
+      "salesCount": 6883,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
+      "id": "55465012839",
+      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+      "price": 16.88,
+      "originalPrice": 23.87,
+      "discountPercent": 29.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
+      "url": "https://s.shopee.com.br/8VAx8RIv5i",
+      "rating": 4.9,
+      "salesCount": 348,
+      "official": true,
+      "seller": "mypetone",
+      "category": "Pet e bebê"
+    },
+    {
+      "id": "9315675115",
+      "title": "Bota Texana GiGiL Feminina Cano Alto Salto Médio Western Bordada",
+      "price": 93.49,
+      "originalPrice": 113.8,
+      "discountPercent": 17.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
+      "url": "https://s.shopee.com.br/2Vtk3gr5zT",
+      "rating": 4.9,
+      "salesCount": 379,
+      "official": true,
+      "seller": "GiGiL",
+      "category": "Moda"
+    },
+    {
+      "id": "22693100347",
+      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
+      "price": 78.99,
+      "originalPrice": 115.99,
+      "discountPercent": 31.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
+      "url": "https://s.shopee.com.br/80EdvPt5bv",
+      "rating": 4.9,
+      "salesCount": 2422,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     },
     {
       "id": "20999580796",
@@ -234,6 +331,21 @@
       "category": "Beleza"
     },
     {
+      "id": "52653471245",
+      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
+      "url": "https://s.shopee.com.br/LpFPS4nCD",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 996,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
+    },
+    {
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
@@ -303,6 +415,19 @@
       "salesCount": 1195,
       "seller": "LuxeElectra",
       "category": "Eletrônicos"
+    },
+    {
+      "id": "22098874077",
+      "title": "Areia Higiênica Biodegradável Catbio 12 Kg (3 pacotes de 4 kg) - Max Clean - Grãos Finos - novo",
+      "price": 124.9,
+      "originalPrice": 146.9,
+      "discountPercent": 15,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdxnq2dguwht29",
+      "url": "https://s.shopee.com.br/40iXmAIWMK",
+      "rating": 4.9,
+      "salesCount": 7653,
+      "seller": "petpremier",
+      "category": "Pet e bebê"
     }
   ]
 }
