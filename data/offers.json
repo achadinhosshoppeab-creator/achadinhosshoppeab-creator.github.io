@@ -1,18 +1,20 @@
 {
-  "updatedAt": "2026-12-03T09:56:28.467Z",
+  "updatedAt": "2026-12-03T10:27:08.078Z",
   "offers": [
     {
-      "id": "19259956668",
-      "title": "Kit 2 Abajur Clássico de Cabeceira MDF Madeira Luminária de Mesa Quarto Sala Decoração",
-      "price": 49.8,
-      "originalPrice": 118.57,
-      "discountPercent": 58,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mvz24twvo64j32",
-      "url": "https://s.shopee.com.br/7fbs56PgOi",
-      "rating": 4.8,
-      "salesCount": 1017,
-      "seller": "Haute Decor",
-      "category": "Casa e organização",
+      "id": "29564832567",
+      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
+      "price": 45.5,
+      "originalPrice": 119,
+      "discountPercent": 61.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
+      "url": "https://s.shopee.com.br/qlXZ3oLpU",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1994,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -72,35 +74,6 @@
       "official": true,
       "seller": "koksara.kbeauty",
       "category": "Beleza"
-    },
-    {
-      "id": "58211442575",
-      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
-      "price": 33.1,
-      "originalPrice": 49.28,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
-      "url": "https://s.shopee.com.br/50b6WZgO5O",
-      "rating": 5,
-      "salesCount": 774,
-      "official": true,
-      "seller": "NATURA",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/9Kk5gcsKEX",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 643,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
     },
     {
       "id": "22794335804",
@@ -190,20 +163,6 @@
       "hot": true
     },
     {
-      "id": "58263021202",
-      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
-      "price": 45.9,
-      "originalPrice": 59.8,
-      "discountPercent": 23.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
-      "url": "https://s.shopee.com.br/3qP98WrCg9",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3228,
-      "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58212047034",
       "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
       "price": 42.99,
@@ -231,6 +190,34 @@
       "official": true,
       "seller": "SELLNEEDS",
       "category": "Casa e organização"
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/20xUxDsIwo",
+      "rating": 4.9,
+      "salesCount": 6883,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
+      "id": "55465012839",
+      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+      "price": 16.88,
+      "originalPrice": 23.87,
+      "discountPercent": 29.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
+      "url": "https://s.shopee.com.br/9AQfUS7fhJ",
+      "rating": 4.9,
+      "salesCount": 348,
+      "official": true,
+      "seller": "mypetone",
+      "category": "Pet e bebê"
     },
     {
       "id": "9315675115",
@@ -275,20 +262,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "18997982042",
-      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
-      "price": 23.69,
-      "originalPrice": 30.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
-      "url": "https://s.shopee.com.br/gS7OiA1Pa",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1999,
-      "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização"
-    },
-    {
       "id": "21299179885",
       "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
       "price": 549.9,
@@ -301,20 +274,6 @@
       "official": true,
       "seller": "Eletricario Loja Oficial",
       "category": "Ferramentas"
-    },
-    {
-      "id": "23892413591",
-      "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
-      "price": 94.9,
-      "originalPrice": 119.98,
-      "discountPercent": 20.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsjz9ggk6xot07",
-      "url": "https://s.shopee.com.br/LpGy0Fos5",
-      "rating": 4.9,
-      "salesCount": 1887,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
     },
     {
       "id": "21098988899",
@@ -347,47 +306,19 @@
     },
     {
       "id": "23793879757",
-      "title": "Daily T-shirt Insider",
+      "title": "Camiseta Daily T-shirt Insider",
       "price": 75,
       "originalPrice": 104.25,
       "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258b-mr9etewst7np93",
       "url": "https://s.shopee.com.br/1gKeYeEhAR",
       "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 8571,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda"
-    },
-    {
-      "id": "22493863963",
-      "title": "The Perfect Top Insider",
-      "price": 74,
-      "originalPrice": 99,
-      "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a5-mg4na21nlg5q74",
-      "url": "https://s.shopee.com.br/70MAuRLGOj",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 9815,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda"
-    },
-    {
-      "id": "58209212381",
-      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
-      "price": 17.98,
-      "originalPrice": 21.98,
-      "discountPercent": 18.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
-      "url": "https://s.shopee.com.br/AAJCgIUGN8",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 480,
-      "seller": "PENGFA TECH LTDA",
-      "category": "Ferramentas"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "22897647269",
