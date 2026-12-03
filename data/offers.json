@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:53:19.473Z",
+  "updatedAt": "2026-12-03T09:25:08.789Z",
   "offers": [
     {
       "id": "19259956668",
@@ -16,21 +16,6 @@
       "hot": true
     },
     {
-      "id": "27438255053",
-      "title": "LILYEVE Grow : Ampola Turn Brush 10 Tipos/30ml , 100ml , Recarga 90ml (Exosome , Prime , Colágeno Rosa , Hialurônico Azul , Ouro 5X , Black Plus , Peptídeo De Cafeína , Biotina Ginseng Vermelho PDRN)",
-      "price": 57.99,
-      "originalPrice": 74.31,
-      "discountPercent": 22,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mw8bt4ba5ukl0b",
-      "url": "https://s.shopee.com.br/3VmIjxeCQG",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1544,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
-    },
-    {
       "id": "47810770730",
       "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
       "price": 21.9,
@@ -43,35 +28,6 @@
       "official": true,
       "seller": "Adora ",
       "category": "Casa e organização"
-    },
-    {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 74.99,
-      "originalPrice": 92.68,
-      "discountPercent": 19.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/1BONxfn59a",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1799,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
-    },
-    {
-      "id": "43133292290",
-      "title": "Celimax The Vita A Retinal Shot Tightening Dual Cream 50ml",
-      "price": 157,
-      "originalPrice": 193,
-      "discountPercent": 18.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mruwqdhh4d1j2a",
-      "url": "https://s.shopee.com.br/6fjKVmS8zx",
-      "rating": 5,
-      "salesCount": 352,
-      "official": true,
-      "seller": "koksara.kbeauty",
-      "category": "Beleza"
     },
     {
       "id": "25293647491",
@@ -232,21 +188,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 42.99,
-      "originalPrice": 63.99,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/BVqligNaI",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1680,
-      "seller": "YiMarket",
-      "category": "Ferramentas",
-      "hot": true
-    },
-    {
       "id": "41401579365",
       "title": "Kit 3 Potes De Vidro Hermético P, M e G Refratário",
       "price": 30.99,
@@ -258,7 +199,8 @@
       "salesCount": 4346,
       "official": true,
       "seller": "SELLNEEDS",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "58216689260",
@@ -303,20 +245,6 @@
       "category": "Moda"
     },
     {
-      "id": "22003404130",
-      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
-      "price": 26.97,
-      "originalPrice": 39.2,
-      "discountPercent": 31.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
-      "url": "https://s.shopee.com.br/70MAyW6Zro",
-      "rating": 4.8,
-      "salesCount": 481,
-      "official": true,
-      "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
       "id": "20999580796",
       "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
       "price": 39.88,
@@ -331,20 +259,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "18997982042",
-      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
-      "price": 23.69,
-      "originalPrice": 30.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
-      "url": "https://s.shopee.com.br/gS7OiA1Pa",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1999,
-      "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização"
-    },
-    {
       "id": "21299179885",
       "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
       "price": 549.9,
@@ -357,6 +271,20 @@
       "official": true,
       "seller": "Eletricario Loja Oficial",
       "category": "Ferramentas"
+    },
+    {
+      "id": "23892413591",
+      "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
+      "price": 94.9,
+      "originalPrice": 119.98,
+      "discountPercent": 20.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsjz9ggk6xot07",
+      "url": "https://s.shopee.com.br/LpGy0Fos5",
+      "rating": 4.9,
+      "salesCount": 1887,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "21098988899",
@@ -388,27 +316,12 @@
       "category": "Casa e organização"
     },
     {
-      "id": "23793879757",
-      "title": "Daily T-shirt Insider",
-      "price": 75,
-      "originalPrice": 104.25,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
-      "url": "https://s.shopee.com.br/1gKeYeEhAR",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 8571,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda"
-    },
-    {
       "id": "22493863963",
       "title": "The Perfect Top Insider",
       "price": 74,
       "originalPrice": 99,
       "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ip-mfo1ct0dpatoc3",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a5-mg4na21nlg5q74",
       "url": "https://s.shopee.com.br/70MAuRLGOj",
       "hasVariantPrices": true,
       "rating": 4.9,
