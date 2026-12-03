@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:01:38.787Z",
+  "updatedAt": "2026-12-03T01:23:23.663Z",
   "offers": [
     {
       "id": "19259956668",
@@ -29,22 +29,7 @@
       "salesCount": 1544,
       "official": true,
       "seller": "GLORY OF SEOUL",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "47810770730",
-      "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
-      "price": 21.9,
-      "originalPrice": 27.9,
-      "discountPercent": 21.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-moe991hva9z909",
-      "url": "https://s.shopee.com.br/3g5hNJYASd",
-      "rating": 4.8,
-      "salesCount": 1653,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização"
+      "category": "Beleza"
     },
     {
       "id": "28867680104",
@@ -91,6 +76,21 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22794335804",
+      "title": "Espelho Redondo Decorativo com Moldura Para Sala Quarto Banheiro",
+      "price": 33.99,
+      "originalPrice": 82.9,
+      "discountPercent": 59,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmeyzj2nqivc6",
+      "url": "https://s.shopee.com.br/7VIQogjP2T",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 702,
+      "seller": "HJL Company",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
       "price": 22.99,
@@ -120,6 +120,36 @@
       "category": "Beleza"
     },
     {
+      "id": "21299367155",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 20.16,
+      "originalPrice": 27.89,
+      "discountPercent": 27.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
+      "url": "https://s.shopee.com.br/W8fbZigTq",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4549,
+      "seller": "Larsul",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "20999381894",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 20.16,
+      "originalPrice": 27.89,
+      "discountPercent": 27.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
+      "url": "https://s.shopee.com.br/gS5nsi38v",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4448,
+      "seller": "Life Hack Homeware",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "58263021202",
       "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
       "price": 45.9,
@@ -132,21 +162,6 @@
       "salesCount": 3228,
       "seller": "BRILHO NOVO BR",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 42.99,
-      "originalPrice": 63.99,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/2VtjzExKrZ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1680,
-      "seller": "YiMarket",
-      "category": "Ferramentas",
       "hot": true
     },
     {
@@ -164,32 +179,18 @@
       "category": "Beleza"
     },
     {
-      "id": "55465012839",
-      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
-      "price": 16.88,
-      "originalPrice": 23.87,
-      "discountPercent": 29.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
-      "url": "https://s.shopee.com.br/8VAx8RIv5i",
+      "id": "22693100347",
+      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
+      "price": 78.99,
+      "originalPrice": 115.99,
+      "discountPercent": 31.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
+      "url": "https://s.shopee.com.br/80EdvPt5bv",
       "rating": 4.9,
-      "salesCount": 348,
+      "salesCount": 2422,
       "official": true,
-      "seller": "mypetone",
-      "category": "Pet e bebê"
-    },
-    {
-      "id": "22003404130",
-      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
-      "price": 26.97,
-      "originalPrice": 39.2,
-      "discountPercent": 31.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
-      "url": "https://s.shopee.com.br/4qHfKgajH1",
-      "rating": 4.8,
-      "salesCount": 481,
-      "official": true,
-      "seller": "Alumínio Nacional",
-      "category": "Cozinha",
+      "seller": "Droga Clara",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -221,21 +222,6 @@
       "category": "Ferramentas"
     },
     {
-      "id": "18997982042",
-      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
-      "price": 23.69,
-      "originalPrice": 30.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
-      "url": "https://s.shopee.com.br/40iXlwAUo1",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1999,
-      "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -251,6 +237,35 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22493863963",
+      "title": "The Perfect Top Insider",
+      "price": 74,
+      "originalPrice": 99,
+      "discountPercent": 25.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a5-mg4na21nlg5q74",
+      "url": "https://s.shopee.com.br/114wCcUkYp",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 9815,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda"
+    },
+    {
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/70M9wF25rz",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 480,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
+    },
+    {
       "id": "22897647269",
       "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
       "price": 19.97,
@@ -263,6 +278,19 @@
       "salesCount": 2755,
       "seller": "AB STORE - ME",
       "category": "Moda"
+    },
+    {
+      "id": "18999242314",
+      "title": "Óculos Vr Box 2.0 Realidade Virtual + Controle Cardboard 3d Bluetooth",
+      "price": 47.44,
+      "originalPrice": 56.97,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zk-mkjftt3hslc700",
+      "url": "https://s.shopee.com.br/4fyEZIzvIM",
+      "rating": 4.5,
+      "salesCount": 1195,
+      "seller": "LuxeElectra",
+      "category": "Eletrônicos"
     }
   ]
 }
