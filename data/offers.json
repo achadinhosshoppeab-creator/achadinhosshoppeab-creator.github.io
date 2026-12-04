@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:00:25.608Z",
+  "updatedAt": "2026-12-04T08:32:17.610Z",
   "offers": [
     {
       "id": "46806231294",
@@ -58,21 +58,6 @@
       "seller": "larydecor",
       "category": "Presentes e papelaria",
       "hot": true
-    },
-    {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 77.99,
-      "originalPrice": 92.68,
-      "discountPercent": 15.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/1BONxfn59a",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1861,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
     },
     {
       "id": "58211442575",
@@ -320,21 +305,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58208673786",
-      "title": "Mesa Tábua de Passar Compacta Dobrável Portátil para Mesa Cama Apartamento Pequeno",
-      "price": 64.62,
-      "originalPrice": 104.23,
-      "discountPercent": 38,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mt1fi0xkrt395b",
-      "url": "https://s.shopee.com.br/9Kk6vhP1BQ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 911,
-      "seller": "VersaShoop_",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "21299179885",
       "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
       "price": 549.9,
@@ -363,33 +333,19 @@
       "category": "Cozinha"
     },
     {
-      "id": "21098988899",
-      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
-      "price": 99.98,
-      "originalPrice": 119.98,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
-      "url": "https://s.shopee.com.br/7VIRVJpEQB",
-      "rating": 4.9,
-      "salesCount": 3561,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
-    },
-    {
-      "id": "52653471245",
-      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
-      "price": 79.99,
-      "originalPrice": 99.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
-      "url": "https://s.shopee.com.br/8fUOtYe2N3",
+      "id": "23198987139",
+      "title": "2 Peças 10M Trena Profissional Fita Métrica Fluorescente Com Trava",
+      "price": 22.9,
+      "originalPrice": 36.5,
+      "discountPercent": 37.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b8-mvvfcqti22o0d3",
+      "url": "https://s.shopee.com.br/1LhoA41tIE",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 1016,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
+      "salesCount": 970,
+      "seller": "K7mart",
+      "category": "Ferramentas",
+      "hot": true
     },
     {
       "id": "13111211968",
@@ -435,17 +391,18 @@
       "category": "Moda"
     },
     {
-      "id": "23893056827",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 30.92,
-      "originalPrice": 39.9,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
-      "url": "https://s.shopee.com.br/2LaLLp8tue",
-      "rating": 4.9,
-      "salesCount": 1740,
-      "seller": "BEAUTY ON ",
-      "category": "Beleza"
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/AAJCgIUGN8",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 478,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
     },
     {
       "id": "22897647269",
