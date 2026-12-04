@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:52:13.599Z",
+  "updatedAt": "2026-12-04T05:23:42.884Z",
   "offers": [
     {
       "id": "46806231294",
@@ -102,21 +102,6 @@
       "salesCount": 665,
       "seller": "R.s.arranjosdecor",
       "category": "Casa e organização"
-    },
-    {
-      "id": "22794335804",
-      "title": "Espelho Redondo Decorativo com Moldura Para Sala Quarto Banheiro",
-      "price": 33.99,
-      "originalPrice": 82.9,
-      "discountPercent": 59,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmeyzj2nqivc6",
-      "url": "https://s.shopee.com.br/1LhoBx31Wl",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 730,
-      "seller": "HJL Company",
-      "category": "Casa e organização",
-      "hot": true
     },
     {
       "id": "58213134129",
@@ -349,20 +334,6 @@
       "category": "Ferramentas"
     },
     {
-      "id": "22003404130",
-      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
-      "price": 28.82,
-      "originalPrice": 39.2,
-      "discountPercent": 26.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
-      "url": "https://s.shopee.com.br/70MAyW6Zro",
-      "rating": 4.8,
-      "salesCount": 479,
-      "official": true,
-      "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
       "id": "23892413591",
       "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
       "price": 94.9,
@@ -406,20 +377,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "13111211968",
-      "title": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
-      "price": 23.18,
-      "originalPrice": 28.82,
-      "discountPercent": 19.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
-      "url": "https://s.shopee.com.br/1W1EQPRW1H",
-      "rating": 4.9,
-      "salesCount": 3596,
-      "official": true,
-      "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
@@ -432,7 +389,8 @@
       "salesCount": 8426,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "22493863963",
