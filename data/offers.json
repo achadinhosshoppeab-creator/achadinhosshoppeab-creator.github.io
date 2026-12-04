@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:18:41.692Z",
+  "updatedAt": "2026-12-04T03:49:33.107Z",
   "offers": [
     {
       "id": "46806231294",
@@ -58,6 +58,21 @@
       "seller": "larydecor",
       "category": "Presentes e papelaria",
       "hot": true
+    },
+    {
+      "id": "28867680104",
+      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
+      "price": 77.99,
+      "originalPrice": 92.68,
+      "discountPercent": 15.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
+      "url": "https://s.shopee.com.br/1BONxfn59a",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1861,
+      "official": true,
+      "seller": "GLORY OF SEOUL",
+      "category": "Beleza"
     },
     {
       "id": "58211442575",
@@ -176,35 +191,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 42.99,
-      "originalPrice": 63.99,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1686,
-      "seller": "YiMarket",
-      "category": "Ferramentas",
-      "hot": true
-    },
-    {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/20xUxDsIwo",
-      "rating": 4.9,
-      "salesCount": 7032,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "55465012839",
       "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
       "price": 16.88,
@@ -260,21 +246,6 @@
       "official": true,
       "seller": "Lizze",
       "category": "Beleza"
-    },
-    {
-      "id": "42124571795",
-      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
-      "price": 31.84,
-      "originalPrice": 37.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
-      "url": "https://s.shopee.com.br/907FqQButb",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 902,
-      "official": true,
-      "seller": "DSD Multi Comercio",
-      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
@@ -334,6 +305,20 @@
       "category": "Ferramentas"
     },
     {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/70MAyW6Zro",
+      "rating": 4.8,
+      "salesCount": 479,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
       "id": "23892413591",
       "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
       "price": 94.9,
@@ -377,18 +362,34 @@
       "category": "Casa e organização"
     },
     {
+      "id": "13111211968",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
+      "price": 23.18,
+      "originalPrice": 28.82,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
+      "url": "https://s.shopee.com.br/1W1EQPRW1H",
+      "rating": 4.9,
+      "salesCount": 3596,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
       "originalPrice": 104.25,
       "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zto-mimqzrbp86is9a",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zwq-mimqz2ch6pkz1d",
       "url": "https://s.shopee.com.br/1gKeYeEhAR",
+      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 8426,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "22493863963",
