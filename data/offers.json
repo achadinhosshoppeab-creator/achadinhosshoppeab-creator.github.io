@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:49:33.107Z",
+  "updatedAt": "2026-12-04T04:21:11.555Z",
   "offers": [
     {
       "id": "46806231294",
@@ -191,6 +191,35 @@
       "category": "Casa e organização"
     },
     {
+      "id": "58212047034",
+      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
+      "price": 42.99,
+      "originalPrice": 63.99,
+      "discountPercent": 32.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
+      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1686,
+      "seller": "YiMarket",
+      "category": "Ferramentas",
+      "hot": true
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/20xUxDsIwo",
+      "rating": 4.9,
+      "salesCount": 7032,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "55465012839",
       "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
       "price": 16.88,
@@ -234,18 +263,19 @@
       "category": "Moda"
     },
     {
-      "id": "20199608460",
-      "title": "Secador De Cabelo Profissional Lizze Extreme",
-      "price": 380.99,
-      "originalPrice": 458.99,
-      "discountPercent": 17,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
-      "url": "https://s.shopee.com.br/gS7MlSW3T",
-      "rating": 5,
-      "salesCount": 1003,
+      "id": "42124571795",
+      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
+      "price": 31.84,
+      "originalPrice": 37.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
+      "url": "https://s.shopee.com.br/907FqQButb",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 902,
       "official": true,
-      "seller": "Lizze",
-      "category": "Beleza"
+      "seller": "DSD Multi Comercio",
+      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
@@ -333,20 +363,6 @@
       "category": "Beleza"
     },
     {
-      "id": "21098988899",
-      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
-      "price": 99.98,
-      "originalPrice": 119.98,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
-      "url": "https://s.shopee.com.br/7VIRVJpEQB",
-      "rating": 4.9,
-      "salesCount": 3561,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
-    },
-    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -381,15 +397,14 @@
       "price": 75,
       "originalPrice": 104.25,
       "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zwq-mimqz2ch6pkz1d",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvt-mimqxqykqcxw8f",
       "url": "https://s.shopee.com.br/1gKeYeEhAR",
       "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 8426,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "22493863963",
@@ -397,26 +412,13 @@
       "price": 74,
       "originalPrice": 99,
       "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd52-m7wmqucrqn5354",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd5k-m7wmr3vpolkm5a",
       "url": "https://s.shopee.com.br/70MAuRLGOj",
       "rating": 4.9,
       "salesCount": 10081,
       "official": true,
       "seller": "INSIDER",
       "category": "Moda"
-    },
-    {
-      "id": "23893056827",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 30.92,
-      "originalPrice": 39.9,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
-      "url": "https://s.shopee.com.br/2LaLLp8tue",
-      "rating": 4.9,
-      "salesCount": 1740,
-      "seller": "BEAUTY ON ",
-      "category": "Beleza"
     },
     {
       "id": "58209212381",
