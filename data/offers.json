@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-04T08:32:17.610Z",
+  "updatedAt": "2026-12-04T09:02:11.809Z",
   "offers": [
-    {
-      "id": "46806231294",
-      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
-      "price": 25.9,
-      "originalPrice": 54.9,
-      "discountPercent": 52.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwabuz2qhtz518",
-      "url": "https://s.shopee.com.br/6An3uq8SE9",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1204,
-      "seller": "GR MARKET EXPRESS",
-      "category": "Eletrônicos",
-      "hot": true
-    },
     {
       "id": "47810770730",
       "title": "Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza linhas - Kaziva",
@@ -45,65 +30,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58201522771",
-      "title": "Kit Completo Cabeceira Premium Modular+Painel Ripado MDF Cama Casal King Queen Solteiro Envio Full",
-      "price": 24.4,
-      "originalPrice": 49.8,
-      "discountPercent": 51,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhw0o6yac1dyfb",
-      "url": "https://s.shopee.com.br/1gKg4PBb9j",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 5965,
-      "seller": "larydecor",
-      "category": "Presentes e papelaria",
-      "hot": true
-    },
-    {
-      "id": "58211442575",
-      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
-      "price": 33.1,
-      "originalPrice": 49.28,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
-      "url": "https://s.shopee.com.br/50b6WZgO5O",
-      "rating": 5,
-      "salesCount": 854,
-      "official": true,
-      "seller": "NATURA",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/7Kz1rOdS5r",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 665,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22794335804",
-      "title": "Espelho Redondo Decorativo com Moldura Para Sala Quarto Banheiro",
-      "price": 33.99,
-      "originalPrice": 82.9,
-      "discountPercent": 59,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmeyzj2nqivc6",
-      "url": "https://s.shopee.com.br/1LhoBx31Wl",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 730,
-      "seller": "HJL Company",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
       "price": 22.99,
@@ -130,7 +56,7 @@
       "salesCount": 1917,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -159,7 +85,8 @@
       "salesCount": 2020,
       "official": true,
       "seller": "Eletricario Loja Oficial",
-      "category": "Ferramentas"
+      "category": "Ferramentas",
+      "hot": true
     },
     {
       "id": "58263021202",
@@ -173,36 +100,8 @@
       "rating": 4.9,
       "salesCount": 3213,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 42.99,
-      "originalPrice": 63.99,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1686,
-      "seller": "YiMarket",
-      "category": "Ferramentas",
+      "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/20xUxDsIwo",
-      "rating": 4.9,
-      "salesCount": 7032,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
     },
     {
       "id": "55465012839",
@@ -216,7 +115,8 @@
       "salesCount": 336,
       "official": true,
       "seller": "mypetone",
-      "category": "Pet e bebê"
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "9315675115",
@@ -246,20 +146,6 @@
       "official": true,
       "seller": "Balloon Kids",
       "category": "Moda"
-    },
-    {
-      "id": "20199608460",
-      "title": "Secador De Cabelo Profissional Lizze Extreme",
-      "price": 380.99,
-      "originalPrice": 458.99,
-      "discountPercent": 17,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
-      "url": "https://s.shopee.com.br/gS7MlSW3T",
-      "rating": 5,
-      "salesCount": 1003,
-      "official": true,
-      "seller": "Lizze",
-      "category": "Beleza"
     },
     {
       "id": "42124571795",
@@ -302,21 +188,8 @@
       "rating": 4.9,
       "salesCount": 2014,
       "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "21299179885",
-      "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
-      "price": 549.9,
-      "originalPrice": 664,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba",
-      "url": "https://s.shopee.com.br/2VtmTwLIGQ",
-      "rating": 4.9,
-      "salesCount": 637,
-      "official": true,
-      "seller": "Eletricario Loja Oficial",
-      "category": "Ferramentas"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "22003404130",
@@ -374,21 +247,8 @@
       "salesCount": 8426,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda"
-    },
-    {
-      "id": "22493863963",
-      "title": "The Perfect Top Insider",
-      "price": 74,
-      "originalPrice": 99,
-      "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824j3-mfo1d0tts1l4ea",
-      "url": "https://s.shopee.com.br/70MAuRLGOj",
-      "rating": 4.9,
-      "salesCount": 10081,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "58209212381",
@@ -403,20 +263,6 @@
       "salesCount": 478,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/6An3uv6IRB",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2831,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
     },
     {
       "id": "41781797063",
