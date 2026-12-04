@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:40:30.757Z",
+  "updatedAt": "2026-12-04T20:00:39.535Z",
   "offers": [
     {
       "id": "46806231294",
@@ -17,47 +17,17 @@
       "hot": true
     },
     {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/20xUxEIhga",
-      "rating": 4.9,
-      "salesCount": 2690,
-      "official": true,
-      "seller": "AURA Beauty Club",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 77.99,
-      "originalPrice": 92.68,
-      "discountPercent": 15.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/1BONxfn59a",
+      "id": "55957404904",
+      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
+      "price": 28.9,
+      "originalPrice": 34.9,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
+      "url": "https://s.shopee.com.br/3qP98QgUpd",
       "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1882,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
-    },
-    {
-      "id": "58211442575",
-      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
-      "price": 33.1,
-      "originalPrice": 49.28,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
-      "url": "https://s.shopee.com.br/50b6WZgO5O",
-      "rating": 5,
-      "salesCount": 902,
-      "official": true,
-      "seller": "NATURA",
+      "rating": 4.8,
+      "salesCount": 2841,
+      "seller": "Lescent",
       "category": "Beleza",
       "hot": true
     },
@@ -71,24 +41,9 @@
       "url": "https://s.shopee.com.br/7Kz1KxyK8g",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 376,
+      "salesCount": 354,
       "seller": "NEJ SHOP",
       "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/8AYARjyjnq",
-      "rating": 4.9,
-      "salesCount": 1917,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -100,7 +55,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
       "url": "https://s.shopee.com.br/907FHvipHZ",
       "rating": 5,
-      "salesCount": 3749,
+      "salesCount": 3800,
       "official": true,
       "seller": "Lizze",
       "category": "Beleza"
@@ -136,35 +91,6 @@
       "hot": true
     },
     {
-      "id": "55465012839",
-      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
-      "price": 16.88,
-      "originalPrice": 23.87,
-      "discountPercent": 29.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
-      "url": "https://s.shopee.com.br/6VPv83B2Np",
-      "rating": 4.9,
-      "salesCount": 323,
-      "official": true,
-      "seller": "mypetone",
-      "category": "Pet e bebê"
-    },
-    {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 42.99,
-      "originalPrice": 58.49,
-      "discountPercent": 26.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1681,
-      "seller": "YiMarket",
-      "category": "Ferramentas",
-      "hot": true
-    },
-    {
       "id": "42124571795",
       "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
       "price": 31.84,
@@ -174,7 +100,7 @@
       "url": "https://s.shopee.com.br/907FqQButb",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 902,
+      "salesCount": 875,
       "official": true,
       "seller": "DSD Multi Comercio",
       "category": "Casa e organização"
@@ -191,7 +117,8 @@
       "rating": 4.9,
       "salesCount": 4516,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos"
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
       "id": "22003404130",
@@ -202,24 +129,11 @@
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
       "url": "https://s.shopee.com.br/70MAyW6Zro",
       "rating": 4.8,
-      "salesCount": 479,
+      "salesCount": 478,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
-      "id": "21098988899",
-      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
-      "price": 99.98,
-      "originalPrice": 119.98,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
-      "url": "https://s.shopee.com.br/7VIRVJpEQB",
-      "rating": 4.9,
-      "salesCount": 3586,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "13111211968",
@@ -234,34 +148,8 @@
       "salesCount": 3502,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
-      "id": "23893056827",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 30.92,
-      "originalPrice": 39.9,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
-      "url": "https://s.shopee.com.br/3B9UUh1HTi",
-      "rating": 4.9,
-      "salesCount": 1740,
-      "seller": "BEAUTY ON ",
-      "category": "Beleza"
-    },
-    {
-      "id": "41781797063",
-      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
-      "price": 19.92,
-      "originalPrice": 23.98,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
-      "url": "https://s.shopee.com.br/907FHtS6Wz",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 64,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "category": "Cozinha",
+      "hot": true
     }
   ]
 }
