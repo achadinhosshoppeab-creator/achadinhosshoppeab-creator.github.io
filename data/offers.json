@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-05T04:41:15.193Z",
+  "updatedAt": "2026-12-05T05:12:51.257Z",
   "offers": [
-    {
-      "id": "23398420630",
-      "title": "Kappa Run 200 Tenis Feminino Masculino  Original Confortável Corrida Caminhada Treino Academia",
-      "price": 89.24,
-      "originalPrice": 189.87,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mu45fsw5np4x7a",
-      "url": "https://s.shopee.com.br/50b9ohgZFC",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1030,
-      "official": true,
-      "seller": "Kappa Oficial",
-      "category": "Moda",
-      "hot": true
-    },
     {
       "id": "46806231294",
       "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
@@ -33,35 +17,6 @@
       "hot": true
     },
     {
-      "id": "22293577075",
-      "title": "Kidstep Tenis Escolar Infantil Calce Fácil K Feminino Bordado Marinho com Pink",
-      "price": 41.9,
-      "originalPrice": 99.76,
-      "discountPercent": 58,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3anb1layd6dbf",
-      "url": "https://s.shopee.com.br/4LLT1Tj6b8",
-      "rating": 4.9,
-      "salesCount": 835,
-      "official": true,
-      "seller": "KidstepCalcados",
-      "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "55957404904",
-      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
-      "price": 28.9,
-      "originalPrice": 34.9,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
-      "url": "https://s.shopee.com.br/3qP98QgUpd",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 2841,
-      "seller": "Lescent",
-      "category": "Beleza"
-    },
-    {
       "id": "58255657495",
       "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
       "price": 82,
@@ -73,21 +28,7 @@
       "salesCount": 2690,
       "official": true,
       "seller": "AURA Beauty Club",
-      "category": "Beleza"
-    },
-    {
-      "id": "41324817947",
-      "title": "Tenis Infantil Menina Led Feminino Luz Sereia Club Happy",
-      "price": 67.9,
-      "originalPrice": 199.71,
-      "discountPercent": 66,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-mrhgxq5hh79ga2",
-      "url": "https://s.shopee.com.br/4fyJQ5hpv6",
-      "rating": 4.9,
-      "salesCount": 1324,
-      "official": true,
-      "seller": "Club_Happy",
-      "category": "Moda",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -117,64 +58,23 @@
       "salesCount": 902,
       "official": true,
       "seller": "NATURA",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
-      "id": "58259262904",
-      "title": "Brinquedo Capivara Squishy Antiestresse Fidget Toy Sensorial Macio e Elástico para Apertar e Relaxar",
-      "price": 19.88,
-      "originalPrice": 35.5,
-      "discountPercent": 44,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mw5eu5ts70ua89",
-      "url": "https://s.shopee.com.br/7Kz4G6SlJA",
+      "id": "58213134129",
+      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
+      "price": 22.99,
+      "originalPrice": 39.99,
+      "discountPercent": 42.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
+      "url": "https://s.shopee.com.br/7Kz1KxyK8g",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 579,
-      "seller": "Lar & Tudo",
-      "category": "Pet e bebê",
+      "salesCount": 354,
+      "seller": "NEJ SHOP",
+      "category": "Cozinha",
       "hot": true
-    },
-    {
-      "id": "21639028953",
-      "title": "Kidstep Tenis Infantil Feminino Casual Preto Com Pink",
-      "price": 44.9,
-      "originalPrice": 74.83,
-      "discountPercent": 40,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mw640cbusl4y3d",
-      "url": "https://s.shopee.com.br/5VXQPcefET",
-      "rating": 4.9,
-      "salesCount": 852,
-      "official": true,
-      "seller": "KidstepCalcados",
-      "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "13037173023",
-      "title": "Tenis Feminino Sapatenis Moda Casul Super Conforto Academia Meia Fashion Blogueira Oferta do Dia",
-      "price": 66.9,
-      "originalPrice": 90.41,
-      "discountPercent": 26,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6nxkr9fqvd3ca",
-      "url": "https://s.shopee.com.br/1W1HeGttLJ",
-      "rating": 4.9,
-      "salesCount": 1971,
-      "seller": "Via Sul Calçados",
-      "category": "Moda"
-    },
-    {
-      "id": "44814487927",
-      "title": "Tenis Feminino Lóris Casual Retro Estiloso Solado Macio Confortavel 727",
-      "price": 92.9,
-      "originalPrice": 130.85,
-      "discountPercent": 29,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mspo4kzi5ngkf3",
-      "url": "https://s.shopee.com.br/30q5R1oBIk",
-      "rating": 4.9,
-      "salesCount": 938,
-      "official": true,
-      "seller": "Lorizze",
-      "category": "Moda"
     },
     {
       "id": "23793592187",
@@ -188,7 +88,8 @@
       "salesCount": 1861,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "22693731888",
@@ -219,21 +120,6 @@
       "category": "Pet e bebê"
     },
     {
-      "id": "49350070384",
-      "title": "Tenis Calçado Sapato Infantil Feminino Borboleta Glitter com Luz de Led Brilhante",
-      "price": 40.68,
-      "originalPrice": 79.76,
-      "discountPercent": 49,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258f-mg6p7ulagdu386",
-      "url": "https://s.shopee.com.br/2gDF2PpRye",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1188,
-      "seller": "Pemania",
-      "category": "Moda",
-      "hot": true
-    },
-    {
       "id": "58263021202",
       "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
       "price": 45.9,
@@ -241,10 +127,12 @@
       "discountPercent": 23.2,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
       "url": "https://s.shopee.com.br/3qP98WrCg9",
+      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 3188,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "58216689260",
@@ -273,6 +161,35 @@
       "official": true,
       "seller": "mypetone",
       "category": "Pet e bebê"
+    },
+    {
+      "id": "9315675115",
+      "title": "Bota Texana GiGiL Feminina Cano Alto Salto Médio Western Bordada",
+      "price": 93.09,
+      "originalPrice": 113.8,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
+      "url": "https://s.shopee.com.br/AKccsZYUXh",
+      "rating": 4.9,
+      "salesCount": 405,
+      "official": true,
+      "seller": "GiGiL",
+      "category": "Moda"
+    },
+    {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/1BONxjGbBW",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3057,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
     },
     {
       "id": "20199608460",
@@ -331,21 +248,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "44373024802",
-      "title": "Tenis Feminino Modare Casual Dia a Dia Ultraconforto Ortopédico Slip On Knit Original Calce Fácil",
-      "price": 137.99,
-      "originalPrice": 250.89,
-      "discountPercent": 45,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lo-mo5fyp5hxslcb4",
-      "url": "https://s.shopee.com.br/3g5mEFldwo",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 828,
-      "official": true,
-      "seller": "Deccó",
-      "category": "Moda"
-    },
-    {
       "id": "22003404130",
       "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
       "price": 28.82,
@@ -372,20 +274,6 @@
       "salesCount": 1681,
       "seller": "YiMarket",
       "category": "Ferramentas"
-    },
-    {
-      "id": "8470000426",
-      "title": "Tenis Calcado de Crianca com luz de led pisca infantil feminino meninas rosa ou branco PC",
-      "price": 53.29,
-      "originalPrice": 76.13,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3uqrmapyspn67",
-      "url": "https://s.shopee.com.br/3qPCQYl0br",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1345,
-      "seller": "Pemania",
-      "category": "Moda"
     },
     {
       "id": "52653471245",
@@ -418,19 +306,20 @@
       "category": "Cozinha"
     },
     {
-      "id": "21298000067",
-      "title": "Tenis Vizzano Feminino Casual Moda 1444.100",
-      "price": 144.89,
-      "originalPrice": 201.24,
-      "discountPercent": 28,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259d-mrpvjgt0vw2049",
-      "url": "https://s.shopee.com.br/1qe82sscfP",
+      "id": "23793879757",
+      "title": "Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
+      "url": "https://s.shopee.com.br/1gKeYeEhAR",
       "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1286,
+      "rating": 4.9,
+      "salesCount": 8269,
       "official": true,
-      "seller": "Krokodilus Oficial",
-      "category": "Moda"
+      "seller": "INSIDER",
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "22493863963",
