@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:49:38.265Z",
+  "updatedAt": "2026-12-05T08:21:41.157Z",
   "offers": [
     {
       "id": "46806231294",
@@ -17,21 +17,6 @@
       "hot": true
     },
     {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/20xUxEIhga",
-      "rating": 4.9,
-      "salesCount": 2690,
-      "official": true,
-      "seller": "AURA Beauty Club",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "58201522771",
       "title": "Kit Completo Cabeceira Premium Modular+Painel Ripado MDF Cama Casal King Queen Solteiro Envio Full",
       "price": 24.4,
@@ -44,21 +29,6 @@
       "salesCount": 6135,
       "seller": "larydecor",
       "category": "Presentes e papelaria",
-      "hot": true
-    },
-    {
-      "id": "58211442575",
-      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
-      "price": 33.1,
-      "originalPrice": 49.28,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
-      "url": "https://s.shopee.com.br/50b6WZgO5O",
-      "rating": 5,
-      "salesCount": 902,
-      "official": true,
-      "seller": "NATURA",
-      "category": "Beleza",
       "hot": true
     },
     {
@@ -92,35 +62,6 @@
       "hot": true
     },
     {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/8AYARjyjnq",
-      "rating": 4.9,
-      "salesCount": 1861,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "22693731888",
-      "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
-      "price": 380.99,
-      "originalPrice": 458.99,
-      "discountPercent": 17,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
-      "url": "https://s.shopee.com.br/907FHvipHZ",
-      "rating": 5,
-      "salesCount": 3800,
-      "official": true,
-      "seller": "Lizze",
-      "category": "Beleza"
-    },
-    {
       "id": "58217669744",
       "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
       "price": 18,
@@ -145,7 +86,23 @@
       "rating": 4.9,
       "salesCount": 3188,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "23298897887",
+      "title": "Mochila Unissex Nylon Impermeável Casual Mochila De Média Capacidade Para Campus Bolsa Escolar Para Computad",
+      "price": 35.95,
+      "originalPrice": 76.49,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mfxnn9skebync1",
+      "url": "https://s.shopee.com.br/1W1HtcABG4",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 489,
+      "seller": "Bellamira",
+      "category": "Presentes e papelaria",
+      "hot": true
     },
     {
       "id": "58216689260",
@@ -346,7 +303,8 @@
       "salesCount": 10368,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "51352412625",
