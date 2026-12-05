@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:25:59.087Z",
+  "updatedAt": "2026-12-05T10:57:27.945Z",
   "offers": [
     {
       "id": "55957404904",
@@ -13,8 +13,7 @@
       "rating": 4.8,
       "salesCount": 2841,
       "seller": "Lescent",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "58255657495",
@@ -28,6 +27,36 @@
       "salesCount": 2690,
       "official": true,
       "seller": "AURA Beauty Club",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "58201522771",
+      "title": "Kit Completo Cabeceira Premium Modular+Painel Ripado MDF Cama Casal King Queen Solteiro Envio Full",
+      "price": 24.4,
+      "originalPrice": 49.8,
+      "discountPercent": 51,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhw0o6yac1dyfb",
+      "url": "https://s.shopee.com.br/1gKg4PBb9j",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 6135,
+      "seller": "larydecor",
+      "category": "Presentes e papelaria",
+      "hot": true
+    },
+    {
+      "id": "58211442575",
+      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
+      "price": 33.1,
+      "originalPrice": 49.28,
+      "discountPercent": 32.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
+      "url": "https://s.shopee.com.br/50b6WZgO5O",
+      "rating": 5,
+      "salesCount": 902,
+      "official": true,
+      "seller": "NATURA",
       "category": "Beleza",
       "hot": true
     },
@@ -47,6 +76,36 @@
       "hot": true
     },
     {
+      "id": "58213134129",
+      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
+      "price": 22.99,
+      "originalPrice": 39.99,
+      "discountPercent": 42.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
+      "url": "https://s.shopee.com.br/7Kz1KxyK8g",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 354,
+      "seller": "NEJ SHOP",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "23793592187",
+      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
+      "price": 15.35,
+      "originalPrice": 21.06,
+      "discountPercent": 27.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
+      "url": "https://s.shopee.com.br/8AYARjyjnq",
+      "rating": 4.9,
+      "salesCount": 1861,
+      "official": true,
+      "seller": "Pet Charm",
+      "category": "Pet e bebê",
+      "hot": true
+    },
+    {
       "id": "22693731888",
       "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
       "price": 380.99,
@@ -61,19 +120,61 @@
       "category": "Beleza"
     },
     {
-      "id": "23298897887",
-      "title": "Mochila Unissex Nylon Impermeável Casual Mochila De Média Capacidade Para Campus Bolsa Escolar Para Computad",
-      "price": 35.95,
-      "originalPrice": 76.49,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mfxnn9skebync1",
-      "url": "https://s.shopee.com.br/1W1HtcABG4",
+      "id": "58217669744",
+      "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
+      "price": 18,
+      "originalPrice": 23.98,
+      "discountPercent": 24.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mstl4ht3lqf6a0",
+      "url": "https://s.shopee.com.br/9fMw5N11V9",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 489,
-      "seller": "Bellamira",
-      "category": "Presentes e papelaria",
-      "hot": true
+      "rating": 4.9,
+      "salesCount": 831,
+      "seller": "Lunexis",
+      "category": "Pet e bebê"
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/20xUxDsIwo",
+      "rating": 4.9,
+      "salesCount": 7132,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
+      "id": "9315675115",
+      "title": "Bota Texana GiGiL Feminina Cano Alto Salto Médio Western Bordada",
+      "price": 93.09,
+      "originalPrice": 113.8,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
+      "url": "https://s.shopee.com.br/AKccsZYUXh",
+      "rating": 4.9,
+      "salesCount": 405,
+      "official": true,
+      "seller": "GiGiL",
+      "category": "Moda"
+    },
+    {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/1BONxjGbBW",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3057,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
     },
     {
       "id": "20199608460",
@@ -129,23 +230,67 @@
       "rating": 4.9,
       "salesCount": 4516,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos",
+      "category": "Eletrônicos"
+    },
+    {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/70MAyW6Zro",
+      "rating": 4.8,
+      "salesCount": 478,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
+      "id": "13111211968",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
+      "price": 23.18,
+      "originalPrice": 28.82,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
+      "url": "https://s.shopee.com.br/1W1EQPRW1H",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3502,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
+      "id": "23793879757",
+      "title": "Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261y-ml5jgzzl0av47c",
+      "url": "https://s.shopee.com.br/1gKeYeEhAR",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 8269,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda",
       "hot": true
     },
     {
-      "id": "52653471245",
-      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
-      "price": 79.99,
-      "originalPrice": 99.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
-      "url": "https://s.shopee.com.br/8fUOtYe2N3",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1059,
+      "id": "22493863963",
+      "title": "The Perfect Top Insider",
+      "price": 74,
+      "originalPrice": 99,
+      "discountPercent": 25.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a2-mg4k43a2v40ac2",
+      "url": "https://s.shopee.com.br/70MAuRLGOj",
+      "rating": 4.9,
+      "salesCount": 10368,
       "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
+      "seller": "INSIDER",
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "51352412625",
@@ -160,36 +305,7 @@
       "salesCount": 3737,
       "official": true,
       "seller": "impório_ecommerce",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "23893056827",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 30.92,
-      "originalPrice": 39.9,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
-      "url": "https://s.shopee.com.br/3B9UUh1HTi",
-      "rating": 4.9,
-      "salesCount": 1732,
-      "seller": "BEAUTY ON ",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58209212381",
-      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
-      "price": 17.98,
-      "originalPrice": 21.98,
-      "discountPercent": 18.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
-      "url": "https://s.shopee.com.br/AAJCgIUGN8",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 497,
-      "seller": "PENGFA TECH LTDA",
-      "category": "Ferramentas"
+      "category": "Casa e organização"
     },
     {
       "id": "22897647269",
@@ -203,8 +319,7 @@
       "rating": 4.6,
       "salesCount": 2922,
       "seller": "AB STORE - ME",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     }
   ]
 }
