@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:39:10.083Z",
+  "updatedAt": "2026-12-05T04:10:16.740Z",
   "offers": [
     {
       "id": "46806231294",
@@ -156,7 +156,6 @@
       "discountPercent": 23.2,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
       "url": "https://s.shopee.com.br/3qP98WrCg9",
-      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 3188,
       "seller": "BRILHO NOVO BR",
@@ -175,34 +174,6 @@
       "official": true,
       "seller": "Cerave - Loja Oficial",
       "category": "Beleza"
-    },
-    {
-      "id": "55465012839",
-      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
-      "price": 16.88,
-      "originalPrice": 23.87,
-      "discountPercent": 29.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
-      "url": "https://s.shopee.com.br/6VPv83B2Np",
-      "rating": 4.9,
-      "salesCount": 323,
-      "official": true,
-      "seller": "mypetone",
-      "category": "Pet e bebê"
-    },
-    {
-      "id": "9315675115",
-      "title": "Bota Texana GiGiL Feminina Cano Alto Salto Médio Western Bordada",
-      "price": 93.09,
-      "originalPrice": 113.8,
-      "discountPercent": 18.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
-      "url": "https://s.shopee.com.br/AKccsZYUXh",
-      "rating": 4.9,
-      "salesCount": 405,
-      "official": true,
-      "seller": "GiGiL",
-      "category": "Moda"
     },
     {
       "id": "57054796969",
@@ -290,20 +261,6 @@
       "category": "Cozinha"
     },
     {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 42.99,
-      "originalPrice": 52.99,
-      "discountPercent": 18.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1681,
-      "seller": "YiMarket",
-      "category": "Ferramentas"
-    },
-    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -362,21 +319,6 @@
       "official": true,
       "seller": "INSIDER",
       "category": "Moda"
-    },
-    {
-      "id": "51352412625",
-      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
-      "price": 52.89,
-      "originalPrice": 64.89,
-      "discountPercent": 18.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
-      "url": "https://s.shopee.com.br/7fbsG0KzsX",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 3737,
-      "official": true,
-      "seller": "impório_ecommerce",
-      "category": "Casa e organização"
     },
     {
       "id": "23893056827",
