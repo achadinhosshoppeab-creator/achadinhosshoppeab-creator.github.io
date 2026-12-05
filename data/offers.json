@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-05T16:04:00.889Z",
+  "updatedAt": "2026-12-05T16:26:01.534Z",
   "offers": [
+    {
+      "id": "46806231294",
+      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
+      "price": 25.9,
+      "originalPrice": 54.9,
+      "discountPercent": 52.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwabuz2qhtz518",
+      "url": "https://s.shopee.com.br/6An3uq8SE9",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1214,
+      "seller": "GR MARKET EXPRESS",
+      "category": "Eletrônicos",
+      "hot": true
+    },
+    {
+      "id": "58259262904",
+      "title": "Brinquedo Capivara Squishy Antiestresse Fidget Toy Sensorial Macio e Elástico para Apertar e Relaxar",
+      "price": 19.88,
+      "originalPrice": 35.5,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mw5eu5ts70ua89",
+      "url": "https://s.shopee.com.br/3qPCuAeBOj",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 579,
+      "seller": "Lar & Tudo",
+      "category": "Pet e bebê",
+      "hot": true
+    },
     {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
@@ -14,6 +44,48 @@
       "salesCount": 354,
       "seller": "NEJ SHOP",
       "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "22693731888",
+      "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
+      "url": "https://s.shopee.com.br/907FHvipHZ",
+      "rating": 5,
+      "salesCount": 3800,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
+    },
+    {
+      "id": "23793592187",
+      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
+      "price": 15.35,
+      "originalPrice": 19.525,
+      "discountPercent": 21.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
+      "url": "https://s.shopee.com.br/8AYARjyjnq",
+      "rating": 4.9,
+      "salesCount": 1861,
+      "official": true,
+      "seller": "Pet Charm",
+      "category": "Pet e bebê"
+    },
+    {
+      "id": "58263021202",
+      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
+      "price": 45.9,
+      "originalPrice": 59.8,
+      "discountPercent": 23.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
+      "url": "https://s.shopee.com.br/3qP98WrCg9",
+      "rating": 4.9,
+      "salesCount": 3188,
+      "seller": "BRILHO NOVO BR",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -32,18 +104,18 @@
       "hot": true
     },
     {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/20xUxDsIwo",
+      "id": "55465012839",
+      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
+      "price": 16.88,
+      "originalPrice": 23.87,
+      "discountPercent": 29.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
+      "url": "https://s.shopee.com.br/6VPv83B2Np",
       "rating": 4.9,
-      "salesCount": 7132,
+      "salesCount": 323,
       "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza",
+      "seller": "mypetone",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -59,22 +131,22 @@
       "salesCount": 3057,
       "official": true,
       "seller": "Balloon Kids",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
-      "id": "58207572793",
-      "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
-      "price": 43.7,
-      "originalPrice": 52,
+      "id": "42124571795",
+      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
+      "price": 31.84,
+      "originalPrice": 37.9,
       "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zm-mm89tcutvnyg28",
-      "url": "https://s.shopee.com.br/8VAygypwCW",
-      "rating": 5,
-      "salesCount": 1014,
-      "seller": "DeinShop",
-      "category": "Casa e organização",
-      "hot": true
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
+      "url": "https://s.shopee.com.br/907FqQButb",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 875,
+      "official": true,
+      "seller": "DSD Multi Comercio",
+      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
@@ -106,6 +178,49 @@
       "seller": "INSIDER",
       "category": "Moda",
       "hot": true
+    },
+    {
+      "id": "51352412625",
+      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
+      "price": 52.89,
+      "originalPrice": 64.89,
+      "discountPercent": 18.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
+      "url": "https://s.shopee.com.br/7fbsG0KzsX",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 3737,
+      "official": true,
+      "seller": "impório_ecommerce",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/3g5mgPF5yr",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 497,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
+    },
+    {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/6An3uv6IRB",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 2922,
+      "seller": "AB STORE - ME",
+      "category": "Moda"
     }
   ]
 }
