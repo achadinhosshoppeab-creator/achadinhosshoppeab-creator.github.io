@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-05T12:53:18.778Z",
+  "updatedAt": "2026-12-05T13:14:15.990Z",
   "offers": [
     {
-      "id": "46806231294",
-      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
-      "price": 25.9,
-      "originalPrice": 54.9,
-      "discountPercent": 52.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwabuz2qhtz518",
-      "url": "https://s.shopee.com.br/6An3uq8SE9",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1214,
-      "seller": "GR MARKET EXPRESS",
-      "category": "Eletrônicos",
+      "id": "58211442575",
+      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
+      "price": 33.1,
+      "originalPrice": 49.28,
+      "discountPercent": 32.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
+      "url": "https://s.shopee.com.br/50b6WZgO5O",
+      "rating": 5,
+      "salesCount": 902,
+      "official": true,
+      "seller": "NATURA",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -32,6 +32,35 @@
       "hot": true
     },
     {
+      "id": "58213134129",
+      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
+      "price": 22.99,
+      "originalPrice": 39.99,
+      "discountPercent": 42.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
+      "url": "https://s.shopee.com.br/7Kz1KxyK8g",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 354,
+      "seller": "NEJ SHOP",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "22693731888",
+      "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
+      "url": "https://s.shopee.com.br/907FHvipHZ",
+      "rating": 5,
+      "salesCount": 3800,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
+    },
+    {
       "id": "23793592187",
       "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
       "price": 15.35,
@@ -43,8 +72,7 @@
       "salesCount": 1861,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê",
-      "hot": true
+      "category": "Pet e bebê"
     },
     {
       "id": "58217669744",
@@ -73,21 +101,6 @@
       "salesCount": 3188,
       "seller": "BRILHO NOVO BR",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "55465012839",
-      "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
-      "price": 16.88,
-      "originalPrice": 23.87,
-      "discountPercent": 29.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mr7pr7orsr9j54",
-      "url": "https://s.shopee.com.br/6VPv83B2Np",
-      "rating": 4.9,
-      "salesCount": 323,
-      "official": true,
-      "seller": "mypetone",
-      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -120,6 +133,20 @@
       "category": "Moda"
     },
     {
+      "id": "20199608460",
+      "title": "Secador De Cabelo Profissional Lizze Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
+      "url": "https://s.shopee.com.br/gS7MlSW3T",
+      "rating": 5,
+      "salesCount": 1018,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
+    },
+    {
       "id": "58207572793",
       "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
       "price": 43.7,
@@ -148,33 +175,48 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58212047034",
-      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
-      "price": 42.99,
-      "originalPrice": 52.99,
-      "discountPercent": 18.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
-      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
+      "id": "20999580796",
+      "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
+      "price": 39.58,
+      "originalPrice": 49.5,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
+      "url": "https://s.shopee.com.br/4fyGA4qTJ8",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1681,
-      "seller": "YiMarket",
-      "category": "Ferramentas"
+      "salesCount": 4516,
+      "seller": "TRADENO ECOMERCE",
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
-      "id": "52653471245",
-      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
-      "price": 79.99,
-      "originalPrice": 99.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
-      "url": "https://s.shopee.com.br/3LSwHoGIuk",
-      "hasVariantPrices": true,
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/70MAyW6Zro",
       "rating": 4.8,
-      "salesCount": 1059,
+      "salesCount": 478,
       "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
+      "id": "13111211968",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
+      "price": 23.18,
+      "originalPrice": 28.82,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
+      "url": "https://s.shopee.com.br/1W1EQPRW1H",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3502,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
     },
     {
       "id": "23793879757",
@@ -208,6 +250,21 @@
       "hot": true
     },
     {
+      "id": "51352412625",
+      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
+      "price": 52.89,
+      "originalPrice": 64.89,
+      "discountPercent": 18.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
+      "url": "https://s.shopee.com.br/7fbsG0KzsX",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 3737,
+      "official": true,
+      "seller": "impório_ecommerce",
+      "category": "Casa e organização"
+    },
+    {
       "id": "58209212381",
       "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
       "price": 17.98,
@@ -220,20 +277,6 @@
       "salesCount": 497,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/6An3uv6IRB",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2922,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
     }
   ]
 }
