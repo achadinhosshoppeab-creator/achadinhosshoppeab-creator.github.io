@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:35:43.407Z",
+  "updatedAt": "2026-12-05T13:57:31.815Z",
   "offers": [
     {
       "id": "55957404904",
@@ -31,63 +31,47 @@
       "hot": true
     },
     {
-      "id": "58259262904",
-      "title": "Brinquedo Capivara Squishy Antiestresse Fidget Toy Sensorial Macio e Elástico para Apertar e Relaxar",
-      "price": 19.88,
-      "originalPrice": 35.5,
-      "discountPercent": 44,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mw5eu5ts70ua89",
-      "url": "https://s.shopee.com.br/3qPCuAeBOj",
+      "id": "22693731888",
+      "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
+      "url": "https://s.shopee.com.br/907FHvipHZ",
+      "rating": 5,
+      "salesCount": 3800,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
+    },
+    {
+      "id": "58217669744",
+      "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
+      "price": 18,
+      "originalPrice": 23.98,
+      "discountPercent": 24.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mstl4ht3lqf6a0",
+      "url": "https://s.shopee.com.br/9fMw5N11V9",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 579,
-      "seller": "Lar & Tudo",
+      "rating": 4.9,
+      "salesCount": 831,
+      "seller": "Lunexis",
       "category": "Pet e bebê",
       "hot": true
     },
     {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/7Kz1KxyK8g",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 354,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "23298897887",
-      "title": "Mochila Unissex Nylon Impermeável Casual Mochila De Média Capacidade Para Campus Bolsa Escolar Para Computad",
-      "price": 35.95,
-      "originalPrice": 76.49,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mfxnn9skebync1",
-      "url": "https://s.shopee.com.br/1W1HtcABG4",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 489,
-      "seller": "Bellamira",
-      "category": "Presentes e papelaria",
-      "hot": true
-    },
-    {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/20xUxDsIwo",
+      "id": "58263021202",
+      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
+      "price": 45.9,
+      "originalPrice": 59.8,
+      "discountPercent": 23.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
+      "url": "https://s.shopee.com.br/3qP98WrCg9",
       "rating": 4.9,
-      "salesCount": 7132,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
+      "salesCount": 3188,
+      "seller": "BRILHO NOVO BR",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "55465012839",
@@ -105,17 +89,33 @@
       "hot": true
     },
     {
-      "id": "58207572793",
-      "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
-      "price": 43.7,
-      "originalPrice": 52,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zm-mm89tcutvnyg28",
-      "url": "https://s.shopee.com.br/8VAygypwCW",
-      "rating": 5,
-      "salesCount": 1014,
-      "seller": "DeinShop",
-      "category": "Casa e organização"
+      "id": "9315675115",
+      "title": "Bota Texana GiGiL Feminina Cano Alto Salto Médio Western Bordada",
+      "price": 93.09,
+      "originalPrice": 113.8,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
+      "url": "https://s.shopee.com.br/AKccsZYUXh",
+      "rating": 4.9,
+      "salesCount": 405,
+      "official": true,
+      "seller": "GiGiL",
+      "category": "Moda"
+    },
+    {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/1BONxjGbBW",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3057,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
     },
     {
       "id": "42124571795",
@@ -148,6 +148,36 @@
       "hot": true
     },
     {
+      "id": "58212047034",
+      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
+      "price": 42.99,
+      "originalPrice": 52.99,
+      "discountPercent": 18.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
+      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1681,
+      "seller": "YiMarket",
+      "category": "Ferramentas"
+    },
+    {
+      "id": "23793879757",
+      "title": "Camiseta Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259t-mr9fqp009se909",
+      "url": "https://s.shopee.com.br/1gKeYeEhAR",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 8269,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "22493863963",
       "title": "The Perfect Top Insider",
       "price": 74,
@@ -175,8 +205,7 @@
       "salesCount": 3737,
       "official": true,
       "seller": "impório_ecommerce",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "58209212381",
@@ -191,6 +220,21 @@
       "salesCount": 497,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
+    },
+    {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/6An3uv6IRB",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 2922,
+      "seller": "AB STORE - ME",
+      "category": "Moda",
+      "hot": true
     }
   ]
 }
