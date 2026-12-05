@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:44:28.349Z",
+  "updatedAt": "2026-12-05T06:15:49.771Z",
   "offers": [
     {
       "id": "46806231294",
@@ -160,6 +160,20 @@
       "salesCount": 3188,
       "seller": "BRILHO NOVO BR",
       "category": "Casa e organização"
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/20xUxDsIwo",
+      "rating": 4.9,
+      "salesCount": 7132,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
     },
     {
       "id": "55465012839",
@@ -362,6 +376,19 @@
       "official": true,
       "seller": "impório_ecommerce",
       "category": "Casa e organização"
+    },
+    {
+      "id": "23893056827",
+      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
+      "price": 30.92,
+      "originalPrice": 39.9,
+      "discountPercent": 22.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
+      "url": "https://s.shopee.com.br/3B9UUh1HTi",
+      "rating": 4.9,
+      "salesCount": 1732,
+      "seller": "BEAUTY ON ",
+      "category": "Beleza"
     },
     {
       "id": "58209212381",
