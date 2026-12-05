@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:15:49.771Z",
+  "updatedAt": "2026-12-05T06:47:09.730Z",
   "offers": [
     {
       "id": "46806231294",
@@ -133,20 +133,6 @@
       "official": true,
       "seller": "Lizze",
       "category": "Beleza"
-    },
-    {
-      "id": "58217669744",
-      "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
-      "price": 18,
-      "originalPrice": 23.98,
-      "discountPercent": 24.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mstl4ht3lqf6a0",
-      "url": "https://s.shopee.com.br/9fMw5N11V9",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 831,
-      "seller": "Lunexis",
-      "category": "Pet e bebê"
     },
     {
       "id": "58263021202",
