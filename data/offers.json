@@ -1,34 +1,35 @@
 {
-  "updatedAt": "2026-12-05T00:17:10.833Z",
+  "updatedAt": "2026-12-05T00:38:49.334Z",
   "offers": [
     {
-      "id": "46806231294",
-      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
-      "price": 25.9,
-      "originalPrice": 54.9,
-      "discountPercent": 52.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwabuz2qhtz518",
-      "url": "https://s.shopee.com.br/6An3uq8SE9",
-      "hasVariantPrices": true,
+      "id": "58255657495",
+      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
+      "price": 82,
+      "originalPrice": 119,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
+      "url": "https://s.shopee.com.br/20xUxEIhga",
       "rating": 4.9,
-      "salesCount": 1214,
-      "seller": "GR MARKET EXPRESS",
-      "category": "Eletrônicos",
+      "salesCount": 2690,
+      "official": true,
+      "seller": "AURA Beauty Club",
+      "category": "Beleza",
       "hot": true
     },
     {
-      "id": "55957404904",
-      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
-      "price": 28.9,
-      "originalPrice": 34.9,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
-      "url": "https://s.shopee.com.br/3qP98QgUpd",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 2841,
-      "seller": "Lescent",
-      "category": "Beleza"
+      "id": "58211442575",
+      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
+      "price": 33.1,
+      "originalPrice": 49.28,
+      "discountPercent": 32.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
+      "url": "https://s.shopee.com.br/50b6WZgO5O",
+      "rating": 5,
+      "salesCount": 902,
+      "official": true,
+      "seller": "NATURA",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "58259262904",
@@ -43,6 +44,21 @@
       "salesCount": 579,
       "seller": "Lar & Tudo",
       "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "58213134129",
+      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
+      "price": 22.99,
+      "originalPrice": 39.99,
+      "discountPercent": 42.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
+      "url": "https://s.shopee.com.br/7Kz1KxyK8g",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 354,
+      "seller": "NEJ SHOP",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -61,6 +77,35 @@
       "hot": true
     },
     {
+      "id": "58263021202",
+      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
+      "price": 45.9,
+      "originalPrice": 59.8,
+      "discountPercent": 23.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
+      "url": "https://s.shopee.com.br/3qP98WrCg9",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3188,
+      "seller": "BRILHO NOVO BR",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/20xUxDsIwo",
+      "rating": 4.9,
+      "salesCount": 7132,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "55465012839",
       "title": "Clorexidina Dug's Shampoo World Veterinária para Cães & Gatos - 500 mL",
       "price": 16.88,
@@ -74,6 +119,20 @@
       "seller": "mypetone",
       "category": "Pet e bebê",
       "hot": true
+    },
+    {
+      "id": "9315675115",
+      "title": "Bota Texana GiGiL Feminina Cano Alto Salto Médio Western Bordada",
+      "price": 93.09,
+      "originalPrice": 113.8,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
+      "url": "https://s.shopee.com.br/AKccsZYUXh",
+      "rating": 4.9,
+      "salesCount": 405,
+      "official": true,
+      "seller": "GiGiL",
+      "category": "Moda"
     },
     {
       "id": "57054796969",
@@ -91,33 +150,47 @@
       "category": "Moda"
     },
     {
-      "id": "20999580796",
-      "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
-      "price": 39.58,
-      "originalPrice": 49.5,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
-      "url": "https://s.shopee.com.br/4fyGA4qTJ8",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4516,
-      "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos",
-      "hot": true
+      "id": "20199608460",
+      "title": "Secador De Cabelo Profissional Lizze Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
+      "url": "https://s.shopee.com.br/gS7MlSW3T",
+      "rating": 5,
+      "salesCount": 1018,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
     },
     {
-      "id": "21098988899",
-      "title": "Máscara Tratamento Capilar Wella Professionals Enrich 150ml",
-      "price": 99.98,
-      "originalPrice": 119.98,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmi-lmg4pfsmxs0524",
-      "url": "https://s.shopee.com.br/7VIRVJpEQB",
-      "rating": 4.9,
-      "salesCount": 3586,
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/70MAyW6Zro",
+      "rating": 4.8,
+      "salesCount": 478,
       "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
+      "id": "13111211968",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
+      "price": 23.18,
+      "originalPrice": 28.82,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
+      "url": "https://s.shopee.com.br/1W1EQPRW1H",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3502,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
     },
     {
       "id": "23793879757",
@@ -135,20 +208,6 @@
       "hot": true
     },
     {
-      "id": "23893056827",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 30.92,
-      "originalPrice": 39.9,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
-      "url": "https://s.shopee.com.br/3B9UUh1HTi",
-      "rating": 4.9,
-      "salesCount": 1732,
-      "seller": "BEAUTY ON ",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "22897647269",
       "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
       "price": 19.97,
@@ -160,8 +219,7 @@
       "rating": 4.6,
       "salesCount": 2922,
       "seller": "AB STORE - ME",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     }
   ]
 }
