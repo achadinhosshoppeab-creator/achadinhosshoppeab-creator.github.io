@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:12:51.257Z",
+  "updatedAt": "2026-12-05T05:44:28.349Z",
   "offers": [
     {
       "id": "46806231294",
@@ -15,6 +15,20 @@
       "seller": "GR MARKET EXPRESS",
       "category": "Eletrônicos",
       "hot": true
+    },
+    {
+      "id": "55957404904",
+      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
+      "price": 28.9,
+      "originalPrice": 34.9,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
+      "url": "https://s.shopee.com.br/3qP98QgUpd",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2841,
+      "seller": "Lescent",
+      "category": "Beleza"
     },
     {
       "id": "58255657495",
@@ -59,6 +73,21 @@
       "official": true,
       "seller": "NATURA",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "58259262904",
+      "title": "Brinquedo Capivara Squishy Antiestresse Fidget Toy Sensorial Macio e Elástico para Apertar e Relaxar",
+      "price": 19.88,
+      "originalPrice": 35.5,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mw5eu5ts70ua89",
+      "url": "https://s.shopee.com.br/7Kz4G6SlJA",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 579,
+      "seller": "Lar & Tudo",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -127,26 +156,10 @@
       "discountPercent": 23.2,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
       "url": "https://s.shopee.com.br/3qP98WrCg9",
-      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 3188,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/20xUxDsIwo",
-      "rating": 4.9,
-      "salesCount": 7132,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
+      "category": "Casa e organização"
     },
     {
       "id": "55465012839",
@@ -349,19 +362,6 @@
       "official": true,
       "seller": "impório_ecommerce",
       "category": "Casa e organização"
-    },
-    {
-      "id": "23893056827",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 30.92,
-      "originalPrice": 39.9,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
-      "url": "https://s.shopee.com.br/3B9UUh1HTi",
-      "rating": 4.9,
-      "salesCount": 1732,
-      "seller": "BEAUTY ON ",
-      "category": "Beleza"
     },
     {
       "id": "58209212381",
