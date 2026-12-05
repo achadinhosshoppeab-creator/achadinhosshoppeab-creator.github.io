@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:18:41.652Z",
+  "updatedAt": "2026-12-05T07:49:38.265Z",
   "offers": [
     {
       "id": "46806231294",
@@ -15,20 +15,6 @@
       "seller": "GR MARKET EXPRESS",
       "category": "Eletrônicos",
       "hot": true
-    },
-    {
-      "id": "55957404904",
-      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
-      "price": 28.9,
-      "originalPrice": 34.9,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
-      "url": "https://s.shopee.com.br/3qP98QgUpd",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 2841,
-      "seller": "Lescent",
-      "category": "Beleza"
     },
     {
       "id": "58255657495",
@@ -403,20 +389,6 @@
       "salesCount": 497,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/6An3uv6IRB",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2922,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
     }
   ]
 }
