@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:07:59.762Z",
+  "updatedAt": "2026-12-05T03:39:10.083Z",
   "offers": [
     {
       "id": "46806231294",
@@ -58,6 +58,21 @@
       "salesCount": 6135,
       "seller": "larydecor",
       "category": "Presentes e papelaria",
+      "hot": true
+    },
+    {
+      "id": "58211442575",
+      "title": "Deo Colônia Kaiak Miniatura Masculino 25ml",
+      "price": 33.1,
+      "originalPrice": 49.28,
+      "discountPercent": 32.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
+      "url": "https://s.shopee.com.br/50b6WZgO5O",
+      "rating": 5,
+      "salesCount": 902,
+      "official": true,
+      "seller": "NATURA",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -145,8 +160,7 @@
       "rating": 4.9,
       "salesCount": 3188,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "58216689260",
@@ -206,6 +220,20 @@
       "category": "Moda"
     },
     {
+      "id": "20199608460",
+      "title": "Secador De Cabelo Profissional Lizze Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
+      "url": "https://s.shopee.com.br/gS7MlSW3T",
+      "rating": 5,
+      "salesCount": 1018,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
+    },
+    {
       "id": "58207572793",
       "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
       "price": 43.7,
@@ -262,6 +290,20 @@
       "category": "Cozinha"
     },
     {
+      "id": "58212047034",
+      "title": "Lampião Solar LED Recarregável Camping Lanterna USB Luz Emergência Power Bank Portátil",
+      "price": 42.99,
+      "originalPrice": 52.99,
+      "discountPercent": 18.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mp9jmnv3sk5f57",
+      "url": "https://s.shopee.com.br/8AY8qsgEfJ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1681,
+      "seller": "YiMarket",
+      "category": "Ferramentas"
+    },
+    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -299,6 +341,7 @@
       "discountPercent": 28.1,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
       "url": "https://s.shopee.com.br/1gKeYeEhAR",
+      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 8269,
       "official": true,
@@ -312,7 +355,7 @@
       "price": 74,
       "originalPrice": 99,
       "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a2-mg4k43a2v40ac2",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a5-mg4na21nlg5q74",
       "url": "https://s.shopee.com.br/70MAuRLGOj",
       "rating": 4.9,
       "salesCount": 10368,
@@ -361,6 +404,20 @@
       "salesCount": 497,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
+    },
+    {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/6An3uv6IRB",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 2922,
+      "seller": "AB STORE - ME",
+      "category": "Moda"
     }
   ]
 }
