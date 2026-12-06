@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:28:16.388Z",
+  "updatedAt": "2026-12-06T04:59:17.248Z",
   "offers": [
     {
       "id": "46806231294",
@@ -102,6 +102,20 @@
       "seller": "NEJ SHOP",
       "category": "Cozinha",
       "hot": true
+    },
+    {
+      "id": "22693731888",
+      "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
+      "url": "https://s.shopee.com.br/7pvMhbqIZY",
+      "rating": 5,
+      "salesCount": 3800,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
     },
     {
       "id": "58217669744",
@@ -287,6 +301,20 @@
       "official": true,
       "seller": "Alumínio Nacional",
       "category": "Cozinha"
+    },
+    {
+      "id": "23892413591",
+      "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
+      "price": 94.9,
+      "originalPrice": 119.98,
+      "discountPercent": 20.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsjz9ggk6xot07",
+      "url": "https://s.shopee.com.br/4LLUXB3cg4",
+      "rating": 4.9,
+      "salesCount": 2001,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "52653471245",
