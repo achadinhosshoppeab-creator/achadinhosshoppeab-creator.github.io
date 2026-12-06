@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:04:44.894Z",
+  "updatedAt": "2026-12-06T07:35:51.733Z",
   "offers": [
     {
       "id": "46806231294",
@@ -75,6 +75,64 @@
       "hot": true
     },
     {
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 52.99,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/4fyKvrVXJt",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 678,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "58213134129",
+      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
+      "price": 22.99,
+      "originalPrice": 39.99,
+      "discountPercent": 42.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
+      "url": "https://s.shopee.com.br/BVvbd5kk4",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 326,
+      "seller": "NEJ SHOP",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "22693731888",
+      "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
+      "url": "https://s.shopee.com.br/7pvMhbqIZY",
+      "rating": 5,
+      "salesCount": 3800,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
+    },
+    {
+      "id": "22197014931",
+      "title": "mini Ventilador Elétrico Recarregável Portátil USB De Carregamento",
+      "price": 19.9,
+      "originalPrice": 42.34,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln369fsyes03ad",
+      "url": "https://s.shopee.com.br/50bBKTL3U5",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 996,
+      "seller": "HAOWANG",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "58217669744",
       "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
       "price": 18,
@@ -100,8 +158,7 @@
       "rating": 4.9,
       "salesCount": 3188,
       "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "23298897887",
@@ -147,6 +204,21 @@
       "category": "Moda"
     },
     {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/2LaQ9g2OVj",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3055,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
+    },
+    {
       "id": "20199608460",
       "title": "Secador De Cabelo Profissional Lizze Extreme",
       "price": 380.99,
@@ -159,6 +231,34 @@
       "official": true,
       "seller": "Lizze",
       "category": "Beleza"
+    },
+    {
+      "id": "58207572793",
+      "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
+      "price": 43.7,
+      "originalPrice": 52,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zm-mm89tcutvnyg28",
+      "url": "https://s.shopee.com.br/7VIWIxsJ7D",
+      "rating": 5,
+      "salesCount": 1013,
+      "seller": "DeinShop",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "42124571795",
+      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
+      "price": 31.84,
+      "originalPrice": 37.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
+      "url": "https://s.shopee.com.br/AAJHTvGHLy",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 875,
+      "official": true,
+      "seller": "DSD Multi Comercio",
+      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
@@ -186,8 +286,35 @@
       "salesCount": 1753,
       "official": true,
       "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
+    },
+    {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/40ieCqGde3",
+      "rating": 4.8,
+      "salesCount": 478,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
+      "id": "23892413591",
+      "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
+      "price": 94.9,
+      "originalPrice": 119.98,
+      "discountPercent": 20.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsjz9ggk6xot07",
+      "url": "https://s.shopee.com.br/4LLUXB3cg4",
+      "rating": 4.9,
+      "salesCount": 2001,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "55465012839",
@@ -219,6 +346,37 @@
       "category": "Casa e organização"
     },
     {
+      "id": "13111211968",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
+      "price": 23.18,
+      "originalPrice": 28.82,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
+      "url": "https://s.shopee.com.br/6L6Yz87ku2",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3502,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
+      "id": "23793879757",
+      "title": "Camiseta Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259t-mr9fqp009se909",
+      "url": "https://s.shopee.com.br/qlcMv86YG",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 8269,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "23593551607",
       "title": "Guarda Chuva Automático Portátil À Prova Vento UV Resistente e Protetor Solar Grande Dobrável",
       "price": 34.88,
@@ -245,8 +403,21 @@
       "salesCount": 10368,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
+    },
+    {
+      "id": "22792524071",
+      "title": "Kit 3 Óleo Capilar Elseve L'Oréal Paris Óleo Extraordinário 100ml - 3 unidades",
+      "price": 89.9,
+      "originalPrice": 119.94,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
+      "url": "https://s.shopee.com.br/qlcMsI7EP",
+      "rating": 4.9,
+      "salesCount": 2275,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "51352412625",
@@ -262,20 +433,6 @@
       "official": true,
       "seller": "impório_ecommerce",
       "category": "Casa e organização"
-    },
-    {
-      "id": "22792524071",
-      "title": "Kit 3 Óleo Capilar Elseve L'Oréal Paris Óleo Extraordinário 100ml - 3 unidades",
-      "price": 89.9,
-      "originalPrice": 109.92,
-      "discountPercent": 18.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
-      "url": "https://s.shopee.com.br/qlcMsI7EP",
-      "rating": 4.9,
-      "salesCount": 2275,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
     },
     {
       "id": "58209212381",
