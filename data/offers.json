@@ -1,35 +1,6 @@
 {
-  "updatedAt": "2026-12-06T09:41:33.431Z",
+  "updatedAt": "2026-12-06T10:11:41.965Z",
   "offers": [
-    {
-      "id": "46806231294",
-      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
-      "price": 25.9,
-      "originalPrice": 54.9,
-      "discountPercent": 52.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwabuz2qhtz518",
-      "url": "https://s.shopee.com.br/1gKjMNXHSN",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1214,
-      "seller": "GR MARKET EXPRESS",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
-      "id": "55957404904",
-      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
-      "price": 28.9,
-      "originalPrice": 34.9,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
-      "url": "https://s.shopee.com.br/9zzrHa03LC",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 2841,
-      "seller": "Lescent",
-      "category": "Beleza"
-    },
     {
       "id": "58255657495",
       "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
@@ -43,20 +14,6 @@
       "official": true,
       "seller": "AURA Beauty Club",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "20998201808",
-      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
-      "price": 49.99,
-      "originalPrice": 199.96,
-      "discountPercent": 75,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
-      "url": "https://s.shopee.com.br/60ThxIADcX",
-      "rating": 4.9,
-      "salesCount": 662,
-      "seller": "K7mart",
-      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -89,21 +46,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/BVvbd5kk4",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 326,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
       "id": "22197014931",
       "title": "mini Ventilador Elétrico Recarregável Portátil USB De Carregamento",
       "price": 19.9,
@@ -130,50 +72,8 @@
       "rating": 4.9,
       "salesCount": 831,
       "seller": "Lunexis",
-      "category": "Pet e bebê"
-    },
-    {
-      "id": "58263021202",
-      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
-      "price": 45.9,
-      "originalPrice": 59.8,
-      "discountPercent": 23.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
-      "url": "https://s.shopee.com.br/3VmNZrdW9H",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3188,
-      "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização",
+      "category": "Pet e bebê",
       "hot": true
-    },
-    {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/5LE1j9VmYV",
-      "rating": 4.9,
-      "salesCount": 7132,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "9315675115",
-      "title": "Bota Texana GiGiL Feminina Cano Alto Salto Médio Western Bordada",
-      "price": 93.09,
-      "originalPrice": 113.8,
-      "discountPercent": 18.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
-      "url": "https://s.shopee.com.br/7pvMhmUFwm",
-      "rating": 4.9,
-      "salesCount": 405,
-      "official": true,
-      "seller": "GiGiL",
-      "category": "Moda"
     },
     {
       "id": "57054796969",
@@ -189,20 +89,6 @@
       "official": true,
       "seller": "Balloon Kids",
       "category": "Moda"
-    },
-    {
-      "id": "20199608460",
-      "title": "Secador De Cabelo Profissional Lizze Extreme",
-      "price": 380.99,
-      "originalPrice": 458.99,
-      "discountPercent": 17,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccb-m6hdhdcr7ez62f",
-      "url": "https://s.shopee.com.br/3g5noO0fXB",
-      "rating": 5,
-      "salesCount": 1018,
-      "official": true,
-      "seller": "Lizze",
-      "category": "Beleza"
     },
     {
       "id": "58207572793",
@@ -247,20 +133,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "56168786435",
-      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
-      "price": 29.9,
-      "originalPrice": 38.87,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
-      "url": "https://s.shopee.com.br/2LaQ9dCPBa",
-      "rating": 5,
-      "salesCount": 1753,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
-    },
-    {
       "id": "22003404130",
       "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
       "price": 28.82,
@@ -272,7 +144,23 @@
       "salesCount": 478,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "52653471245",
+      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
+      "url": "https://s.shopee.com.br/8AYD6SIVGx",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1087,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
     },
     {
       "id": "13111211968",
@@ -287,7 +175,8 @@
       "salesCount": 3502,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "23793879757",
@@ -305,33 +194,20 @@
       "hot": true
     },
     {
-      "id": "22792524071",
-      "title": "Kit 3 Óleo Capilar Elseve L'Oréal Paris Óleo Extraordinário 100ml - 3 unidades",
-      "price": 89.9,
-      "originalPrice": 119.94,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
-      "url": "https://s.shopee.com.br/qlcMsI7EP",
-      "rating": 4.9,
-      "salesCount": 2275,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
-    },
-    {
-      "id": "51352412625",
-      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
-      "price": 52.89,
-      "originalPrice": 64.89,
-      "discountPercent": 18.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
-      "url": "https://s.shopee.com.br/1W1JA2H7mu",
+      "id": "22493863963",
+      "title": "The Perfect Top Insider",
+      "price": 74,
+      "originalPrice": 99,
+      "discountPercent": 25.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a2-mg4k43a2v40ac2",
+      "url": "https://s.shopee.com.br/4qHl8G64Bu",
       "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 3967,
+      "rating": 4.9,
+      "salesCount": 10368,
       "official": true,
-      "seller": "impório_ecommerce",
-      "category": "Casa e organização"
+      "seller": "INSIDER",
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "58209212381",
