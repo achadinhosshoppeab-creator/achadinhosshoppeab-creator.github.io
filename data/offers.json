@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-06T16:12:08.443Z",
+  "updatedAt": "2026-12-06T16:33:15.190Z",
   "offers": [
+    {
+      "id": "46806231294",
+      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
+      "price": 25.9,
+      "originalPrice": 54.9,
+      "discountPercent": 52.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwabuz2qhtz518",
+      "url": "https://s.shopee.com.br/1gKjMNXHSN",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1214,
+      "seller": "GR MARKET EXPRESS",
+      "category": "Eletrônicos",
+      "hot": true
+    },
     {
       "id": "58255657495",
       "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
@@ -17,16 +32,17 @@
       "hot": true
     },
     {
-      "id": "20998201808",
-      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
-      "price": 49.99,
-      "originalPrice": 199.96,
-      "discountPercent": 75,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
-      "url": "https://s.shopee.com.br/60ThxIADcX",
-      "rating": 4.9,
-      "salesCount": 662,
-      "seller": "K7mart",
+      "id": "58259262904",
+      "title": "Brinquedo Capivara Squishy Antiestresse Fidget Toy Sensorial Macio e Elástico para Apertar e Relaxar",
+      "price": 19.88,
+      "originalPrice": 35.5,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mw5eu5ts70ua89",
+      "url": "https://s.shopee.com.br/5qAIqHNwbP",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 579,
+      "seller": "Lar & Tudo",
       "category": "Pet e bebê",
       "hot": true
     },
@@ -46,21 +62,6 @@
       "hot": true
     },
     {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/4fyKvrVXJt",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 678,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58217669744",
       "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
       "price": 18,
@@ -76,6 +77,36 @@
       "hot": true
     },
     {
+      "id": "23298897887",
+      "title": "Mochila Unissex Nylon Impermeável Casual Mochila De Média Capacidade Para Campus Bolsa Escolar Para Computad",
+      "price": 35.95,
+      "originalPrice": 76.49,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mfxnn9skebync1",
+      "url": "https://s.shopee.com.br/2LaQBr9SRV",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 494,
+      "seller": "Bellamira",
+      "category": "Presentes e papelaria",
+      "hot": true
+    },
+    {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/2LaQ9g2OVj",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3055,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
+    },
+    {
       "id": "58207572793",
       "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
       "price": 43.7,
@@ -86,8 +117,7 @@
       "rating": 5,
       "salesCount": 1013,
       "seller": "DeinShop",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
@@ -101,22 +131,52 @@
       "rating": 4.9,
       "salesCount": 4516,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos",
+      "category": "Eletrônicos"
+    },
+    {
+      "id": "52653471245",
+      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
+      "url": "https://s.shopee.com.br/8AYD6SIVGx",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1087,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "23793879757",
+      "title": "Camiseta Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259t-mr9fqp009se909",
+      "url": "https://s.shopee.com.br/qlcMv86YG",
+      "rating": 4.9,
+      "salesCount": 8269,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda",
       "hot": true
     },
     {
-      "id": "23593551607",
-      "title": "Guarda Chuva Automático Portátil À Prova Vento UV Resistente e Protetor Solar Grande Dobrável",
-      "price": 34.88,
-      "originalPrice": 42.4,
-      "discountPercent": 17.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mp241zogbfnl20",
-      "url": "https://s.shopee.com.br/8fUThGAhHj",
+      "id": "22493863963",
+      "title": "The Perfect Top Insider",
+      "price": 74,
+      "originalPrice": 99,
+      "discountPercent": 25.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a2-mg4k43a2v40ac2",
+      "url": "https://s.shopee.com.br/4qHl8G64Bu",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 3510,
-      "seller": "SUMARS",
-      "category": "Beleza",
+      "salesCount": 10368,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda",
       "hot": true
     }
   ]
