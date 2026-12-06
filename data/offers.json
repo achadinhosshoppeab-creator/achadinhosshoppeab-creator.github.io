@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:26:21.831Z",
+  "updatedAt": "2026-12-06T14:47:06.940Z",
   "offers": [
     {
       "id": "20998201808",
@@ -14,50 +14,6 @@
       "seller": "K7mart",
       "category": "Pet e bebê",
       "hot": true
-    },
-    {
-      "id": "58259262904",
-      "title": "Brinquedo Capivara Squishy Antiestresse Fidget Toy Sensorial Macio e Elástico para Apertar e Relaxar",
-      "price": 19.88,
-      "originalPrice": 35.5,
-      "discountPercent": 44,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mw5eu5ts70ua89",
-      "url": "https://s.shopee.com.br/5qAIqHNwbP",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 579,
-      "seller": "Lar & Tudo",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "58263021202",
-      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
-      "price": 38.9,
-      "originalPrice": 59.8,
-      "discountPercent": 34.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
-      "url": "https://s.shopee.com.br/3VmNZrdW9H",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3188,
-      "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/4fyKvrVXJt",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 678,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
     },
     {
       "id": "58213134129",
@@ -75,6 +31,20 @@
       "hot": true
     },
     {
+      "id": "22693731888",
+      "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
+      "price": 380.99,
+      "originalPrice": 458.99,
+      "discountPercent": 17,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
+      "url": "https://s.shopee.com.br/7pvMhbqIZY",
+      "rating": 5,
+      "salesCount": 3800,
+      "official": true,
+      "seller": "Lizze",
+      "category": "Beleza"
+    },
+    {
       "id": "23298897887",
       "title": "Mochila Unissex Nylon Impermeável Casual Mochila De Média Capacidade Para Campus Bolsa Escolar Para Computad",
       "price": 35.95,
@@ -88,21 +58,6 @@
       "seller": "Bellamira",
       "category": "Presentes e papelaria",
       "hot": true
-    },
-    {
-      "id": "57054796969",
-      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
-      "price": 61.99,
-      "originalPrice": 74.99,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
-      "url": "https://s.shopee.com.br/2LaQ9g2OVj",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3055,
-      "official": true,
-      "seller": "Balloon Kids",
-      "category": "Moda"
     },
     {
       "id": "42124571795",
@@ -131,7 +86,23 @@
       "rating": 4.9,
       "salesCount": 4516,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos"
+      "category": "Eletrônicos",
+      "hot": true
+    },
+    {
+      "id": "56168786435",
+      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
+      "price": 29.9,
+      "originalPrice": 38.87,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
+      "url": "https://s.shopee.com.br/2LaQ9dCPBa",
+      "rating": 5,
+      "salesCount": 1753,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "22003404130",
@@ -147,6 +118,20 @@
       "seller": "Alumínio Nacional",
       "category": "Cozinha",
       "hot": true
+    },
+    {
+      "id": "23892413591",
+      "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
+      "price": 94.9,
+      "originalPrice": 119.98,
+      "discountPercent": 20.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsjz9ggk6xot07",
+      "url": "https://s.shopee.com.br/4LLUXB3cg4",
+      "rating": 4.9,
+      "salesCount": 2001,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "52653471245",
@@ -176,37 +161,22 @@
       "salesCount": 3502,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
-      "id": "23793879757",
-      "title": "Camiseta Daily T-shirt Insider",
-      "price": 75,
-      "originalPrice": 104.25,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259t-mr9fqp009se909",
-      "url": "https://s.shopee.com.br/qlcMv86YG",
-      "rating": 4.9,
-      "salesCount": 8269,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda",
+      "category": "Cozinha",
       "hot": true
     },
     {
-      "id": "22493863963",
-      "title": "The Perfect Top Insider",
-      "price": 74,
-      "originalPrice": 99,
-      "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a2-mg4k43a2v40ac2",
-      "url": "https://s.shopee.com.br/4qHl8G64Bu",
-      "hasVariantPrices": true,
+      "id": "22792524071",
+      "title": "Kit 3 Óleo Capilar Elseve L'Oréal Paris Óleo Extraordinário 100ml - 3 unidades",
+      "price": 89.9,
+      "originalPrice": 119.94,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
+      "url": "https://s.shopee.com.br/qlcMsI7EP",
       "rating": 4.9,
-      "salesCount": 10368,
+      "salesCount": 2275,
       "official": true,
-      "seller": "INSIDER",
-      "category": "Moda",
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -225,32 +195,18 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/8VB3V0s7Ld",
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/W8lyLdQpX",
       "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2922,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
-    },
-    {
-      "id": "41781797063",
-      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
-      "price": 19.92,
-      "originalPrice": 23.98,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
-      "url": "https://s.shopee.com.br/20xZmzTyXA",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 64,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "rating": 4.8,
+      "salesCount": 480,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
     }
   ]
 }
