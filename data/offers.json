@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-07T07:22:19.534Z",
+  "updatedAt": "2026-12-07T07:53:33.092Z",
   "offers": [
+    {
+      "id": "29564832567",
+      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
+      "price": 45.49,
+      "originalPrice": 119,
+      "discountPercent": 61.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
+      "url": "https://s.shopee.com.br/2LaQBlgkNy",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1937,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "46806231294",
       "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
@@ -73,6 +89,21 @@
       "category": "Beleza"
     },
     {
+      "id": "28867680104",
+      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
+      "price": 77.99,
+      "originalPrice": 92.68,
+      "discountPercent": 15.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
+      "url": "https://s.shopee.com.br/1CVPTpd7Y",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1821,
+      "official": true,
+      "seller": "GLORY OF SEOUL",
+      "category": "Beleza"
+    },
+    {
       "id": "20998201808",
       "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
       "price": 49.99,
@@ -102,8 +133,22 @@
       "hot": true
     },
     {
+      "id": "46911001969",
+      "title": "ÓLEO DE MIRRA EXTRAORDINÁRIO 60ML | NUTRE REALÇA E CICATRIZA OS FIOS | FINA MARIA PROFESSIONAL",
+      "price": 38.9,
+      "originalPrice": 62.74,
+      "discountPercent": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mokazzxrxngjab",
+      "url": "https://s.shopee.com.br/1gKkmAyv7h",
+      "rating": 4.9,
+      "salesCount": 1824,
+      "seller": "Distribuidora Oficial Fina Maria",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "58263021202",
-      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
+      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis..",
       "price": 38.9,
       "originalPrice": 59.8,
       "discountPercent": 34.9,
@@ -142,8 +187,7 @@
       "rating": 4.8,
       "salesCount": 313,
       "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
     },
     {
       "id": "22693731888",
@@ -372,8 +416,7 @@
       "salesCount": 7912,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "22493863963",
@@ -431,6 +474,20 @@
       "salesCount": 471,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
+    },
+    {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/8VB3V0s7Ld",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 2983,
+      "seller": "AB STORE - ME",
+      "category": "Moda"
     },
     {
       "id": "41781797063",
