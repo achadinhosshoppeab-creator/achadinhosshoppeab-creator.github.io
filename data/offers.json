@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-07T06:50:50.057Z",
+  "updatedAt": "2026-12-07T07:22:19.534Z",
   "offers": [
-    {
-      "id": "29564832567",
-      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
-      "price": 45.49,
-      "originalPrice": 119,
-      "discountPercent": 61.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
-      "url": "https://s.shopee.com.br/2LaQBlgkNy",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1937,
-      "official": true,
-      "seller": "koksara.kbeauty",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "46806231294",
       "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
@@ -27,7 +11,7 @@
       "url": "https://s.shopee.com.br/1gKjMNXHSN",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1240,
+      "salesCount": 1237,
       "seller": "GR MARKET EXPRESS",
       "category": "Eletrônicos",
       "hot": true
@@ -55,7 +39,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
       "url": "https://s.shopee.com.br/9V3agnl7dl",
       "rating": 4.9,
-      "salesCount": 30953,
+      "salesCount": 30630,
       "official": true,
       "seller": "L'Oréal Paris - Loja Oficial",
       "category": "Beleza"
@@ -70,7 +54,7 @@
       "url": "https://s.shopee.com.br/9zzrHa03LC",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 2899,
+      "salesCount": 2912,
       "seller": "Lescent",
       "category": "Beleza"
     },
@@ -83,25 +67,24 @@
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
       "url": "https://s.shopee.com.br/3B9X9B8Pqm",
       "rating": 4.9,
-      "salesCount": 2771,
+      "salesCount": 2816,
       "official": true,
       "seller": "AURA Beauty Club",
       "category": "Beleza"
     },
     {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 77.99,
-      "originalPrice": 92.68,
-      "discountPercent": 15.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/1CVPTpd7Y",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1864,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
+      "id": "20998201808",
+      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
+      "price": 49.99,
+      "originalPrice": 199.96,
+      "discountPercent": 75,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
+      "url": "https://s.shopee.com.br/60ThxIADcX",
+      "rating": 4.9,
+      "salesCount": 647,
+      "seller": "K7mart",
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "58259262904",
@@ -113,7 +96,7 @@
       "url": "https://s.shopee.com.br/5qAIqHNwbP",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 563,
+      "salesCount": 545,
       "seller": "Lar & Tudo",
       "category": "Pet e bebê",
       "hot": true
@@ -128,7 +111,7 @@
       "url": "https://s.shopee.com.br/3VmNZrdW9H",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 3160,
+      "salesCount": 3101,
       "seller": "BRILHO NOVO BR",
       "category": "Casa e organização",
       "hot": true
@@ -171,7 +154,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
       "url": "https://s.shopee.com.br/7pvMhbqIZY",
       "rating": 5,
-      "salesCount": 3884,
+      "salesCount": 3947,
       "official": true,
       "seller": "Lizze",
       "category": "Beleza"
@@ -186,7 +169,7 @@
       "url": "https://s.shopee.com.br/50bBKTL3U5",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 994,
+      "salesCount": 996,
       "seller": "HAOWANG",
       "category": "Casa e organização",
       "hot": true
@@ -201,7 +184,7 @@
       "url": "https://s.shopee.com.br/1152ZFtOYb",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 811,
+      "salesCount": 784,
       "seller": "Lunexis",
       "category": "Pet e bebê"
     },
@@ -229,7 +212,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
       "url": "https://s.shopee.com.br/5LE1j9VmYV",
       "rating": 4.9,
-      "salesCount": 7197,
+      "salesCount": 7265,
       "official": true,
       "seller": "Cerave - Loja Oficial",
       "category": "Beleza"
@@ -243,7 +226,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu2-mknq92e0nf2a2f",
       "url": "https://s.shopee.com.br/7pvMhmUFwm",
       "rating": 4.9,
-      "salesCount": 412,
+      "salesCount": 422,
       "official": true,
       "seller": "GiGiL",
       "category": "Moda"
@@ -300,7 +283,7 @@
       "url": "https://s.shopee.com.br/4LLV3QesTS",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 875,
+      "salesCount": 878,
       "official": true,
       "seller": "DSD Multi Comercio",
       "category": "Casa e organização"
@@ -315,7 +298,7 @@
       "url": "https://s.shopee.com.br/2VtqNvfDA0",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 4609,
+      "salesCount": 4632,
       "seller": "TRADENO ECOMERCE",
       "category": "Eletrônicos"
     },
@@ -328,7 +311,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
       "url": "https://s.shopee.com.br/2LaQ9dCPBa",
       "rating": 5,
-      "salesCount": 1586,
+      "salesCount": 1419,
       "official": true,
       "seller": "Perfumaria Sumirê",
       "category": "Beleza"
@@ -342,7 +325,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
       "url": "https://s.shopee.com.br/40ieCqGde3",
       "rating": 4.8,
-      "salesCount": 481,
+      "salesCount": 493,
       "official": true,
       "seller": "Alumínio Nacional",
       "category": "Cozinha"
@@ -372,7 +355,7 @@
       "url": "https://s.shopee.com.br/6L6Yz87ku2",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 3415,
+      "salesCount": 3365,
       "official": true,
       "seller": "Alumínio Nacional",
       "category": "Cozinha"
@@ -391,20 +374,6 @@
       "seller": "INSIDER",
       "category": "Moda",
       "hot": true
-    },
-    {
-      "id": "23593551607",
-      "title": "Guarda Chuva Automático Portátil À Prova Vento UV Resistente e Protetor Solar Grande Dobrável",
-      "price": 34.88,
-      "originalPrice": 42.4,
-      "discountPercent": 17.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mp241zogbfnl20",
-      "url": "https://s.shopee.com.br/8fUThGAhHj",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3515,
-      "seller": "SUMARS",
-      "category": "Beleza"
     },
     {
       "id": "22493863963",
@@ -444,24 +413,24 @@
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
       "url": "https://s.shopee.com.br/qlcMsI7EP",
       "rating": 4.9,
-      "salesCount": 2176,
+      "salesCount": 2097,
       "official": true,
       "seller": "Perfumaria Sumirê",
       "category": "Beleza"
     },
     {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/8VB3V0s7Ld",
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/W8lyLdQpX",
       "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2970,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
+      "rating": 4.8,
+      "salesCount": 471,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas"
     },
     {
       "id": "41781797063",
