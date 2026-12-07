@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:27:59.270Z",
+  "updatedAt": "2026-12-07T09:59:22.510Z",
   "offers": [
     {
       "id": "29564832567",
@@ -104,17 +104,31 @@
       "category": "Beleza"
     },
     {
-      "id": "46911001969",
-      "title": "ÓLEO DE MIRRA EXTRAORDINÁRIO 60ML | NUTRE REALÇA E CICATRIZA OS FIOS | FINA MARIA PROFESSIONAL",
-      "price": 38.9,
-      "originalPrice": 62.74,
-      "discountPercent": 38,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mokazzxrxngjab",
-      "url": "https://s.shopee.com.br/1gKkmAyv7h",
+      "id": "20998201808",
+      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
+      "price": 49.99,
+      "originalPrice": 199.96,
+      "discountPercent": 75,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
+      "url": "https://s.shopee.com.br/60ThxIADcX",
       "rating": 4.9,
-      "salesCount": 1824,
-      "seller": "Distribuidora Oficial Fina Maria",
-      "category": "Beleza",
+      "salesCount": 647,
+      "seller": "K7mart",
+      "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "22298877679",
+      "title": "Jogo 30 peças Disco Serra Circular Madeira Alta Resistência Retifica E Furadeira Parafusadeira Conjunto de mini",
+      "price": 25.55,
+      "originalPrice": 77.42,
+      "discountPercent": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823q7-moj5e0ghonwv71",
+      "url": "https://s.shopee.com.br/8KrfKdgCFX",
+      "rating": 4.8,
+      "salesCount": 1259,
+      "seller": "Kawan",
+      "category": "Ferramentas",
       "hot": true
     },
     {
@@ -133,6 +147,20 @@
       "hot": true
     },
     {
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 52.99,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/4fyKvrVXJt",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 692,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
+    },
+    {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
       "price": 22.99,
@@ -148,32 +176,19 @@
       "hot": true
     },
     {
-      "id": "22693731888",
-      "title": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
-      "price": 380.99,
-      "originalPrice": 458.99,
-      "discountPercent": 17,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6",
-      "url": "https://s.shopee.com.br/7pvMhbqIZY",
-      "rating": 5,
-      "salesCount": 3947,
-      "official": true,
-      "seller": "Lizze",
-      "category": "Beleza"
-    },
-    {
-      "id": "58217669744",
-      "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
-      "price": 18,
-      "originalPrice": 23.98,
-      "discountPercent": 24.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mstl4ht3lqf6a0",
-      "url": "https://s.shopee.com.br/1152ZFtOYb",
+      "id": "22197014931",
+      "title": "mini Ventilador Elétrico Recarregável Portátil USB De Carregamento",
+      "price": 19.9,
+      "originalPrice": 42.34,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln369fsyes03ad",
+      "url": "https://s.shopee.com.br/50bBKTL3U5",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 784,
-      "seller": "Lunexis",
-      "category": "Pet e bebê"
+      "salesCount": 996,
+      "seller": "HAOWANG",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "23298897887",
@@ -245,8 +260,7 @@
       "salesCount": 2695,
       "official": true,
       "seller": "Droga Clara",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "58207572793",
@@ -360,8 +374,7 @@
       "salesCount": 7912,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "22493863963",
@@ -392,6 +405,21 @@
       "category": "Beleza"
     },
     {
+      "id": "51352412625",
+      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
+      "price": 52.89,
+      "originalPrice": 64.89,
+      "discountPercent": 18.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
+      "url": "https://s.shopee.com.br/1W1JA2H7mu",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 4122,
+      "official": true,
+      "seller": "impório_ecommerce",
+      "category": "Casa e organização"
+    },
+    {
       "id": "58209212381",
       "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
       "price": 17.98,
@@ -404,34 +432,6 @@
       "salesCount": 471,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/8VB3V0s7Ld",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2983,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
-    },
-    {
-      "id": "41781797063",
-      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
-      "price": 19.92,
-      "originalPrice": 23.98,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
-      "url": "https://s.shopee.com.br/20xZmzTyXA",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 60,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
     }
   ]
 }
