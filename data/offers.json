@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:47:54.590Z",
+  "updatedAt": "2026-12-07T06:19:38.148Z",
   "offers": [
     {
       "id": "29564832567",
@@ -348,20 +348,6 @@
       "category": "Beleza"
     },
     {
-      "id": "22003404130",
-      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
-      "price": 28.82,
-      "originalPrice": 39.2,
-      "discountPercent": 26.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
-      "url": "https://s.shopee.com.br/40ieCqGde3",
-      "rating": 4.8,
-      "salesCount": 481,
-      "official": true,
-      "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -375,21 +361,6 @@
       "official": true,
       "seller": "LuvinCo",
       "category": "Casa e organização"
-    },
-    {
-      "id": "13111211968",
-      "title": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
-      "price": 23.18,
-      "originalPrice": 28.82,
-      "discountPercent": 19.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
-      "url": "https://s.shopee.com.br/6L6Yz87ku2",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3415,
-      "official": true,
-      "seller": "Alumínio Nacional",
-      "category": "Cozinha"
     },
     {
       "id": "23793879757",
