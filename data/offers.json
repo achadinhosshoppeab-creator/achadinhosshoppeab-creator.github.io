@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:09:36.039Z",
+  "updatedAt": "2026-12-07T02:40:45.697Z",
   "offers": [
     {
       "id": "29564832567",
@@ -33,6 +33,20 @@
       "hot": true
     },
     {
+      "id": "55957404904",
+      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
+      "price": 28.9,
+      "originalPrice": 34.9,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
+      "url": "https://s.shopee.com.br/9zzrHa03LC",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2841,
+      "seller": "Lescent",
+      "category": "Beleza"
+    },
+    {
       "id": "58255657495",
       "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
       "price": 82,
@@ -47,18 +61,31 @@
       "category": "Beleza"
     },
     {
-      "id": "58259262904",
-      "title": "Brinquedo Capivara Squishy Antiestresse Fidget Toy Sensorial Macio e Elástico para Apertar e Relaxar",
-      "price": 19.88,
-      "originalPrice": 35.5,
-      "discountPercent": 44,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mw5eu5ts70ua89",
-      "url": "https://s.shopee.com.br/5qAIqHNwbP",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 579,
-      "seller": "Lar & Tudo",
+      "id": "20998201808",
+      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
+      "price": 49.99,
+      "originalPrice": 199.96,
+      "discountPercent": 75,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
+      "url": "https://s.shopee.com.br/60ThxIADcX",
+      "rating": 4.9,
+      "salesCount": 647,
+      "seller": "K7mart",
       "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "46911001969",
+      "title": "ÓLEO DE MIRRA EXTRAORDINÁRIO 60ML | NUTRE REALÇA E CICATRIZA OS FIOS | FINA MARIA PROFESSIONAL",
+      "price": 38.9,
+      "originalPrice": 62.74,
+      "discountPercent": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mokazzxrxngjab",
+      "url": "https://s.shopee.com.br/1gKkmAyv7h",
+      "rating": 4.9,
+      "salesCount": 1811,
+      "seller": "Distribuidora Oficial Fina Maria",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -75,20 +102,6 @@
       "seller": "BRILHO NOVO BR",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/4fyKvrVXJt",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 678,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
     },
     {
       "id": "58213134129",
@@ -120,18 +133,19 @@
       "category": "Beleza"
     },
     {
-      "id": "58217669744",
-      "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
-      "price": 18,
-      "originalPrice": 23.98,
-      "discountPercent": 24.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mstl4ht3lqf6a0",
-      "url": "https://s.shopee.com.br/1152ZFtOYb",
+      "id": "22197014931",
+      "title": "mini Ventilador Elétrico Recarregável Portátil USB De Carregamento",
+      "price": 19.9,
+      "originalPrice": 42.34,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln369fsyes03ad",
+      "url": "https://s.shopee.com.br/50bBKTL3U5",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 831,
-      "seller": "Lunexis",
-      "category": "Pet e bebê"
+      "salesCount": 996,
+      "seller": "HAOWANG",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "23298897887",
@@ -192,19 +206,17 @@
       "category": "Moda"
     },
     {
-      "id": "22693100347",
-      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
-      "price": 78.99,
-      "originalPrice": 115.99,
-      "discountPercent": 31.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
-      "url": "https://s.shopee.com.br/2BH0jZ18vf",
+      "id": "58200308460",
+      "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
+      "price": 43.7,
+      "originalPrice": 52,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgn56islo83o75",
+      "url": "https://s.shopee.com.br/AKchgAhWMy",
       "rating": 4.9,
-      "salesCount": 2695,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza",
-      "hot": true
+      "salesCount": 1257,
+      "seller": "MULTIORIENTAL",
+      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
@@ -219,6 +231,20 @@
       "salesCount": 4516,
       "seller": "TRADENO ECOMERCE",
       "category": "Eletrônicos"
+    },
+    {
+      "id": "56168786435",
+      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
+      "price": 29.9,
+      "originalPrice": 38.87,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
+      "url": "https://s.shopee.com.br/2LaQ9dCPBa",
+      "rating": 5,
+      "salesCount": 1753,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "22003404130",
@@ -290,8 +316,7 @@
       "salesCount": 8269,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "23593551607",
@@ -323,19 +348,18 @@
       "category": "Moda"
     },
     {
-      "id": "51352412625",
-      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
-      "price": 52.89,
-      "originalPrice": 64.89,
-      "discountPercent": 18.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
-      "url": "https://s.shopee.com.br/1W1JA2H7mu",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 4122,
+      "id": "22792524071",
+      "title": "Kit 3 Óleo Capilar Elseve L'Oréal Paris Óleo Extraordinário 100ml - 3 unidades",
+      "price": 89.9,
+      "originalPrice": 119.94,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
+      "url": "https://s.shopee.com.br/qlcMsI7EP",
+      "rating": 4.9,
+      "salesCount": 2275,
       "official": true,
-      "seller": "impório_ecommerce",
-      "category": "Casa e organização"
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "58209212381",
@@ -364,20 +388,6 @@
       "salesCount": 2922,
       "seller": "AB STORE - ME",
       "category": "Moda"
-    },
-    {
-      "id": "41781797063",
-      "title": "ESPELHO DE CORAÇÃO E RETANGULO PARA BOTTON MAQUINA CHINESA ACHADINHOS DA SHOPEE",
-      "price": 19.92,
-      "originalPrice": 23.98,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvma47ic3if426",
-      "url": "https://s.shopee.com.br/20xZmzTyXA",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 64,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
     }
   ]
 }
