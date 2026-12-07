@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:05:28.887Z",
+  "updatedAt": "2026-12-07T01:27:06.253Z",
   "offers": [
     {
       "id": "29564832567",
@@ -16,6 +16,35 @@
       "seller": "koksara.kbeauty",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "46806231294",
+      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
+      "price": 25.9,
+      "originalPrice": 54.9,
+      "discountPercent": 52.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwabuz2qhtz518",
+      "url": "https://s.shopee.com.br/1gKjMNXHSN",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1214,
+      "seller": "GR MARKET EXPRESS",
+      "category": "Eletrônicos",
+      "hot": true
+    },
+    {
+      "id": "55957404904",
+      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
+      "price": 28.9,
+      "originalPrice": 34.9,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
+      "url": "https://s.shopee.com.br/9zzrHa03LC",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2841,
+      "seller": "Lescent",
+      "category": "Beleza"
     },
     {
       "id": "58255657495",
@@ -75,34 +104,18 @@
       "hot": true
     },
     {
-      "id": "58263021202",
-      "title": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
-      "price": 38.9,
-      "originalPrice": 59.8,
-      "discountPercent": 34.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-msdw742h9vd1fe",
-      "url": "https://s.shopee.com.br/3VmNZrdW9H",
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 52.99,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/4fyKvrVXJt",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 3188,
-      "seller": "BRILHO NOVO BR",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/BVvbd5kk4",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 313,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
+      "salesCount": 678,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
     },
     {
       "id": "22693731888",
@@ -119,21 +132,6 @@
       "category": "Beleza"
     },
     {
-      "id": "22197014931",
-      "title": "mini Ventilador Elétrico Recarregável Portátil USB De Carregamento",
-      "price": 19.9,
-      "originalPrice": 42.34,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln369fsyes03ad",
-      "url": "https://s.shopee.com.br/50bBKTL3U5",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 996,
-      "seller": "HAOWANG",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58217669744",
       "title": "Bebedouro Automático Aves Galinha Codorna Copinho Vermelho",
       "price": 18,
@@ -146,6 +144,21 @@
       "salesCount": 831,
       "seller": "Lunexis",
       "category": "Pet e bebê"
+    },
+    {
+      "id": "23298897887",
+      "title": "Mochila Unissex Nylon Impermeável Casual Mochila De Média Capacidade Para Campus Bolsa Escolar Para Computad",
+      "price": 35.95,
+      "originalPrice": 76.49,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mfxnn9skebync1",
+      "url": "https://s.shopee.com.br/2LaQBr9SRV",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 490,
+      "seller": "Bellamira",
+      "category": "Presentes e papelaria",
+      "hot": true
     },
     {
       "id": "58216689260",
@@ -177,6 +190,21 @@
       "category": "Moda"
     },
     {
+      "id": "22693100347",
+      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
+      "price": 78.99,
+      "originalPrice": 115.99,
+      "discountPercent": 31.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
+      "url": "https://s.shopee.com.br/2BH0jZ18vf",
+      "rating": 4.9,
+      "salesCount": 2695,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "58200308460",
       "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
       "price": 43.7,
@@ -187,6 +215,21 @@
       "rating": 4.9,
       "salesCount": 1257,
       "seller": "MULTIORIENTAL",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "42124571795",
+      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
+      "price": 31.84,
+      "originalPrice": 37.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
+      "url": "https://s.shopee.com.br/4LLV3QesTS",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 875,
+      "official": true,
+      "seller": "DSD Multi Comercio",
       "category": "Casa e organização"
     },
     {
@@ -218,6 +261,20 @@
       "category": "Beleza"
     },
     {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/40ieCqGde3",
+      "rating": 4.8,
+      "salesCount": 478,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
       "id": "23892413591",
       "title": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
       "price": 94.9,
@@ -247,6 +304,21 @@
       "category": "Casa e organização"
     },
     {
+      "id": "13111211968",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
+      "price": 23.18,
+      "originalPrice": 28.82,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqp6rxqq8ohv77",
+      "url": "https://s.shopee.com.br/6L6Yz87ku2",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3502,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
       "id": "23793879757",
       "title": "Camiseta Daily T-shirt Insider",
       "price": 75,
@@ -262,6 +334,20 @@
       "hot": true
     },
     {
+      "id": "23593551607",
+      "title": "Guarda Chuva Automático Portátil À Prova Vento UV Resistente e Protetor Solar Grande Dobrável",
+      "price": 34.88,
+      "originalPrice": 42.4,
+      "discountPercent": 17.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mp241zogbfnl20",
+      "url": "https://s.shopee.com.br/8fUThGAhHj",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3510,
+      "seller": "SUMARS",
+      "category": "Beleza"
+    },
+    {
       "id": "22493863963",
       "title": "The Perfect Top Insider",
       "price": 74,
@@ -275,21 +361,6 @@
       "official": true,
       "seller": "INSIDER",
       "category": "Moda"
-    },
-    {
-      "id": "51352412625",
-      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
-      "price": 52.89,
-      "originalPrice": 64.89,
-      "discountPercent": 18.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
-      "url": "https://s.shopee.com.br/1W1JA2H7mu",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 4122,
-      "official": true,
-      "seller": "impório_ecommerce",
-      "category": "Casa e organização"
     },
     {
       "id": "22792524071",
