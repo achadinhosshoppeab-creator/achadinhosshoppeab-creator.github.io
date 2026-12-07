@@ -1,35 +1,6 @@
 {
-  "updatedAt": "2026-12-07T18:40:21.034Z",
+  "updatedAt": "2026-12-07T19:00:47.209Z",
   "offers": [
-    {
-      "id": "46806231294",
-      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
-      "price": 25.9,
-      "originalPrice": 54.9,
-      "discountPercent": 52.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwabuz2qhtz518",
-      "url": "https://s.shopee.com.br/1gKjMNXHSN",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1237,
-      "seller": "GR MARKET EXPRESS",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
-      "id": "58201321540",
-      "title": "Embaralhador Automático De Cartas Baralho Poker Profissional Jogo De Mesa",
-      "price": 34.9,
-      "originalPrice": 85.12,
-      "discountPercent": 59,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkdycp7msa2p77",
-      "url": "https://s.shopee.com.br/11550dH2XZ",
-      "rating": 4.8,
-      "salesCount": 743,
-      "seller": "SuperPetShowOnline",
-      "category": "Pet e bebê",
-      "hot": true
-    },
     {
       "id": "18797993829",
       "title": "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor Presença 3 funções",
@@ -57,80 +28,8 @@
       "rating": 4.8,
       "salesCount": 2912,
       "seller": "Lescent",
-      "category": "Beleza"
-    },
-    {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/3B9X9B8Pqm",
-      "rating": 4.9,
-      "salesCount": 2816,
-      "official": true,
-      "seller": "AURA Beauty Club",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "20998201808",
-      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
-      "price": 49.99,
-      "originalPrice": 199.96,
-      "discountPercent": 75,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
-      "url": "https://s.shopee.com.br/60ThxIADcX",
-      "rating": 4.9,
-      "salesCount": 647,
-      "seller": "K7mart",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/BVvbd5kk4",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 313,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "23298897887",
-      "title": "Mochila Unissex Nylon Impermeável Casual Mochila De Média Capacidade Para Campus Bolsa Escolar Para Computad",
-      "price": 35.95,
-      "originalPrice": 76.49,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mfxnn9skebync1",
-      "url": "https://s.shopee.com.br/2LaQBr9SRV",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 490,
-      "seller": "Bellamira",
-      "category": "Presentes e papelaria",
-      "hot": true
-    },
-    {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/5LE1j9VmYV",
-      "rating": 4.9,
-      "salesCount": 7265,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
     },
     {
       "id": "9315675115",
@@ -144,20 +43,8 @@
       "salesCount": 422,
       "official": true,
       "seller": "GiGiL",
-      "category": "Moda"
-    },
-    {
-      "id": "58207572793",
-      "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
-      "price": 43.7,
-      "originalPrice": 52,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zm-mm89tcutvnyg28",
-      "url": "https://s.shopee.com.br/7VIWIxsJ7D",
-      "rating": 5,
-      "salesCount": 999,
-      "seller": "DeinShop",
-      "category": "Casa e organização"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "42124571795",
@@ -172,7 +59,8 @@
       "salesCount": 878,
       "official": true,
       "seller": "DSD Multi Comercio",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "20999580796",
@@ -190,18 +78,19 @@
       "hot": true
     },
     {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/8VB3V0s7Ld",
+      "id": "58209212381",
+      "title": "5 Trenas 5m Fita Métrica Profissional Aço Reforçado Emborrachada com Trava e Clip Alta Precisão",
+      "price": 17.98,
+      "originalPrice": 21.98,
+      "discountPercent": 18.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mn9pi191uzgi34",
+      "url": "https://s.shopee.com.br/W8lyLdQpX",
       "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2983,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
+      "rating": 4.8,
+      "salesCount": 471,
+      "seller": "PENGFA TECH LTDA",
+      "category": "Ferramentas",
+      "hot": true
     },
     {
       "id": "41781797063",
@@ -215,7 +104,8 @@
       "rating": 4.9,
       "salesCount": 60,
       "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "category": "Presentes e papelaria",
+      "hot": true
     }
   ]
 }
