@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:55:59.510Z",
+  "updatedAt": "2026-12-07T09:27:59.270Z",
   "offers": [
     {
       "id": "29564832567",
@@ -104,35 +104,6 @@
       "category": "Beleza"
     },
     {
-      "id": "20998201808",
-      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
-      "price": 49.99,
-      "originalPrice": 199.96,
-      "discountPercent": 75,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
-      "url": "https://s.shopee.com.br/60ThxIADcX",
-      "rating": 4.9,
-      "salesCount": 647,
-      "seller": "K7mart",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "58259262904",
-      "title": "Brinquedo Capivara Squishy Antiestresse Fidget Toy Sensorial Macio e Elástico para Apertar e Relaxar",
-      "price": 19.88,
-      "originalPrice": 35.5,
-      "discountPercent": 44,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mw5eu5ts70ua89",
-      "url": "https://s.shopee.com.br/5qAIqHNwbP",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 545,
-      "seller": "Lar & Tudo",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
       "id": "46911001969",
       "title": "ÓLEO DE MIRRA EXTRAORDINÁRIO 60ML | NUTRE REALÇA E CICATRIZA OS FIOS | FINA MARIA PROFESSIONAL",
       "price": 38.9,
@@ -162,20 +133,6 @@
       "hot": true
     },
     {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/4fyKvrVXJt",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 692,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
       "price": 22.99,
@@ -187,7 +144,8 @@
       "rating": 4.8,
       "salesCount": 313,
       "seller": "NEJ SHOP",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "22693731888",
@@ -202,21 +160,6 @@
       "official": true,
       "seller": "Lizze",
       "category": "Beleza"
-    },
-    {
-      "id": "22197014931",
-      "title": "mini Ventilador Elétrico Recarregável Portátil USB De Carregamento",
-      "price": 19.9,
-      "originalPrice": 42.34,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln369fsyes03ad",
-      "url": "https://s.shopee.com.br/50bBKTL3U5",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 996,
-      "seller": "HAOWANG",
-      "category": "Casa e organização",
-      "hot": true
     },
     {
       "id": "58217669744",
@@ -302,7 +245,8 @@
       "salesCount": 2695,
       "official": true,
       "seller": "Droga Clara",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "58207572793",
@@ -416,7 +360,8 @@
       "salesCount": 7912,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "22493863963",
@@ -445,21 +390,6 @@
       "official": true,
       "seller": "Perfumaria Sumirê",
       "category": "Beleza"
-    },
-    {
-      "id": "51352412625",
-      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
-      "price": 52.89,
-      "originalPrice": 64.89,
-      "discountPercent": 18.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
-      "url": "https://s.shopee.com.br/1W1JA2H7mu",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 4122,
-      "official": true,
-      "seller": "impório_ecommerce",
-      "category": "Casa e organização"
     },
     {
       "id": "58209212381",
