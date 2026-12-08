@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:47:31.019Z",
+  "updatedAt": "2026-12-08T05:18:44.620Z",
   "offers": [
     {
       "id": "29564832567",
@@ -92,20 +92,6 @@
       "category": "Beleza"
     },
     {
-      "id": "20998201808",
-      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
-      "price": 49.99,
-      "originalPrice": 199.96,
-      "discountPercent": 75,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
-      "url": "https://s.shopee.com.br/60ThxIADcX",
-      "rating": 4.9,
-      "salesCount": 639,
-      "seller": "K7mart",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
       "id": "18797677549",
       "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
       "price": 204.8,
@@ -118,6 +104,20 @@
       "official": true,
       "seller": "Beleza Renovada Oficial",
       "category": "Beleza"
+    },
+    {
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 52.99,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/4fyKvrVXJt",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 695,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
     },
     {
       "id": "58213134129",
@@ -133,6 +133,20 @@
       "seller": "NEJ SHOP",
       "category": "Cozinha",
       "hot": true
+    },
+    {
+      "id": "56168786435",
+      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
+      "price": 29.9,
+      "originalPrice": 38.87,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
+      "url": "https://s.shopee.com.br/2VtsXAdKAL",
+      "rating": 5,
+      "salesCount": 1293,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "58217669744",
@@ -204,7 +218,8 @@
       "salesCount": 508,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "9315675115",
@@ -281,8 +296,8 @@
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
-      "originalPrice": 104.25,
-      "discountPercent": 28.1,
+      "originalPrice": 104.625,
+      "discountPercent": 28.3,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reqd-m8azulf99rip90",
       "url": "https://s.shopee.com.br/qlcMv86YG",
       "hasVariantPrices": true,
@@ -299,7 +314,7 @@
       "price": 74,
       "originalPrice": 99,
       "discountPercent": 25.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mg4ozi8uwhsa2c",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd5k-m7wmr3vpolkm5a",
       "url": "https://s.shopee.com.br/4qHl8G64Bu",
       "hasVariantPrices": true,
       "rating": 4.9,
@@ -336,6 +351,20 @@
       "salesCount": 473,
       "seller": "PENGFA TECH LTDA",
       "category": "Ferramentas"
+    },
+    {
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 24.99,
+      "originalPrice": 31.9,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mse7a52f943pc4",
+      "url": "https://s.shopee.com.br/8fUVsVFqeg",
+      "rating": 4.9,
+      "salesCount": 2879,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     },
     {
       "id": "22897647269",
