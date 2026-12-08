@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:49:53.104Z",
+  "updatedAt": "2026-12-08T06:53:18.829Z",
   "offers": [
     {
       "id": "29564832567",
@@ -262,19 +262,6 @@
       "category": "Moda"
     },
     {
-      "id": "58200308460",
-      "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
-      "price": 43.7,
-      "originalPrice": 52,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgn56islo83o75",
-      "url": "https://s.shopee.com.br/AKchgAhWMy",
-      "rating": 4.9,
-      "salesCount": 1314,
-      "seller": "MULTIORIENTAL",
-      "category": "Casa e organização"
-    },
-    {
       "id": "42124571795",
       "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
       "price": 31.84,
@@ -348,21 +335,6 @@
       "official": true,
       "seller": "INSIDER",
       "category": "Moda"
-    },
-    {
-      "id": "51352412625",
-      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
-      "price": 52.89,
-      "originalPrice": 64.89,
-      "discountPercent": 18.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
-      "url": "https://s.shopee.com.br/1W1JA2H7mu",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 4245,
-      "official": true,
-      "seller": "impório_ecommerce",
-      "category": "Casa e organização"
     },
     {
       "id": "58209212381",
