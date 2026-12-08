@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:55:47.980Z",
+  "updatedAt": "2026-12-08T08:27:07.101Z",
   "offers": [
     {
       "id": "29564832567",
@@ -87,7 +87,8 @@
       "salesCount": 2841,
       "official": true,
       "seller": "AURA Beauty Club",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "28867680104",
@@ -188,21 +189,6 @@
       "salesCount": 739,
       "seller": "Lunexis",
       "category": "Pet e bebê"
-    },
-    {
-      "id": "23298897887",
-      "title": "Mochila Unissex Nylon Impermeável Casual Mochila De Média Capacidade Para Campus Bolsa Escolar Para Computad",
-      "price": 35.95,
-      "originalPrice": 76.49,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mfxnn9skebync1",
-      "url": "https://s.shopee.com.br/2LaQBr9SRV",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 514,
-      "seller": "Bellamira",
-      "category": "Presentes e papelaria",
-      "hot": true
     },
     {
       "id": "58216689260",
