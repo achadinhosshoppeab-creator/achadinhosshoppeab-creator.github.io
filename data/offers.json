@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:18:44.620Z",
+  "updatedAt": "2026-12-08T05:49:53.104Z",
   "offers": [
     {
       "id": "29564832567",
@@ -30,6 +30,20 @@
       "salesCount": 1223,
       "seller": "GR MARKET EXPRESS",
       "category": "Eletrônicos",
+      "hot": true
+    },
+    {
+      "id": "58201321540",
+      "title": "Embaralhador Automático De Cartas Baralho Poker Profissional Jogo De Mesa",
+      "price": 34.9,
+      "originalPrice": 85.12,
+      "discountPercent": 59,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkdycp7msa2p77",
+      "url": "https://s.shopee.com.br/11550dH2XZ",
+      "rating": 4.8,
+      "salesCount": 758,
+      "seller": "SuperPetShowOnline",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -73,8 +87,7 @@
       "salesCount": 2841,
       "official": true,
       "seller": "AURA Beauty Club",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "28867680104",
@@ -90,6 +103,20 @@
       "official": true,
       "seller": "GLORY OF SEOUL",
       "category": "Beleza"
+    },
+    {
+      "id": "20998201808",
+      "title": "Fichário Álbum Para Cartas Pokémon - 540 Cartas Pasta Otug",
+      "price": 49.99,
+      "originalPrice": 199.96,
+      "discountPercent": 75,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratq-mamgdiyykbxea4",
+      "url": "https://s.shopee.com.br/60ThxIADcX",
+      "rating": 4.9,
+      "salesCount": 639,
+      "seller": "K7mart",
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "18797677549",
@@ -218,8 +245,7 @@
       "salesCount": 508,
       "official": true,
       "seller": "Alumínio Nacional",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
     },
     {
       "id": "9315675115",
