@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:46:45.658Z",
+  "updatedAt": "2026-12-08T17:07:00.013Z",
   "offers": [
     {
       "id": "29564832567",
@@ -18,18 +18,18 @@
       "hot": true
     },
     {
-      "id": "46806231294",
-      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
-      "price": 25.9,
-      "originalPrice": 54.9,
-      "discountPercent": 52.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwh962qwc2kia9",
-      "url": "https://s.shopee.com.br/1gKjMNXHSN",
-      "hasVariantPrices": true,
+      "id": "58255657495",
+      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
+      "price": 82,
+      "originalPrice": 119,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
+      "url": "https://s.shopee.com.br/3B9X9B8Pqm",
       "rating": 4.9,
-      "salesCount": 1223,
-      "seller": "GR MARKET EXPRESS",
-      "category": "Eletrônicos",
+      "salesCount": 2841,
+      "official": true,
+      "seller": "AURA Beauty Club",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -59,7 +59,8 @@
       "salesCount": 1167,
       "official": true,
       "seller": "Beleza Renovada Oficial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "47856315499",
@@ -92,33 +93,19 @@
       "hot": true
     },
     {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/5LE1j9VmYV",
-      "rating": 4.9,
-      "salesCount": 7323,
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 26.97,
+      "originalPrice": 39.2,
+      "discountPercent": 31.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/40ieCqGde3",
+      "rating": 4.8,
+      "salesCount": 508,
       "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "42124571795",
-      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
-      "price": 31.84,
-      "originalPrice": 37.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
-      "url": "https://s.shopee.com.br/3qPG7XrnZp",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 859,
-      "official": true,
-      "seller": "DSD Multi Comercio",
-      "category": "Casa e organização"
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "20999580796",
@@ -136,51 +123,6 @@
       "hot": true
     },
     {
-      "id": "52653471245",
-      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
-      "price": 79.99,
-      "originalPrice": 99.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
-      "url": "https://s.shopee.com.br/4Vex9g2mBI",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1119,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22693100347",
-      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
-      "price": 74.9,
-      "originalPrice": 89.9,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
-      "url": "https://s.shopee.com.br/7Kz9pYVOgQ",
-      "rating": 4.9,
-      "salesCount": 2784,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
-    },
-    {
-      "id": "51352412625",
-      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
-      "price": 52.89,
-      "originalPrice": 64.89,
-      "discountPercent": 18.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
-      "url": "https://s.shopee.com.br/1W1JA2H7mu",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 4245,
-      "official": true,
-      "seller": "impório_ecommerce",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "55066852442",
       "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
       "price": 24.99,
@@ -193,21 +135,6 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/8VB3V0s7Ld",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 2971,
-      "seller": "AB STORE - ME",
-      "category": "Moda",
       "hot": true
     }
   ]
