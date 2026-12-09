@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:45:50.400Z",
+  "updatedAt": "2026-12-09T11:16:07.171Z",
   "offers": [
     {
       "id": "29564832567",
@@ -18,34 +18,6 @@
       "hot": true
     },
     {
-      "id": "58201321540",
-      "title": "Embaralhador Automático De Cartas Baralho Poker Profissional Jogo De Mesa",
-      "price": 34.9,
-      "originalPrice": 85.12,
-      "discountPercent": 59,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkdycp7msa2p77",
-      "url": "https://s.shopee.com.br/4LLZMNKmi1",
-      "rating": 4.8,
-      "salesCount": 773,
-      "seller": "SuperPetShowOnline",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "22093231630",
-      "title": "Sabonete Facial em Gel Pele de Porcelana 190ml Kokeshi",
-      "price": 39.51,
-      "originalPrice": 49.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mrszxvch3f2d73",
-      "url": "https://s.shopee.com.br/80ErguI6Gw",
-      "rating": 4.9,
-      "salesCount": 367,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
-    },
-    {
       "id": "18797993829",
       "title": "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor Presença 3 funções",
       "price": 28.48,
@@ -58,21 +30,6 @@
       "salesCount": 2177,
       "seller": "ZSZ_SHOP",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/5AugJioTuU",
-      "rating": 4.9,
-      "salesCount": 2903,
-      "official": true,
-      "seller": "AURA Beauty Club",
-      "category": "Beleza",
       "hot": true
     },
     {
@@ -91,21 +48,6 @@
       "category": "Beleza"
     },
     {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/1CaCJDEmc",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 705,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "18797677549",
       "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
       "price": 204.8,
@@ -117,35 +59,6 @@
       "salesCount": 1208,
       "official": true,
       "seller": "Beleza Renovada Oficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/7VIb7yjBMC",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 304,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "56168786435",
-      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
-      "price": 29.9,
-      "originalPrice": 38.87,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
-      "url": "https://s.shopee.com.br/7fc1KRw2S9",
-      "rating": 5,
-      "salesCount": 1216,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
       "category": "Beleza",
       "hot": true
     },
@@ -161,7 +74,8 @@
       "salesCount": 7414,
       "official": true,
       "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "58258580689",
@@ -175,37 +89,23 @@
       "rating": 4.9,
       "salesCount": 2498,
       "seller": "lojadecoreasy",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
-      "id": "57054796969",
-      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
-      "price": 61.99,
-      "originalPrice": 74.99,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
-      "url": "https://s.shopee.com.br/9zzw4dZfmH",
-      "hasVariantPrices": true,
+      "id": "22192944289",
+      "title": "Kit Desodorante Aerosol Antitranspirante Tabu Collection Baladadeira + Linda + Delicada + Livre + Ousada (5 unidades)",
+      "price": 20.9,
+      "originalPrice": 31.9,
+      "discountPercent": 34.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcdi-ltmherygtgr31f",
+      "url": "https://s.shopee.com.br/30qBjjeieX",
       "rating": 4.9,
-      "salesCount": 3120,
+      "salesCount": 1688,
       "official": true,
-      "seller": "Balloon Kids",
-      "category": "Moda"
-    },
-    {
-      "id": "42124571795",
-      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
-      "price": 31.84,
-      "originalPrice": 37.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
-      "url": "https://s.shopee.com.br/gSGxKQNGW",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 877,
-      "official": true,
-      "seller": "DSD Multi Comercio",
-      "category": "Casa e organização"
+      "seller": "Dana Cosmeticos",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "20999580796",
@@ -219,36 +119,8 @@
       "rating": 4.9,
       "salesCount": 4645,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos"
-    },
-    {
-      "id": "52653471245",
-      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
-      "price": 79.99,
-      "originalPrice": 99.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
-      "url": "https://s.shopee.com.br/2Vtv8uMwVX",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1163,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22693100347",
-      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
-      "price": 74.9,
-      "originalPrice": 89.9,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
-      "url": "https://s.shopee.com.br/W8ql8fqgo",
-      "rating": 4.9,
-      "salesCount": 2938,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
       "id": "51352412625",
@@ -263,36 +135,8 @@
       "salesCount": 4390,
       "official": true,
       "seller": "impório_ecommerce",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 24.99,
-      "originalPrice": 31.9,
-      "discountPercent": 21.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mse7a52f943pc4",
-      "url": "https://s.shopee.com.br/3qPIlPAdEZ",
-      "rating": 4.9,
-      "salesCount": 2745,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza",
+      "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/3B9bw584do",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 3014,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
     }
   ]
 }
