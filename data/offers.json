@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T07:07:49.501Z",
+  "updatedAt": "2026-12-09T07:38:15.506Z",
   "offers": [
+    {
+      "id": "29564832567",
+      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
+      "price": 45.49,
+      "originalPrice": 119,
+      "discountPercent": 61.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
+      "url": "https://s.shopee.com.br/AAJMJ2Hebz",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1928,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "46806231294",
       "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
@@ -45,21 +61,6 @@
       "category": "Beleza"
     },
     {
-      "id": "18797993829",
-      "title": "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor Presença 3 funções",
-      "price": 28.48,
-      "originalPrice": 109.54,
-      "discountPercent": 74,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccu-m68rhypj2dxza7",
-      "url": "https://s.shopee.com.br/2qWlZNA4fR",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 2177,
-      "seller": "ZSZ_SHOP",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58255657495",
       "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
       "price": 82,
@@ -73,6 +74,21 @@
       "seller": "AURA Beauty Club",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "28867680104",
+      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
+      "price": 77.99,
+      "originalPrice": 92.68,
+      "discountPercent": 15.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
+      "url": "https://s.shopee.com.br/9pgVuQIvHx",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1824,
+      "official": true,
+      "seller": "GLORY OF SEOUL",
+      "category": "Beleza"
     },
     {
       "id": "47856315499",
