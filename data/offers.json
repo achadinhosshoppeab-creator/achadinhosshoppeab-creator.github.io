@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:58:18.336Z",
+  "updatedAt": "2026-12-09T22:19:27.040Z",
   "offers": [
     {
       "id": "29564832567",
@@ -18,20 +18,6 @@
       "hot": true
     },
     {
-      "id": "58201321540",
-      "title": "Embaralhador Automático De Cartas Baralho Poker Profissional Jogo De Mesa",
-      "price": 34.9,
-      "originalPrice": 85.12,
-      "discountPercent": 59,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkdycp7msa2p77",
-      "url": "https://s.shopee.com.br/4LLZMNKmi1",
-      "rating": 4.8,
-      "salesCount": 804,
-      "seller": "SuperPetShowOnline",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
       "id": "50752609828",
       "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
       "price": 21.6,
@@ -43,21 +29,37 @@
       "salesCount": 1312,
       "official": true,
       "seller": "Brand Choice",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
-      "id": "18797993829",
-      "title": "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor Presença 3 funções",
-      "price": 28.48,
-      "originalPrice": 109.54,
-      "discountPercent": 74,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccu-m68rhypj2dxza7",
-      "url": "https://s.shopee.com.br/LpR6I52ZA",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 2191,
-      "seller": "ZSZ_SHOP",
-      "category": "Casa e organização",
+      "id": "58255657495",
+      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
+      "price": 82,
+      "originalPrice": 119,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
+      "url": "https://s.shopee.com.br/5AugJioTuU",
+      "rating": 4.9,
+      "salesCount": 2959,
+      "official": true,
+      "seller": "AURA Beauty Club",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "55050251437",
+      "title": "KIT BODY SPLASH MASCULINO BARBARIUS E MIDTOWN 200ML - PRIMACIAL PERFUME FRESCO AMADEIRADO",
+      "price": 54.32,
+      "originalPrice": 84.9,
+      "discountPercent": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-mukoqlfbynszf3",
+      "url": "https://s.shopee.com.br/qlh9l4yhU",
+      "rating": 4.8,
+      "salesCount": 2637,
+      "official": true,
+      "seller": "Primacial",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -90,21 +92,6 @@
       "category": "Beleza"
     },
     {
-      "id": "56168786435",
-      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
-      "price": 29.9,
-      "originalPrice": 38.87,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
-      "url": "https://s.shopee.com.br/7fc1KRw2S9",
-      "rating": 5,
-      "salesCount": 1294,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "58216689260",
       "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
       "price": 105.99,
@@ -117,21 +104,6 @@
       "official": true,
       "seller": "Cerave - Loja Oficial",
       "category": "Beleza"
-    },
-    {
-      "id": "58265936925",
-      "title": "Jogo de Dominó de Osso Profissional com Estojo 28 Peças",
-      "price": 19.49,
-      "originalPrice": 29.98,
-      "discountPercent": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258f-mrr0cx0938qo19",
-      "url": "https://s.shopee.com.br/9zzwf9Vwj5",
-      "hasVariantPrices": true,
-      "rating": 4.5,
-      "salesCount": 417,
-      "seller": "Tem Mais Shop",
-      "category": "Pet e bebê",
-      "hot": true
     },
     {
       "id": "57054796969",
@@ -160,14 +132,30 @@
       "rating": 4.9,
       "salesCount": 4677,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos"
+      "category": "Eletrônicos",
+      "hot": true
+    },
+    {
+      "id": "22898347074",
+      "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
+      "price": 33.9,
+      "originalPrice": 41.9,
+      "discountPercent": 19.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjebx0vxa1oi7c",
+      "url": "https://s.shopee.com.br/gSHUwkY5b",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1464,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
     },
     {
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
-      "originalPrice": 104.625,
-      "discountPercent": 28.3,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zwq-mimqz2ch6pkz1d",
       "url": "https://s.shopee.com.br/8VB8HsfNoo",
       "rating": 4.9,
@@ -206,20 +194,6 @@
       "seller": "AB STORE - ME",
       "category": "Moda",
       "hot": true
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 26.5,
-      "originalPrice": 31.9,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mse7a52f943pc4",
-      "url": "https://s.shopee.com.br/3qPIlPAdEZ",
-      "rating": 4.9,
-      "salesCount": 2624,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
     }
   ]
 }
