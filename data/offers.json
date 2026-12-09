@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:38:15.506Z",
+  "updatedAt": "2026-12-09T08:10:08.176Z",
   "offers": [
     {
       "id": "29564832567",
@@ -59,6 +59,21 @@
       "official": true,
       "seller": "KOKESHI OFICIAL",
       "category": "Beleza"
+    },
+    {
+      "id": "18797993829",
+      "title": "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor Presença 3 funções",
+      "price": 28.48,
+      "originalPrice": 109.54,
+      "discountPercent": 74,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccu-m68rhypj2dxza7",
+      "url": "https://s.shopee.com.br/2qWlZNA4fR",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 2177,
+      "seller": "ZSZ_SHOP",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "58255657495",
@@ -149,20 +164,6 @@
       "hot": true
     },
     {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/7fc1IJEZ8i",
-      "rating": 4.9,
-      "salesCount": 7414,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -175,21 +176,6 @@
       "salesCount": 2498,
       "seller": "lojadecoreasy",
       "category": "Casa e organização"
-    },
-    {
-      "id": "57054796969",
-      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
-      "price": 61.99,
-      "originalPrice": 74.99,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
-      "url": "https://s.shopee.com.br/9zzw4dZfmH",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3120,
-      "official": true,
-      "seller": "Balloon Kids",
-      "category": "Moda"
     },
     {
       "id": "58200308460",
@@ -234,21 +220,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "22003404130",
-      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
-      "price": 28.82,
-      "originalPrice": 39.2,
-      "discountPercent": 26.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
-      "url": "https://s.shopee.com.br/5qANB4o3cz",
-      "rating": 4.8,
-      "salesCount": 522,
-      "official": true,
-      "seller": "Alumínio Nacional",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -262,20 +233,6 @@
       "official": true,
       "seller": "LuvinCo",
       "category": "Casa e organização"
-    },
-    {
-      "id": "22693100347",
-      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
-      "price": 74.9,
-      "originalPrice": 89.9,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
-      "url": "https://s.shopee.com.br/W8ql8fqgo",
-      "rating": 4.9,
-      "salesCount": 2938,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
     },
     {
       "id": "51352412625",
