@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:10:08.176Z",
+  "updatedAt": "2026-12-09T08:40:52.114Z",
   "offers": [
     {
       "id": "29564832567",
@@ -164,6 +164,20 @@
       "hot": true
     },
     {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/7fc1IJEZ8i",
+      "rating": 4.9,
+      "salesCount": 7414,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -233,6 +247,20 @@
       "official": true,
       "seller": "LuvinCo",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22693100347",
+      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
+      "price": 74.9,
+      "originalPrice": 89.9,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
+      "url": "https://s.shopee.com.br/W8ql8fqgo",
+      "rating": 4.9,
+      "salesCount": 2938,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     },
     {
       "id": "51352412625",
