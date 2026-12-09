@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-09T05:01:55.005Z",
+  "updatedAt": "2026-12-09T05:33:37.635Z",
   "offers": [
+    {
+      "id": "29564832567",
+      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
+      "price": 45.49,
+      "originalPrice": 119,
+      "discountPercent": 61.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
+      "url": "https://s.shopee.com.br/AAJMJ2Hebz",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1928,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "46806231294",
+      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
+      "price": 25.9,
+      "originalPrice": 54.9,
+      "discountPercent": 52.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwh962qwc2kia9",
+      "url": "https://s.shopee.com.br/3B9c0JCET4",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1262,
+      "seller": "GR MARKET EXPRESS",
+      "category": "Eletrônicos",
+      "hot": true
+    },
     {
       "id": "58201321540",
       "title": "Embaralhador Automático De Cartas Baralho Poker Profissional Jogo De Mesa",
@@ -45,6 +76,36 @@
       "hot": true
     },
     {
+      "id": "58255657495",
+      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
+      "price": 82,
+      "originalPrice": 119,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
+      "url": "https://s.shopee.com.br/5AugJioTuU",
+      "rating": 4.9,
+      "salesCount": 2903,
+      "official": true,
+      "seller": "AURA Beauty Club",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "28867680104",
+      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
+      "price": 77.99,
+      "originalPrice": 92.68,
+      "discountPercent": 15.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
+      "url": "https://s.shopee.com.br/9pgVuQIvHx",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1824,
+      "official": true,
+      "seller": "GLORY OF SEOUL",
+      "category": "Beleza"
+    },
+    {
       "id": "47856315499",
       "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
       "price": 39.99,
@@ -60,34 +121,18 @@
       "hot": true
     },
     {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/7VIb7yjBMC",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 304,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "56168786435",
-      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
-      "price": 29.9,
-      "originalPrice": 38.87,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
-      "url": "https://s.shopee.com.br/7fc1KRw2S9",
-      "rating": 5,
-      "salesCount": 1216,
+      "id": "18797677549",
+      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
+      "price": 204.8,
+      "originalPrice": 271.225,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
+      "url": "https://s.shopee.com.br/9pgVwaLeAX",
+      "rating": 4.9,
+      "salesCount": 1208,
       "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
-      "hot": true
+      "seller": "Beleza Renovada Oficial",
+      "category": "Beleza"
     },
     {
       "id": "58216689260",
@@ -233,21 +278,6 @@
       "official": true,
       "seller": "impório_ecommerce",
       "category": "Casa e organização"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 24.99,
-      "originalPrice": 31.9,
-      "discountPercent": 21.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mse7a52f943pc4",
-      "url": "https://s.shopee.com.br/3qPIlPAdEZ",
-      "rating": 4.9,
-      "salesCount": 2745,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza",
-      "hot": true
     },
     {
       "id": "22897647269",
