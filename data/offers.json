@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:45:20.808Z",
+  "updatedAt": "2026-12-09T19:06:17.943Z",
   "offers": [
     {
       "id": "29564832567",
@@ -14,36 +14,6 @@
       "salesCount": 1928,
       "official": true,
       "seller": "koksara.kbeauty",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "46806231294",
-      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
-      "price": 25.9,
-      "originalPrice": 54.9,
-      "discountPercent": 52.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwh962qwc2kia9",
-      "url": "https://s.shopee.com.br/3B9c0JCET4",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1262,
-      "seller": "GR MARKET EXPRESS",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/5AugJioTuU",
-      "rating": 4.9,
-      "salesCount": 2903,
-      "official": true,
-      "seller": "AURA Beauty Club",
       "category": "Beleza",
       "hot": true
     },
@@ -78,21 +48,6 @@
       "hot": true
     },
     {
-      "id": "58258580689",
-      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
-      "price": 31.91,
-      "originalPrice": 39.99,
-      "discountPercent": 20.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
-      "url": "https://s.shopee.com.br/1157Lsveka",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2498,
-      "seller": "lojadecoreasy",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "20999580796",
       "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
       "price": 39.58,
@@ -108,6 +63,21 @@
       "hot": true
     },
     {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/5qANB4o3cz",
+      "rating": 4.8,
+      "salesCount": 522,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -120,22 +90,8 @@
       "salesCount": 1163,
       "official": true,
       "seller": "LuvinCo",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22898347074",
-      "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
-      "price": 33.9,
-      "originalPrice": 41.9,
-      "discountPercent": 19.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjebx0vxa1oi7c",
-      "url": "https://s.shopee.com.br/gSHUwkY5b",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1413,
-      "official": true,
-      "seller": "Balloon Kids",
-      "category": "Moda"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "51352412625",
