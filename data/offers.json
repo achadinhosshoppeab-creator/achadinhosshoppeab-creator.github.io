@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:40:52.114Z",
+  "updatedAt": "2026-12-09T09:12:38.585Z",
   "offers": [
     {
       "id": "29564832567",
@@ -59,21 +59,6 @@
       "official": true,
       "seller": "KOKESHI OFICIAL",
       "category": "Beleza"
-    },
-    {
-      "id": "18797993829",
-      "title": "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor Presença 3 funções",
-      "price": 28.48,
-      "originalPrice": 109.54,
-      "discountPercent": 74,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccu-m68rhypj2dxza7",
-      "url": "https://s.shopee.com.br/2qWlZNA4fR",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 2177,
-      "seller": "ZSZ_SHOP",
-      "category": "Casa e organização",
-      "hot": true
     },
     {
       "id": "58255657495",
@@ -192,6 +177,21 @@
       "category": "Casa e organização"
     },
     {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/9zzw4dZfmH",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3120,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
+    },
+    {
       "id": "58200308460",
       "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
       "price": 43.7,
@@ -234,6 +234,21 @@
       "category": "Eletrônicos"
     },
     {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/5qANB4o3cz",
+      "rating": 4.8,
+      "salesCount": 522,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -261,21 +276,6 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza"
-    },
-    {
-      "id": "51352412625",
-      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
-      "price": 52.89,
-      "originalPrice": 64.89,
-      "discountPercent": 18.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
-      "url": "https://s.shopee.com.br/5fqwyrqKA0",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 4390,
-      "official": true,
-      "seller": "impório_ecommerce",
-      "category": "Casa e organização"
     },
     {
       "id": "55066852442",
