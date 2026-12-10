@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-10T14:19:42.293Z",
+  "updatedAt": "2026-12-10T14:41:52.212Z",
   "offers": [
-    {
-      "id": "29564832567",
-      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
-      "price": 45.49,
-      "originalPrice": 119,
-      "discountPercent": 61.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
-      "url": "https://s.shopee.com.br/4fyRIxVP6t",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2022,
-      "official": true,
-      "seller": "koksara.kbeauty",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "46806231294",
       "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
@@ -47,6 +31,20 @@
       "hot": true
     },
     {
+      "id": "22093231630",
+      "title": "Sabonete Facial em Gel Pele de Porcelana 190ml Kokeshi",
+      "price": 39.51,
+      "originalPrice": 49.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mrszxvch3f2d73",
+      "url": "https://s.shopee.com.br/2VtxJd10kB",
+      "rating": 4.9,
+      "salesCount": 353,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
+      "category": "Beleza"
+    },
+    {
       "id": "58255657495",
       "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
       "price": 82,
@@ -59,6 +57,21 @@
       "official": true,
       "seller": "AURA Beauty Club",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "56716216489",
+      "title": "Varal Para Parede Portátil E Retrátil Apartamento Sacada Secador De Roupas - Kaziva",
+      "price": 29.9,
+      "originalPrice": 49.83,
+      "discountPercent": 40,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82583-ms1dglaza7ls1e",
+      "url": "https://s.shopee.com.br/qljNS1SOr",
+      "rating": 4.8,
+      "salesCount": 1423,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -76,21 +89,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/5fqyUe4ldC",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 329,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
       "id": "56168786435",
       "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
       "price": 29.9,
@@ -106,6 +104,20 @@
       "hot": true
     },
     {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/4qHrVHTxEP",
+      "rating": 4.9,
+      "salesCount": 7495,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -118,6 +130,21 @@
       "salesCount": 2543,
       "seller": "lojadecoreasy",
       "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 83.69,
+      "originalPrice": 167.44,
+      "discountPercent": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mt2vxvunpgqu8c",
+      "url": "https://s.shopee.com.br/AKcocSAmJJ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 699,
+      "seller": "Compre Conosco Já",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -147,8 +174,7 @@
       "rating": 4.9,
       "salesCount": 4677,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos",
-      "hot": true
+      "category": "Eletrônicos"
     },
     {
       "id": "52653471245",
@@ -179,6 +205,22 @@
       "official": true,
       "seller": "Balloon Kids",
       "category": "Moda"
+    },
+    {
+      "id": "51352412625",
+      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
+      "price": 52.89,
+      "originalPrice": 64.89,
+      "discountPercent": 18.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
+      "url": "https://s.shopee.com.br/1CcJVMVN8",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 4546,
+      "official": true,
+      "seller": "impório_ecommerce",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "55066852442",
