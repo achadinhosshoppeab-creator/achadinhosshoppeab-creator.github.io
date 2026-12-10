@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:23:02.461Z",
+  "updatedAt": "2026-12-10T05:54:44.549Z",
   "offers": [
     {
       "id": "29564832567",
@@ -33,6 +33,20 @@
       "hot": true
     },
     {
+      "id": "58201321540",
+      "title": "Embaralhador Automático De Cartas Baralho Poker Profissional Jogo De Mesa",
+      "price": 34.9,
+      "originalPrice": 85.12,
+      "discountPercent": 59,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkdycp7msa2p77",
+      "url": "https://s.shopee.com.br/W8sLN5ic5",
+      "rating": 4.8,
+      "salesCount": 804,
+      "seller": "SuperPetShowOnline",
+      "category": "Pet e bebê",
+      "hot": true
+    },
+    {
       "id": "50752609828",
       "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
       "price": 21.6,
@@ -44,6 +58,20 @@
       "salesCount": 1312,
       "official": true,
       "seller": "Brand Choice",
+      "category": "Beleza"
+    },
+    {
+      "id": "22093231630",
+      "title": "Sabonete Facial em Gel Pele de Porcelana 190ml Kokeshi",
+      "price": 39.51,
+      "originalPrice": 49.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mrszxvch3f2d73",
+      "url": "https://s.shopee.com.br/40ika0IsUN",
+      "rating": 4.9,
+      "salesCount": 353,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
       "category": "Beleza"
     },
     {
@@ -73,20 +101,6 @@
       "salesCount": 2959,
       "official": true,
       "seller": "AURA Beauty Club",
-      "category": "Beleza"
-    },
-    {
-      "id": "18797677549",
-      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
-      "price": 204.8,
-      "originalPrice": 267.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
-      "url": "https://s.shopee.com.br/30qDOArxvA",
-      "rating": 4.9,
-      "salesCount": 1261,
-      "official": true,
-      "seller": "Beleza Renovada Oficial",
       "category": "Beleza"
     },
     {
@@ -162,6 +176,20 @@
       "hot": true
     },
     {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/4qHrVHTxEP",
+      "rating": 4.9,
+      "salesCount": 7495,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -189,6 +217,20 @@
       "seller": "Compre Conosco Já",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "58265936925",
+      "title": "Jogo de Dominó de Osso Profissional com Estojo 28 Peças",
+      "price": 19.49,
+      "originalPrice": 29.98,
+      "discountPercent": 35,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258f-mrr0cx0938qo19",
+      "url": "https://s.shopee.com.br/BW1wl6zI3",
+      "hasVariantPrices": true,
+      "rating": 4.5,
+      "salesCount": 417,
+      "seller": "Tem Mais Shop",
+      "category": "Pet e bebê"
     },
     {
       "id": "57054796969",
@@ -249,6 +291,21 @@
       "category": "Eletrônicos"
     },
     {
+      "id": "52653471245",
+      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
+      "price": 79.99,
+      "originalPrice": 99.9,
+      "discountPercent": 19.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
+      "url": "https://s.shopee.com.br/3g5u7E63Nm",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1235,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
+    },
+    {
       "id": "22898347074",
       "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
       "price": 33.99,
@@ -276,8 +333,21 @@
       "salesCount": 7277,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
+    },
+    {
+      "id": "22693100347",
+      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
+      "price": 74.9,
+      "originalPrice": 89.9,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
+      "url": "https://s.shopee.com.br/5VXYIVRPt0",
+      "rating": 4.9,
+      "salesCount": 3059,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     },
     {
       "id": "51352412625",
