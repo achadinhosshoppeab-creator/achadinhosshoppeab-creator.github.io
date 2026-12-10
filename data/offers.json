@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:26:18.369Z",
+  "updatedAt": "2026-12-10T06:57:09.366Z",
   "offers": [
     {
       "id": "29564832567",
@@ -88,6 +88,20 @@
       "seller": "ZSZ_SHOP",
       "category": "Casa e organização",
       "hot": true
+    },
+    {
+      "id": "58255657495",
+      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
+      "price": 82,
+      "originalPrice": 119,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
+      "url": "https://s.shopee.com.br/6L6fI2tSDO",
+      "rating": 4.9,
+      "salesCount": 2959,
+      "official": true,
+      "seller": "AURA Beauty Club",
+      "category": "Beleza"
     },
     {
       "id": "18797677549",
