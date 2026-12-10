@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:36:15.885Z",
+  "updatedAt": "2026-12-10T18:57:24.885Z",
   "offers": [
     {
       "id": "50752609828",
@@ -17,51 +17,6 @@
       "hot": true
     },
     {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/6L6fI2tSDO",
-      "rating": 4.9,
-      "salesCount": 2959,
-      "official": true,
-      "seller": "AURA Beauty Club",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "56716216489",
-      "title": "Varal Para Parede Portátil E Retrátil Apartamento Sacada Secador De Roupas - Kaziva",
-      "price": 29.9,
-      "originalPrice": 49.83,
-      "discountPercent": 40,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82583-ms1dglaza7ls1e",
-      "url": "https://s.shopee.com.br/qljNS1SOr",
-      "rating": 4.8,
-      "salesCount": 1423,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58261100867",
-      "title": "BASIKE Tripé Inteligente 1.8m com Rastreamento Facial AI Estável 360°  Para Celular、Câmera、Vlog E Gopro Abertura Pop-Up",
-      "price": 198.99,
-      "originalPrice": 432.59,
-      "discountPercent": 54,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-muviaqg5srnm36",
-      "url": "https://s.shopee.com.br/907RJfimTj",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 870,
-      "seller": "Basike oficial",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
       "id": "23694871660",
       "title": "Luminária Para Leitura De Livro, Luz De Led Portátil Quarto Cabeceira",
       "price": 32.34,
@@ -72,7 +27,8 @@
       "rating": 4.7,
       "salesCount": 81,
       "seller": "Katelin",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "18797677549",
@@ -89,17 +45,30 @@
       "category": "Beleza"
     },
     {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/5fqyUe4ldC",
+      "id": "51457461404",
+      "title": "Bebedouro Gravidade 3L Antibacteriano para Cães e Gatos – Ideal Dog | Sem Energia Elétrica",
+      "price": 24.39,
+      "originalPrice": 28.7,
+      "discountPercent": 15,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mpcn7l9pu5fm22",
+      "url": "https://s.shopee.com.br/1158wIhLL0",
+      "rating": 4.9,
+      "salesCount": 826,
+      "seller": "GT SHOP Online",
+      "category": "Pet e bebê"
+    },
+    {
+      "id": "58259811012",
+      "title": "Faca de Garra Tática Militar Com Bainha E Cordão Caniverte de Coleção Camping Pesca Uso Doméstico",
+      "price": 24.99,
+      "originalPrice": 40.31,
+      "discountPercent": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mnzsvhvcm6tc57",
+      "url": "https://s.shopee.com.br/6AnF7fpCNF",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 329,
-      "seller": "NEJ SHOP",
+      "rating": 4.9,
+      "salesCount": 686,
+      "seller": "EMMA ZHANG COMERCIO DE PRESENTES",
       "category": "Cozinha",
       "hot": true
     },
@@ -115,7 +84,8 @@
       "salesCount": 7495,
       "official": true,
       "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "42484409473",
@@ -163,21 +133,6 @@
       "hot": true
     },
     {
-      "id": "42124571795",
-      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
-      "price": 31.84,
-      "originalPrice": 37.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
-      "url": "https://s.shopee.com.br/LpSi642dr",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 877,
-      "official": true,
-      "seller": "DSD Multi Comercio",
-      "category": "Casa e organização"
-    },
-    {
       "id": "20999580796",
       "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
       "price": 39.88,
@@ -189,36 +144,23 @@
       "rating": 4.9,
       "salesCount": 4677,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos"
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
-      "id": "22193842968",
-      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
-      "price": 107.91,
-      "originalPrice": 139.99,
-      "discountPercent": 22.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
-      "url": "https://s.shopee.com.br/7Afmlb8U8L",
-      "rating": 4.9,
-      "salesCount": 923,
+      "id": "52653471245",
+      "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
+      "price": 79.99,
+      "originalPrice": 99.9,
+      "discountPercent": 19.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mv7vi56vb0ubbf",
+      "url": "https://s.shopee.com.br/1qeGV0ulyk",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1235,
       "official": true,
       "seller": "LuvinCo",
       "category": "Casa e organização"
-    },
-    {
-      "id": "22898347074",
-      "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
-      "price": 33.99,
-      "originalPrice": 41.9,
-      "discountPercent": 18.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjebx0vxa1oi7c",
-      "url": "https://s.shopee.com.br/qliluzuAG",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1464,
-      "official": true,
-      "seller": "Balloon Kids",
-      "category": "Moda"
     },
     {
       "id": "23793879757",
@@ -226,7 +168,7 @@
       "price": 75,
       "originalPrice": 104.25,
       "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvs-mimqyela89hg71",
       "url": "https://s.shopee.com.br/4fyRJ0lNax",
       "rating": 4.9,
       "salesCount": 7277,
@@ -236,18 +178,19 @@
       "hot": true
     },
     {
-      "id": "22097686177",
-      "title": "14 Polegadas 37CM Ring Light Iluminador Com Tripé De Iluminador 12 Polegadas Com Tripé De 2 Metro",
-      "price": 74,
-      "originalPrice": 98.8,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rce5-ls4cvo87bkfc9d",
-      "url": "https://s.shopee.com.br/AUwF7sxuf2",
+      "id": "23193844232",
+      "title": "Cadeira Escritório Ergonômica Mônaco BT07/WT07 Luvinco Malha Respirável Lombar Adaptável Apoio Pés",
+      "price": 989.99,
+      "originalPrice": 1199.99,
+      "discountPercent": 17.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjk4dwgzls0247",
+      "url": "https://s.shopee.com.br/9KkHSDwWzv",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 157,
-      "seller": "Cozinha Verde  4",
-      "category": "Eletrônicos"
+      "rating": 4.9,
+      "salesCount": 544,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
     }
   ]
 }
