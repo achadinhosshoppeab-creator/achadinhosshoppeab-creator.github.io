@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:57:09.366Z",
+  "updatedAt": "2026-12-10T07:28:46.643Z",
   "offers": [
     {
       "id": "29564832567",
@@ -133,21 +133,6 @@
       "hot": true
     },
     {
-      "id": "20599359513",
-      "title": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
-      "price": 20.99,
-      "originalPrice": 29.98,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
-      "url": "https://s.shopee.com.br/2gDMvCey9Z",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 1303,
-      "seller": "Amoritta Kids",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
       "id": "51457461404",
       "title": "Bebedouro Gravidade 3L Antibacteriano para Cães e Gatos – Ideal Dog | Sem Energia Elétrica",
       "price": 24.39,
@@ -172,35 +157,6 @@
       "salesCount": 1294,
       "official": true,
       "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
-    },
-    {
-      "id": "58259811012",
-      "title": "Faca de Garra Tática Militar Com Bainha E Cordão Caniverte de Coleção Camping Pesca Uso Doméstico",
-      "price": 24.99,
-      "originalPrice": 40.31,
-      "discountPercent": 38,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mnzsvhvcm6tc57",
-      "url": "https://s.shopee.com.br/6AnF7fpCNF",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 686,
-      "seller": "EMMA ZHANG COMERCIO DE PRESENTES",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "58216689260",
-      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
-      "price": 105.99,
-      "originalPrice": 133.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
-      "url": "https://s.shopee.com.br/4qHrVHTxEP",
-      "rating": 4.9,
-      "salesCount": 7495,
-      "official": true,
-      "seller": "Cerave - Loja Oficial",
       "category": "Beleza"
     },
     {
@@ -244,7 +200,8 @@
       "rating": 4.5,
       "salesCount": 417,
       "seller": "Tem Mais Shop",
-      "category": "Pet e bebê"
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "57054796969",
@@ -320,21 +277,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22898347074",
-      "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
-      "price": 33.99,
-      "originalPrice": 41.9,
-      "discountPercent": 18.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjebx0vxa1oi7c",
-      "url": "https://s.shopee.com.br/qliluzuAG",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1464,
-      "official": true,
-      "seller": "Balloon Kids",
-      "category": "Moda"
-    },
-    {
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
@@ -347,21 +289,8 @@
       "salesCount": 7277,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda"
-    },
-    {
-      "id": "22693100347",
-      "title": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
-      "price": 74.9,
-      "originalPrice": 89.9,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
-      "url": "https://s.shopee.com.br/5VXYIVRPt0",
-      "rating": 4.9,
-      "salesCount": 3059,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "51352412625",
