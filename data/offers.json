@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-10T02:15:10.472Z",
+  "updatedAt": "2026-12-10T02:47:09.305Z",
   "offers": [
-    {
-      "id": "29564832567",
-      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
-      "price": 45.49,
-      "originalPrice": 119,
-      "discountPercent": 61.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
-      "url": "https://s.shopee.com.br/AAJMJ2Hebz",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2022,
-      "official": true,
-      "seller": "koksara.kbeauty",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "58201321540",
       "title": "Embaralhador Automático De Cartas Baralho Poker Profissional Jogo De Mesa",
@@ -30,20 +14,6 @@
       "seller": "SuperPetShowOnline",
       "category": "Pet e bebê",
       "hot": true
-    },
-    {
-      "id": "22093231630",
-      "title": "Sabonete Facial em Gel Pele de Porcelana 190ml Kokeshi",
-      "price": 39.51,
-      "originalPrice": 49.9,
-      "discountPercent": 20.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mrszxvch3f2d73",
-      "url": "https://s.shopee.com.br/4LLZrkMAtH",
-      "rating": 4.9,
-      "salesCount": 353,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
     },
     {
       "id": "18797993829",
@@ -119,33 +89,34 @@
       "category": "Beleza"
     },
     {
-      "id": "20599359513",
-      "title": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
-      "price": 20.99,
-      "originalPrice": 29.98,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
-      "url": "https://s.shopee.com.br/1W1Nwrrel8",
+      "id": "58213134129",
+      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
+      "price": 22.99,
+      "originalPrice": 39.99,
+      "discountPercent": 42.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
+      "url": "https://s.shopee.com.br/7VIb7yjBMC",
       "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 1303,
-      "seller": "Amoritta Kids",
+      "rating": 4.8,
+      "salesCount": 329,
+      "seller": "NEJ SHOP",
       "category": "Cozinha",
       "hot": true
     },
     {
-      "id": "56168786435",
-      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
-      "price": 29.9,
-      "originalPrice": 38.87,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
-      "url": "https://s.shopee.com.br/7fc1KRw2S9",
-      "rating": 5,
-      "salesCount": 1294,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
+      "id": "58259811012",
+      "title": "Faca de Garra Tática Militar Com Bainha E Cordão Caniverte de Coleção Camping Pesca Uso Doméstico",
+      "price": 24.99,
+      "originalPrice": 40.31,
+      "discountPercent": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mnzsvhvcm6tc57",
+      "url": "https://s.shopee.com.br/2Vtw2JPLo2",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 686,
+      "seller": "EMMA ZHANG COMERCIO DE PRESENTES",
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "58216689260",
@@ -191,11 +162,26 @@
       "hot": true
     },
     {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/9zzw4dZfmH",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3196,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
+    },
+    {
       "id": "42484409473",
       "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
       "price": 89.99,
-      "originalPrice": 168.29,
-      "discountPercent": 46.5,
+      "originalPrice": 167.44,
+      "discountPercent": 46.3,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mt2vxvunpgqu8c",
       "url": "https://s.shopee.com.br/3B9by3C4PF",
       "hasVariantPrices": true,
@@ -204,21 +190,6 @@
       "seller": "Compre Conosco Já",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "42124571795",
-      "title": "Organizador de Geladeira para Temperos 1,5 / 2,3L Linha Clear Fresh",
-      "price": 31.84,
-      "originalPrice": 37.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwzk5edonwn63",
-      "url": "https://s.shopee.com.br/gSGxKQNGW",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 877,
-      "official": true,
-      "seller": "DSD Multi Comercio",
-      "category": "Casa e organização"
     },
     {
       "id": "20999580796",
@@ -235,6 +206,20 @@
       "category": "Eletrônicos"
     },
     {
+      "id": "22003404130",
+      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
+      "price": 28.82,
+      "originalPrice": 39.2,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
+      "url": "https://s.shopee.com.br/5qANB4o3cz",
+      "rating": 4.8,
+      "salesCount": 540,
+      "official": true,
+      "seller": "Alumínio Nacional",
+      "category": "Cozinha"
+    },
+    {
       "id": "52653471245",
       "title": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
       "price": 79.99,
@@ -248,6 +233,35 @@
       "official": true,
       "seller": "LuvinCo",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22898347074",
+      "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
+      "price": 33.9,
+      "originalPrice": 41.9,
+      "discountPercent": 19.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjebx0vxa1oi7c",
+      "url": "https://s.shopee.com.br/gSHUwkY5b",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1464,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
+    },
+    {
+      "id": "23793879757",
+      "title": "Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.625,
+      "discountPercent": 28.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82600-mlbw7dkwakudc3",
+      "url": "https://s.shopee.com.br/8VB8HsfNoo",
+      "rating": 4.9,
+      "salesCount": 7277,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda"
     },
     {
       "id": "22693100347",
@@ -291,20 +305,6 @@
       "salesCount": 3080,
       "seller": "AB STORE - ME",
       "category": "Moda"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 26.5,
-      "originalPrice": 31.9,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mse7a52f943pc4",
-      "url": "https://s.shopee.com.br/3qPIlPAdEZ",
-      "rating": 4.9,
-      "salesCount": 2624,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
     },
     {
       "id": "22098874077",
