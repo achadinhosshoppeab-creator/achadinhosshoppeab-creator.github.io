@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:14:30.148Z",
+  "updatedAt": "2026-12-11T05:45:18.463Z",
   "offers": [
     {
       "id": "29564832567",
@@ -73,8 +73,7 @@
       "rating": 5,
       "salesCount": 885,
       "seller": "Basike oficial",
-      "category": "Eletrônicos",
-      "hot": true
+      "category": "Eletrônicos"
     },
     {
       "id": "23694871660",
@@ -87,20 +86,6 @@
       "rating": 4.7,
       "salesCount": 80,
       "seller": "Katelin",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/7KzCToVC7x",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 725,
-      "seller": "R.s.arranjosdecor",
       "category": "Casa e organização"
     },
     {
@@ -191,34 +176,6 @@
       "hot": true
     },
     {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/AAJNqyhcSO",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2870,
-      "seller": "Larsul",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/AKco3Hgz7T",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3929,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58259811012",
       "title": "Faca de Garra Tática Militar Com Bainha E Cordão Caniverte de Coleção Camping Pesca Uso Doméstico",
       "price": 24.99,
@@ -260,6 +217,21 @@
       "salesCount": 2554,
       "seller": "lojadecoreasy",
       "category": "Casa e organização"
+    },
+    {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 87.29,
+      "originalPrice": 166.59,
+      "discountPercent": 47.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/AKcocSAmJJ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 720,
+      "seller": "Compre Conosco Já",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "57054796969",
@@ -319,20 +291,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22193842968",
-      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
-      "price": 107.91,
-      "originalPrice": 139.99,
-      "discountPercent": 22.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
-      "url": "https://s.shopee.com.br/7Afmlb8U8L",
-      "rating": 4.9,
-      "salesCount": 889,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
-    },
-    {
       "id": "22898347074",
       "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
       "price": 33.9,
@@ -361,6 +319,21 @@
       "official": true,
       "seller": "INSIDER",
       "category": "Moda"
+    },
+    {
+      "id": "23193844232",
+      "title": "Cadeira Escritório Ergonômica Mônaco BT07/WT07 Luvinco Malha Respirável Lombar Adaptável Apoio Pés",
+      "price": 989.99,
+      "originalPrice": 1174.99,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjk4dwgzls0247",
+      "url": "https://s.shopee.com.br/9KkHSDwWzv",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 544,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
     },
     {
       "id": "22792524071",
