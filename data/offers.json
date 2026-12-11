@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:19:51.080Z",
+  "updatedAt": "2026-12-11T07:51:08.225Z",
   "offers": [
     {
       "id": "29564832567",
@@ -87,8 +87,7 @@
       "rating": 5,
       "salesCount": 885,
       "seller": "Basike oficial",
-      "category": "Eletrônicos",
-      "hot": true
+      "category": "Eletrônicos"
     },
     {
       "id": "23694871660",
@@ -175,6 +174,21 @@
       "category": "Beleza"
     },
     {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 30.89,
+      "discountPercent": 37.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/1CbkE4LAF",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1931,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "22003404130",
       "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
       "price": 23.18,
@@ -245,6 +259,20 @@
       "official": true,
       "seller": "Cerave - Loja Oficial",
       "category": "Beleza"
+    },
+    {
+      "id": "58258580689",
+      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
+      "price": 31.91,
+      "originalPrice": 39.99,
+      "discountPercent": 20.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
+      "url": "https://s.shopee.com.br/4LLauD0hsA",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2554,
+      "seller": "lojadecoreasy",
+      "category": "Casa e organização"
     },
     {
       "id": "42484409473",
@@ -403,20 +431,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "20597347457",
-      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
-      "price": 67.7,
-      "originalPrice": 79.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
-      "url": "https://s.shopee.com.br/6AnF5kpDTf",
-      "rating": 4.6,
-      "salesCount": 1292,
-      "official": true,
-      "seller": " MISTERBOOT",
-      "category": "Moda"
-    },
-    {
       "id": "21399839116",
       "title": "Lampião Luminária Carregador Solar Camping Usb Led Lanterna",
       "price": 32.93,
@@ -442,6 +456,20 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza"
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/70MM9ZWzJ8",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3189,
+      "seller": "Bliss Femme",
+      "category": "Moda"
     },
     {
       "id": "55066852442",
