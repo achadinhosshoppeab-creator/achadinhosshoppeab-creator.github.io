@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:11:38.383Z",
+  "updatedAt": "2026-12-11T12:32:44.865Z",
   "offers": [
     {
       "id": "58261100867",
@@ -27,50 +27,7 @@
       "rating": 4.7,
       "salesCount": 80,
       "seller": "Katelin",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/7KzCToVC7x",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 725,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 22.99,
-      "originalPrice": 39.99,
-      "discountPercent": 42.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/5fqyUe4ldC",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 349,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "56168786435",
-      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
-      "price": 29.9,
-      "originalPrice": 38.87,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
-      "url": "https://s.shopee.com.br/1LhzKqHICD",
-      "rating": 5,
-      "salesCount": 1333,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -89,65 +46,6 @@
       "hot": true
     },
     {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/AAJNqyhcSO",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2870,
-      "seller": "Larsul",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/AKco3Hgz7T",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3929,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58258580689",
-      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
-      "price": 31.91,
-      "originalPrice": 39.99,
-      "discountPercent": 20.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
-      "url": "https://s.shopee.com.br/4LLauD0hsA",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2554,
-      "seller": "lojadecoreasy",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "57054796969",
-      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
-      "price": 61.99,
-      "originalPrice": 74.99,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
-      "url": "https://s.shopee.com.br/6fjVggdlXW",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3236,
-      "official": true,
-      "seller": "Balloon Kids",
-      "category": "Moda"
-    },
-    {
       "id": "20999580796",
       "title": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
       "price": 39.58,
@@ -159,50 +57,8 @@
       "rating": 4.9,
       "salesCount": 4652,
       "seller": "TRADENO ECOMERCE",
-      "category": "Eletrônicos"
-    },
-    {
-      "id": "22193842968",
-      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
-      "price": 107.91,
-      "originalPrice": 139.99,
-      "discountPercent": 22.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
-      "url": "https://s.shopee.com.br/9fN9OlCpcv",
-      "rating": 4.9,
-      "salesCount": 889,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "23793879757",
-      "title": "Daily T-shirt Insider",
-      "price": 75,
-      "originalPrice": 104.25,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82600-mlbw7dkwakudc3",
-      "url": "https://s.shopee.com.br/4fyRJ0lNax",
-      "rating": 4.9,
-      "salesCount": 7188,
-      "official": true,
-      "seller": "INSIDER",
-      "category": "Moda",
+      "category": "Eletrônicos",
       "hot": true
-    },
-    {
-      "id": "22792524071",
-      "title": "Kit 3 Óleo Capilar Elseve L'Oréal Paris Óleo Extraordinário 100ml - 3 unidades",
-      "price": 89.9,
-      "originalPrice": 119.94,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
-      "url": "https://s.shopee.com.br/BW1whLjZ6",
-      "rating": 4.9,
-      "salesCount": 2038,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
     },
     {
       "id": "23893056827",
@@ -219,19 +75,6 @@
       "hot": true
     },
     {
-      "id": "23793819732",
-      "title": "Luminária De Teto Led Decoração Minimalista Moderno Pendente Lustre Plafon para Sala Quarto Ceiling Light",
-      "price": 41.49,
-      "originalPrice": 52,
-      "discountPercent": 20.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ghgdr5xeb67f",
-      "url": "https://s.shopee.com.br/1158yGKOMk",
-      "rating": 4.8,
-      "salesCount": 644,
-      "seller": "HK  STORE",
-      "category": "Casa e organização"
-    },
-    {
       "id": "21399839116",
       "title": "Lampião Luminária Carregador Solar Camping Usb Led Lanterna",
       "price": 32.93,
@@ -242,21 +85,23 @@
       "rating": 4.9,
       "salesCount": 2998,
       "seller": "Fuxi Store",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 26.5,
-      "originalPrice": 31.9,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mse7a52f943pc4",
-      "url": "https://s.shopee.com.br/LpS90L6EB",
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/70MM9ZWzJ8",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 2550,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
+      "salesCount": 3189,
+      "seller": "Bliss Femme",
+      "category": "Moda",
+      "hot": true
     }
   ]
 }
