@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T04:11:43.389Z",
+  "updatedAt": "2026-12-11T04:43:17.387Z",
   "offers": [
+    {
+      "id": "29564832567",
+      "title": "Medicube PDRN Pink Peptide Serum 30ml / Ultra Light 30ml / Mini 10ml / Refill 50ml",
+      "price": 45.5,
+      "originalPrice": 119,
+      "discountPercent": 61.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
+      "url": "https://s.shopee.com.br/4fyRIxVP6t",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 2067,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "46806231294",
       "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
@@ -45,21 +61,6 @@
       "category": "Beleza"
     },
     {
-      "id": "29564832567",
-      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
-      "price": 100,
-      "originalPrice": 119,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
-      "url": "https://s.shopee.com.br/4fyRIxVP6t",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2067,
-      "official": true,
-      "seller": "koksara.kbeauty",
-      "category": "Beleza"
-    },
-    {
       "id": "58261100867",
       "title": "BASIKE Tripé Inteligente 1.8m com Rastreamento Facial AI Estável 360°  Para Celular、Câmera、Vlog E Gopro Abertura Pop-Up",
       "price": 198.99,
@@ -73,6 +74,19 @@
       "seller": "Basike oficial",
       "category": "Eletrônicos",
       "hot": true
+    },
+    {
+      "id": "23694871660",
+      "title": "Luminária Para Leitura De Livro, Luz De Led Portátil Quarto Cabeceira",
+      "price": 32.34,
+      "originalPrice": 49.75,
+      "discountPercent": 35,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zm-mlt0wpx3u48yef",
+      "url": "https://s.shopee.com.br/7AfmvDVIqv",
+      "rating": 4.7,
+      "salesCount": 80,
+      "seller": "Katelin",
+      "category": "Casa e organização"
     },
     {
       "id": "47856315499",
@@ -89,6 +103,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "18797677549",
+      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
+      "price": 204.8,
+      "originalPrice": 267.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
+      "url": "https://s.shopee.com.br/30qDOArxvA",
+      "rating": 4.9,
+      "salesCount": 1267,
+      "official": true,
+      "seller": "Beleza Renovada Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
       "price": 22.99,
@@ -100,21 +128,6 @@
       "rating": 4.8,
       "salesCount": 349,
       "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "20599359513",
-      "title": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
-      "price": 20.99,
-      "originalPrice": 29.98,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
-      "url": "https://s.shopee.com.br/2gDMvCey9Z",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 1343,
-      "seller": "Amoritta Kids",
       "category": "Cozinha",
       "hot": true
     },
@@ -161,34 +174,6 @@
       "seller": "Alumínio Nacional",
       "category": "Cozinha",
       "hot": true
-    },
-    {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/AAJNqyhcSO",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2870,
-      "seller": "Larsul",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/AKco3Hgz7T",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3929,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização"
     },
     {
       "id": "58259811012",
@@ -306,20 +291,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22193842968",
-      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
-      "price": 107.91,
-      "originalPrice": 139.99,
-      "discountPercent": 22.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
-      "url": "https://s.shopee.com.br/7Afmlb8U8L",
-      "rating": 4.9,
-      "salesCount": 889,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
-    },
-    {
       "id": "22898347074",
       "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
       "price": 33.9,
@@ -340,7 +311,7 @@
       "price": 75,
       "originalPrice": 104.625,
       "discountPercent": 28.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zte-mimqypxh1jwm67",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
       "url": "https://s.shopee.com.br/4fyRJ0lNax",
       "hasVariantPrices": true,
       "rating": 4.9,
@@ -379,6 +350,19 @@
       "category": "Beleza"
     },
     {
+      "id": "23893056827",
+      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
+      "price": 30.16,
+      "originalPrice": 39.9,
+      "discountPercent": 24.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
+      "url": "https://s.shopee.com.br/1qeFvlAv6W",
+      "rating": 4.9,
+      "salesCount": 1817,
+      "seller": "BEAUTY ON ",
+      "category": "Beleza"
+    },
+    {
       "id": "23793819732",
       "title": "Luminária De Teto Led Decoração Minimalista Moderno Pendente Lustre Plafon para Sala Quarto Ceiling Light",
       "price": 41.49,
@@ -406,20 +390,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "20597347457",
-      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
-      "price": 67.7,
-      "originalPrice": 79.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
-      "url": "https://s.shopee.com.br/6AnF5kpDTf",
-      "rating": 4.6,
-      "salesCount": 1292,
-      "official": true,
-      "seller": " MISTERBOOT",
-      "category": "Moda"
-    },
-    {
       "id": "21399839116",
       "title": "Lampião Luminária Carregador Solar Camping Usb Led Lanterna",
       "price": 32.93,
@@ -445,6 +415,20 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza"
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/70MM9ZWzJ8",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3189,
+      "seller": "Bliss Femme",
+      "category": "Moda"
     },
     {
       "id": "55066852442",
