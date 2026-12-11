@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:43:17.387Z",
+  "updatedAt": "2026-12-11T05:14:30.148Z",
   "offers": [
     {
       "id": "29564832567",
@@ -33,20 +33,6 @@
       "hot": true
     },
     {
-      "id": "50752609828",
-      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
-      "price": 21.6,
-      "originalPrice": 27.67,
-      "discountPercent": 21.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
-      "url": "https://s.shopee.com.br/5VXYIMrOVB",
-      "rating": 4.8,
-      "salesCount": 1347,
-      "official": true,
-      "seller": "Brand Choice",
-      "category": "Beleza"
-    },
-    {
       "id": "58255657495",
       "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
       "price": 82,
@@ -59,6 +45,21 @@
       "official": true,
       "seller": "AURA Beauty Club",
       "category": "Beleza"
+    },
+    {
+      "id": "56716216489",
+      "title": "Varal Para Parede Portátil E Retrátil Apartamento Sacada Secador De Roupas - Kaziva",
+      "price": 29.9,
+      "originalPrice": 49.83,
+      "discountPercent": 40,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82583-ms1dglaza7ls1e",
+      "url": "https://s.shopee.com.br/qljNS1SOr",
+      "rating": 4.8,
+      "salesCount": 1378,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "58261100867",
@@ -132,6 +133,20 @@
       "hot": true
     },
     {
+      "id": "20599359513",
+      "title": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
+      "price": 20.99,
+      "originalPrice": 29.98,
+      "discountPercent": 30,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
+      "url": "https://s.shopee.com.br/2gDMvCey9Z",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 1343,
+      "seller": "Amoritta Kids",
+      "category": "Cozinha"
+    },
+    {
       "id": "56168786435",
       "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
       "price": 29.9,
@@ -176,6 +191,34 @@
       "hot": true
     },
     {
+      "id": "21299367155",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 21,
+      "originalPrice": 27.89,
+      "discountPercent": 24.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
+      "url": "https://s.shopee.com.br/AAJNqyhcSO",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2870,
+      "seller": "Larsul",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "20999381894",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 21,
+      "originalPrice": 27.89,
+      "discountPercent": 24.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
+      "url": "https://s.shopee.com.br/AKco3Hgz7T",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3929,
+      "seller": "Life Hack Homeware",
+      "category": "Casa e organização"
+    },
+    {
       "id": "58259811012",
       "title": "Faca de Garra Tática Militar Com Bainha E Cordão Caniverte de Coleção Camping Pesca Uso Doméstico",
       "price": 24.99,
@@ -217,21 +260,6 @@
       "salesCount": 2554,
       "seller": "lojadecoreasy",
       "category": "Casa e organização"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 87.29,
-      "originalPrice": 166.59,
-      "discountPercent": 47.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/AKcocSAmJJ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 720,
-      "seller": "Compre Conosco Já",
-      "category": "Beleza",
-      "hot": true
     },
     {
       "id": "57054796969",
@@ -291,6 +319,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22193842968",
+      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
+      "price": 107.91,
+      "originalPrice": 139.99,
+      "discountPercent": 22.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
+      "url": "https://s.shopee.com.br/7Afmlb8U8L",
+      "rating": 4.9,
+      "salesCount": 889,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
+    },
+    {
       "id": "22898347074",
       "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
       "price": 33.9,
@@ -311,7 +353,7 @@
       "price": 75,
       "originalPrice": 104.625,
       "discountPercent": 28.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261y-ml5jgzzl0av47c",
       "url": "https://s.shopee.com.br/4fyRJ0lNax",
       "hasVariantPrices": true,
       "rating": 4.9,
@@ -319,21 +361,6 @@
       "official": true,
       "seller": "INSIDER",
       "category": "Moda"
-    },
-    {
-      "id": "23193844232",
-      "title": "Cadeira Escritório Ergonômica Mônaco BT07/WT07 Luvinco Malha Respirável Lombar Adaptável Apoio Pés",
-      "price": 989.99,
-      "originalPrice": 1174.99,
-      "discountPercent": 15.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjk4dwgzls0247",
-      "url": "https://s.shopee.com.br/9KkHSDwWzv",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 544,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
     },
     {
       "id": "22792524071",
@@ -388,6 +415,20 @@
       "salesCount": 161,
       "seller": "Cozinha Verde  4",
       "category": "Eletrônicos"
+    },
+    {
+      "id": "20597347457",
+      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
+      "price": 67.7,
+      "originalPrice": 79.9,
+      "discountPercent": 15.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
+      "url": "https://s.shopee.com.br/6AnF5kpDTf",
+      "rating": 4.6,
+      "salesCount": 1292,
+      "official": true,
+      "seller": " MISTERBOOT",
+      "category": "Moda"
     },
     {
       "id": "21399839116",
