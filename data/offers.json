@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-11T03:40:53.444Z",
+  "updatedAt": "2026-12-11T04:11:43.389Z",
   "offers": [
-    {
-      "id": "29564832567",
-      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
-      "price": 45.5,
-      "originalPrice": 119,
-      "discountPercent": 61.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
-      "url": "https://s.shopee.com.br/4fyRIxVP6t",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2067,
-      "official": true,
-      "seller": "koksara.kbeauty",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22094238842",
-      "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-      "price": 17.91,
-      "originalPrice": 24.9,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-      "url": "https://s.shopee.com.br/8fUa4KkZTY",
-      "rating": 4.8,
-      "salesCount": 12188,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "46806231294",
       "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
@@ -76,19 +45,19 @@
       "category": "Beleza"
     },
     {
-      "id": "56716216489",
-      "title": "Varal Para Parede Portátil E Retrátil Apartamento Sacada Secador De Roupas - Kaziva",
-      "price": 29.9,
-      "originalPrice": 49.83,
-      "discountPercent": 40,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82583-ms1dglaza7ls1e",
-      "url": "https://s.shopee.com.br/qljNS1SOr",
-      "rating": 4.8,
-      "salesCount": 1378,
+      "id": "29564832567",
+      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
+      "price": 100,
+      "originalPrice": 119,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
+      "url": "https://s.shopee.com.br/4fyRIxVP6t",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 2067,
       "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização",
-      "hot": true
+      "seller": "koksara.kbeauty",
+      "category": "Beleza"
     },
     {
       "id": "58261100867",
@@ -102,20 +71,8 @@
       "rating": 5,
       "salesCount": 885,
       "seller": "Basike oficial",
-      "category": "Eletrônicos"
-    },
-    {
-      "id": "23694871660",
-      "title": "Luminária Para Leitura De Livro, Luz De Led Portátil Quarto Cabeceira",
-      "price": 32.34,
-      "originalPrice": 49.75,
-      "discountPercent": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zm-mlt0wpx3u48yef",
-      "url": "https://s.shopee.com.br/7AfmvDVIqv",
-      "rating": 4.7,
-      "salesCount": 80,
-      "seller": "Katelin",
-      "category": "Casa e organização"
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
       "id": "47856315499",
@@ -132,20 +89,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "18797677549",
-      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
-      "price": 204.8,
-      "originalPrice": 267.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
-      "url": "https://s.shopee.com.br/30qDOArxvA",
-      "rating": 4.9,
-      "salesCount": 1267,
-      "official": true,
-      "seller": "Beleza Renovada Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
       "price": 22.99,
@@ -157,7 +100,23 @@
       "rating": 4.8,
       "salesCount": 349,
       "seller": "NEJ SHOP",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "20599359513",
+      "title": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
+      "price": 20.99,
+      "originalPrice": 29.98,
+      "discountPercent": 30,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
+      "url": "https://s.shopee.com.br/2gDMvCey9Z",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 1343,
+      "seller": "Amoritta Kids",
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "56168786435",
@@ -243,20 +202,8 @@
       "rating": 4.9,
       "salesCount": 680,
       "seller": "EMMA ZHANG COMERCIO DE PRESENTES",
-      "category": "Cozinha"
-    },
-    {
-      "id": "22392870690",
-      "title": "Kit Cozinha Infantil de Brinquedo Modelo Novo Eletrodomésticos Utensílios C/ 6 peças Acessórios",
-      "price": 46.49,
-      "originalPrice": 59.98,
-      "discountPercent": 22.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mm1touuww0sm60",
-      "url": "https://s.shopee.com.br/AAJNqyCTek",
-      "rating": 4.9,
-      "salesCount": 4438,
-      "seller": "Amoritta Kids",
-      "category": "Pet e bebê"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "58216689260",
@@ -343,21 +290,6 @@
       "official": true,
       "seller": "Na Web Group De Marcas",
       "category": "Casa e organização"
-    },
-    {
-      "id": "23198987139",
-      "title": "2 Peças 10M Trena Profissional Fita Métrica Fluorescente Com Trava",
-      "price": 22.9,
-      "originalPrice": 38.5,
-      "discountPercent": 40.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b8-mvvfcqti22o0d3",
-      "url": "https://s.shopee.com.br/3B9dWHz55p",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1052,
-      "seller": "K7mart",
-      "category": "Ferramentas",
-      "hot": true
     },
     {
       "id": "19750021098",
@@ -488,20 +420,6 @@
       "category": "Moda"
     },
     {
-      "id": "22897647269",
-      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
-      "price": 19.97,
-      "originalPrice": 24.97,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
-      "url": "https://s.shopee.com.br/8AYJTRq8Oo",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 3167,
-      "seller": "AB STORE - ME",
-      "category": "Moda"
-    },
-    {
       "id": "21399839116",
       "title": "Lampião Luminária Carregador Solar Camping Usb Led Lanterna",
       "price": 32.93,
@@ -527,20 +445,6 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/70MM9ZWzJ8",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3189,
-      "seller": "Bliss Femme",
-      "category": "Moda"
     },
     {
       "id": "55066852442",
