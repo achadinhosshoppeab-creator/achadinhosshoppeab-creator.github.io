@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T03:08:33.856Z",
+  "updatedAt": "2026-12-11T03:40:53.444Z",
   "offers": [
+    {
+      "id": "29564832567",
+      "title": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
+      "price": 45.5,
+      "originalPrice": 119,
+      "discountPercent": 61.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
+      "url": "https://s.shopee.com.br/4fyRIxVP6t",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 2067,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "22094238842",
       "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
@@ -14,6 +30,21 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "46806231294",
+      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
+      "price": 25.9,
+      "originalPrice": 54.9,
+      "discountPercent": 52.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwh962qwc2kia9",
+      "url": "https://s.shopee.com.br/8fUa4IY6vI",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1335,
+      "seller": "GR MARKET EXPRESS",
+      "category": "Eletrônicos",
       "hot": true
     },
     {
@@ -45,20 +76,6 @@
       "category": "Beleza"
     },
     {
-      "id": "23893056825",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 29.9,
-      "originalPrice": 39.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r99socpsae",
-      "url": "https://s.shopee.com.br/2gDMvI7kPL",
-      "rating": 5,
-      "salesCount": 3994,
-      "official": true,
-      "seller": "AMEND OFICIAL",
-      "category": "Beleza"
-    },
-    {
       "id": "56716216489",
       "title": "Varal Para Parede Portátil E Retrátil Apartamento Sacada Secador De Roupas - Kaziva",
       "price": 29.9,
@@ -72,6 +89,20 @@
       "seller": "Adora ",
       "category": "Casa e organização",
       "hot": true
+    },
+    {
+      "id": "58261100867",
+      "title": "BASIKE Tripé Inteligente 1.8m com Rastreamento Facial AI Estável 360°  Para Celular、Câmera、Vlog E Gopro Abertura Pop-Up",
+      "price": 198.99,
+      "originalPrice": 432.59,
+      "discountPercent": 54,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-muviaqg5srnm36",
+      "url": "https://s.shopee.com.br/907RJfimTj",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 885,
+      "seller": "Basike oficial",
+      "category": "Eletrônicos"
     },
     {
       "id": "23694871660",
@@ -101,6 +132,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "18797677549",
+      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
+      "price": 204.8,
+      "originalPrice": 267.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
+      "url": "https://s.shopee.com.br/30qDOArxvA",
+      "rating": 4.9,
+      "salesCount": 1267,
+      "official": true,
+      "seller": "Beleza Renovada Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
       "price": 22.99,
@@ -112,23 +157,7 @@
       "rating": 4.8,
       "salesCount": 349,
       "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "20599359513",
-      "title": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
-      "price": 20.99,
-      "originalPrice": 29.98,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
-      "url": "https://s.shopee.com.br/2gDMvCey9Z",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 1343,
-      "seller": "Amoritta Kids",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
     },
     {
       "id": "56168786435",
@@ -214,8 +243,34 @@
       "rating": 4.9,
       "salesCount": 680,
       "seller": "EMMA ZHANG COMERCIO DE PRESENTES",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
+    },
+    {
+      "id": "22392870690",
+      "title": "Kit Cozinha Infantil de Brinquedo Modelo Novo Eletrodomésticos Utensílios C/ 6 peças Acessórios",
+      "price": 46.49,
+      "originalPrice": 59.98,
+      "discountPercent": 22.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mm1touuww0sm60",
+      "url": "https://s.shopee.com.br/AAJNqyCTek",
+      "rating": 4.9,
+      "salesCount": 4438,
+      "seller": "Amoritta Kids",
+      "category": "Pet e bebê"
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/4qHrVHTxEP",
+      "rating": 4.9,
+      "salesCount": 7469,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
     },
     {
       "id": "58258580689",
@@ -290,6 +345,21 @@
       "category": "Casa e organização"
     },
     {
+      "id": "23198987139",
+      "title": "2 Peças 10M Trena Profissional Fita Métrica Fluorescente Com Trava",
+      "price": 22.9,
+      "originalPrice": 38.5,
+      "discountPercent": 40.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b8-mvvfcqti22o0d3",
+      "url": "https://s.shopee.com.br/3B9dWHz55p",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1052,
+      "seller": "K7mart",
+      "category": "Ferramentas",
+      "hot": true
+    },
+    {
       "id": "19750021098",
       "title": "Kit 50 Cabides Veludo Infantil Bebê Slim Ultra Fino Antiderrapante Antideslizante Suporte Roupas Criança Bege Resistente",
       "price": 59.9,
@@ -336,10 +406,11 @@
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
-      "originalPrice": 104.25,
-      "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zw6-mimqzuhq8m4g75",
+      "originalPrice": 104.625,
+      "discountPercent": 28.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zte-mimqypxh1jwm67",
       "url": "https://s.shopee.com.br/4fyRJ0lNax",
+      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 7188,
       "official": true,
@@ -417,6 +488,20 @@
       "category": "Moda"
     },
     {
+      "id": "22897647269",
+      "title": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "price": 19.97,
+      "originalPrice": 24.97,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "url": "https://s.shopee.com.br/8AYJTRq8Oo",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 3167,
+      "seller": "AB STORE - ME",
+      "category": "Moda"
+    },
+    {
       "id": "21399839116",
       "title": "Lampião Luminária Carregador Solar Camping Usb Led Lanterna",
       "price": 32.93,
@@ -427,7 +512,7 @@
       "rating": 4.9,
       "salesCount": 2998,
       "seller": "Fuxi Store",
-      "category": "Casa e organização"
+      "category": "Ferramentas"
     },
     {
       "id": "58201761554",
@@ -442,6 +527,20 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza"
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/70MM9ZWzJ8",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3189,
+      "seller": "Bliss Femme",
+      "category": "Moda"
     },
     {
       "id": "55066852442",
