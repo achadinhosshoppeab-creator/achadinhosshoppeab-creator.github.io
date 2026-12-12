@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:12:49.566Z",
+  "updatedAt": "2026-12-12T04:44:08.195Z",
   "offers": [
     {
       "id": "29564832567",
@@ -29,7 +29,8 @@
       "salesCount": 1384,
       "official": true,
       "seller": "Zencial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "40229158245",
@@ -90,19 +91,34 @@
       "category": "Beleza"
     },
     {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 69.7,
-      "originalPrice": 119,
-      "discountPercent": 41.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/3LT5sfXUwC",
+      "id": "46806231294",
+      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
+      "price": 25.9,
+      "originalPrice": 54.9,
+      "discountPercent": 52.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwh962qwc2kia9",
+      "url": "https://s.shopee.com.br/8fUa4IY6vI",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 3063,
-      "official": true,
-      "seller": "AURA Beauty Club",
-      "category": "Beleza",
+      "salesCount": 1345,
+      "seller": "GR MARKET EXPRESS",
+      "category": "Eletrônicos",
       "hot": true
+    },
+    {
+      "id": "18866975811",
+      "title": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
+      "price": 29.08,
+      "originalPrice": 38.98,
+      "discountPercent": 25.4,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259u-mrqkxrp0z85if5",
+      "url": "https://s.shopee.com.br/8fUcCreJyw",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 5398,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza"
     },
     {
       "id": "50752609828",
@@ -116,6 +132,21 @@
       "salesCount": 1364,
       "official": true,
       "seller": "Brand Choice",
+      "category": "Beleza"
+    },
+    {
+      "id": "42363772189",
+      "title": "[OFFICIAL] Numbuzin No.9 NAD Bio Lifting Eye Cream 10ml / 20ml /Duo Set",
+      "price": 84.5,
+      "originalPrice": 107.89,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-82596-mwawadwfnksucb",
+      "url": "https://s.shopee.com.br/1CdswBJZS",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 4243,
+      "official": true,
+      "seller": "koksara.kbeauty",
       "category": "Beleza"
     },
     {
@@ -217,6 +248,20 @@
       "category": "Moda"
     },
     {
+      "id": "21071530577",
+      "title": "Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável Portátil",
+      "price": 63.4,
+      "originalPrice": 79.9,
+      "discountPercent": 20.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7augbm6ixf693",
+      "url": "https://s.shopee.com.br/9KkGtb17NS",
+      "rating": 4.9,
+      "salesCount": 9361,
+      "official": true,
+      "seller": "Na Web Group De Marcas",
+      "category": "Casa e organização"
+    },
+    {
       "id": "58261100867",
       "title": "BASIKE Tripé Inteligente 1.8m com Rastreamento Facial AI Estável 360°  Para Celular、Câmera、Vlog E Gopro Abertura Pop-Up",
       "price": 173.63,
@@ -243,21 +288,6 @@
       "salesCount": 2650,
       "seller": "LuoYi Best shop",
       "category": "Eletrônicos"
-    },
-    {
-      "id": "58213134129",
-      "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
-      "price": 19.99,
-      "originalPrice": 39.99,
-      "discountPercent": 50,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824go-mptvxa3sapl870",
-      "url": "https://s.shopee.com.br/5fqyUe4ldC",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 383,
-      "seller": "NEJ SHOP",
-      "category": "Cozinha",
-      "hot": true
     },
     {
       "id": "23799494458",
@@ -289,21 +319,6 @@
       "category": "Cozinha"
     },
     {
-      "id": "55050251437",
-      "title": "KIT BODY SPLASH MASCULINO BARBARIUS E MIDTOWN 200ML - PRIMACIAL PERFUME FRESCO AMADEIRADO",
-      "price": 54.31,
-      "originalPrice": 84.9,
-      "discountPercent": 36,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-mukoqlfbynszf3",
-      "url": "https://s.shopee.com.br/LpUJ9iv1S",
-      "rating": 4.8,
-      "salesCount": 2548,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "23694871660",
       "title": "Luminária Para Leitura De Livro, Luz De Led Portátil Quarto Cabeceira",
       "price": 32.34,
@@ -329,20 +344,6 @@
       "salesCount": 747,
       "seller": "R.s.arranjosdecor",
       "category": "Casa e organização"
-    },
-    {
-      "id": "52311303643",
-      "title": "BODY SPLASH MASCULINO VIBRATION 200ML - PRIMACIAL PERFUME CÍTRICO",
-      "price": 36.46,
-      "originalPrice": 45.16,
-      "discountPercent": 19.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mukmdt0ea1hec7",
-      "url": "https://s.shopee.com.br/1BObIgfkKZ",
-      "rating": 4.8,
-      "salesCount": 5494,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza"
     },
     {
       "id": "20599359513",
@@ -373,6 +374,21 @@
       "category": "Beleza"
     },
     {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 30.89,
+      "discountPercent": 37.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/1CbkE4LAF",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1914,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "58266799438",
       "title": "Kit coala Home Chá Branco - 4 Itens",
       "price": 49.9,
@@ -400,6 +416,21 @@
       "seller": "Alumínio Nacional",
       "category": "Cozinha",
       "hot": true
+    },
+    {
+      "id": "58218169635",
+      "title": "Protetor Solar Facial Anasol FPS 70 Clareador Anti-Manchas Toque Seco 60g",
+      "price": 37.9,
+      "originalPrice": 44.9,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mt5m3hxuij9g5b",
+      "url": "https://s.shopee.com.br/2gDNVveipG",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1983,
+      "official": true,
+      "seller": "Anasol Oficial",
+      "category": "Beleza"
     },
     {
       "id": "44213872297",
@@ -529,18 +560,18 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22499513376",
-      "title": "KIT COM 2 BODY SPLASH MASCULINO VIBRATION + BLUNN 200ML - PRIMACIAL CÍTRICO FRESCO",
-      "price": 67.92,
-      "originalPrice": 84.41,
-      "discountPercent": 19.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mukmdt0ebg1u7c",
-      "url": "https://s.shopee.com.br/9pgZb2Z4We",
-      "rating": 4.8,
-      "salesCount": 851,
+      "id": "40830814218",
+      "title": "Aspirador De Pó Vertical 2 Em 1 Portátil Gaabor 650w",
+      "price": 108.99,
+      "originalPrice": 142.99,
+      "discountPercent": 23.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mo5vncqk1ssi68",
+      "url": "https://s.shopee.com.br/4B2Ahw50EN",
+      "rating": 4.9,
+      "salesCount": 1661,
       "official": true,
-      "seller": "Primacial",
-      "category": "Beleza"
+      "seller": "BUMPER MAGAZINE",
+      "category": "Ferramentas"
     },
     {
       "id": "42484409473",
@@ -640,18 +671,19 @@
       "category": "Presentes e papelaria"
     },
     {
-      "id": "40830814218",
-      "title": "Aspirador De Pó Vertical 2 Em 1 Portátil Gaabor 650w",
-      "price": 108.99,
-      "originalPrice": 135.99,
-      "discountPercent": 19.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mo5vncqk1ssi68",
-      "url": "https://s.shopee.com.br/4B2Ahw50EN",
+      "id": "58214668571",
+      "title": "Hidrabene Protetor Solar Clareador Facial 70 FPS",
+      "price": 27.97,
+      "originalPrice": 32.9,
+      "discountPercent": 15,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mvp0dwbg6jgg0a",
+      "url": "https://s.shopee.com.br/6L6hQZnCiC",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1661,
+      "salesCount": 27653,
       "official": true,
-      "seller": "BUMPER MAGAZINE",
-      "category": "Ferramentas"
+      "seller": "Hidrabene ",
+      "category": "Beleza"
     },
     {
       "id": "20999580796",
@@ -737,21 +769,6 @@
       "official": true,
       "seller": "Deend",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22898347074",
-      "title": "Kit 4 Peças Pijama Brilha no Escuro Sortido Infantil Menino Inverno Roupa Infantil Masculina 2 Blusas e 2 Calças",
-      "price": 33.9,
-      "originalPrice": 41.9,
-      "discountPercent": 19.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjebx0vxa1oi7c",
-      "url": "https://s.shopee.com.br/qliluzuAG",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1511,
-      "official": true,
-      "seller": "Balloon Kids",
-      "category": "Moda"
     },
     {
       "id": "23793879757",
