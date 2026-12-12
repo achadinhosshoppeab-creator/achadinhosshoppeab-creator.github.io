@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:49:29.694Z",
+  "updatedAt": "2026-12-12T07:20:23.398Z",
   "offers": [
     {
       "id": "29564832567",
@@ -76,20 +76,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58264924288",
-      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
-      "price": 15.98,
-      "originalPrice": 22.99,
-      "discountPercent": 30.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
-      "url": "https://s.shopee.com.br/8KrkXqKuFy",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1346,
-      "seller": "Cat Company",
-      "category": "Beleza"
-    },
-    {
       "id": "58255657495",
       "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
       "price": 69.7,
@@ -135,20 +121,6 @@
       "category": "Beleza"
     },
     {
-      "id": "50752609828",
-      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
-      "price": 21.6,
-      "originalPrice": 27.67,
-      "discountPercent": 21.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
-      "url": "https://s.shopee.com.br/5VXYIMrOVB",
-      "rating": 4.8,
-      "salesCount": 1364,
-      "official": true,
-      "seller": "Brand Choice",
-      "category": "Beleza"
-    },
-    {
       "id": "42363772189",
       "title": "[OFFICIAL] Numbuzin No.9 NAD Bio Lifting Eye Cream 10ml / 20ml /Duo Set",
       "price": 84.5,
@@ -164,17 +136,17 @@
       "category": "Beleza"
     },
     {
-      "id": "23694158325",
-      "title": "BODY SPLASH FEMININO SUCCÈS VERT 200ML - PRIMACIAL PERFUME FLORAL CITRICO",
-      "price": 36.46,
-      "originalPrice": 45.9,
-      "discountPercent": 20.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-muj69bwld5vkd8",
-      "url": "https://s.shopee.com.br/8AYLTLbbyf",
-      "rating": 4.8,
-      "salesCount": 1444,
+      "id": "58212716558",
+      "title": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
+      "price": 29.9,
+      "originalPrice": 36.99,
+      "discountPercent": 19.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+      "url": "https://s.shopee.com.br/4LLauM5s6Z",
+      "rating": 4.9,
+      "salesCount": 31281,
       "official": true,
-      "seller": "Primacial",
+      "seller": "L'Oréal Paris - Loja Oficial",
       "category": "Beleza"
     },
     {
@@ -189,34 +161,6 @@
       "salesCount": 1669,
       "official": true,
       "seller": "Cicatribem oficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "22292953138",
-      "title": "Kit 11 potes de vidro com tampa de bambu herméticos redondos - Tüd",
-      "price": 117.9,
-      "originalPrice": 142.4,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261r-mlg5xx4bedqg53",
-      "url": "https://s.shopee.com.br/907SbXFMyj",
-      "rating": 4.9,
-      "salesCount": 1853,
-      "official": true,
-      "seller": "Loja Oikos",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "18797677549",
-      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
-      "price": 163.84,
-      "originalPrice": 267.99,
-      "discountPercent": 38.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
-      "url": "https://s.shopee.com.br/30qDOArxvA",
-      "rating": 4.9,
-      "salesCount": 1264,
-      "official": true,
-      "seller": "Beleza Renovada Oficial",
       "category": "Beleza"
     },
     {
@@ -246,20 +190,6 @@
       "official": true,
       "seller": "UP UNDERWEAR",
       "category": "Moda"
-    },
-    {
-      "id": "21071530577",
-      "title": "Varal De Chão Roupa Calcinha Grade 3 Andares Dobrável Portátil",
-      "price": 63.4,
-      "originalPrice": 79.9,
-      "discountPercent": 20.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7augbm6ixf693",
-      "url": "https://s.shopee.com.br/9KkGtb17NS",
-      "rating": 4.9,
-      "salesCount": 9361,
-      "official": true,
-      "seller": "Na Web Group De Marcas",
-      "category": "Casa e organização"
     },
     {
       "id": "58261100867",
@@ -305,6 +235,21 @@
       "hot": true
     },
     {
+      "id": "23799494458",
+      "title": "Popozuda Clarinha Sérum Clareador Corporal com Niacinamida e Ácido Tranexâmico",
+      "price": 33.9,
+      "originalPrice": 39.9,
+      "discountPercent": 15,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mu2i2k24ydc25f",
+      "url": "https://s.shopee.com.br/3LT3iWZfHE",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 7729,
+      "official": true,
+      "seller": "Popozuda Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "58205085045",
       "title": "Lixeira 13 Litros Abertura por Pedal Preta Quadrada",
       "price": 19.9,
@@ -334,33 +279,6 @@
       "hot": true
     },
     {
-      "id": "23694871660",
-      "title": "Luminária Para Leitura De Livro, Luz De Led Portátil Quarto Cabeceira",
-      "price": 32.34,
-      "originalPrice": 49.75,
-      "discountPercent": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zm-mlt0wpx3u48yef",
-      "url": "https://s.shopee.com.br/7AfmvDVIqv",
-      "rating": 4.7,
-      "salesCount": 92,
-      "seller": "Katelin",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 52.99,
-      "discountPercent": 24.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/7KzCToVC7x",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 747,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
-    },
-    {
       "id": "52311303643",
       "title": "BODY SPLASH MASCULINO VIBRATION 200ML - PRIMACIAL PERFUME CÍTRICO",
       "price": 36.46,
@@ -372,6 +290,20 @@
       "salesCount": 5494,
       "official": true,
       "seller": "Primacial",
+      "category": "Beleza"
+    },
+    {
+      "id": "56168786435",
+      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
+      "price": 29.9,
+      "originalPrice": 38.87,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
+      "url": "https://s.shopee.com.br/1LhzKqHICD",
+      "rating": 5,
+      "salesCount": 1347,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
       "category": "Beleza"
     },
     {
@@ -388,6 +320,20 @@
       "seller": "Ulife.Loja.Oficial",
       "category": "Casa e organização",
       "hot": true
+    },
+    {
+      "id": "58266799438",
+      "title": "Kit coala Home Chá Branco - 4 Itens",
+      "price": 49.9,
+      "originalPrice": 67.9,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-msa1d1kgw2dh93",
+      "url": "https://s.shopee.com.br/4fyRIux112",
+      "rating": 5,
+      "salesCount": 7902,
+      "official": true,
+      "seller": "Coala Essências Oficial",
+      "category": "Casa e organização"
     },
     {
       "id": "22003404130",
@@ -433,34 +379,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/AAJNqyhcSO",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2660,
-      "seller": "Larsul",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/AKco3Hgz7T",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3883,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58219546183",
       "title": "Enfeite Árvore Nomes da Família de Natal Personalizada– Decoração Natalina - Presente criativo de Natal",
       "price": 21.63,
@@ -473,6 +391,20 @@
       "salesCount": 2166,
       "seller": "Milévia - Brindes que encantam",
       "category": "Presentes e papelaria"
+    },
+    {
+      "id": "58216689260",
+      "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "price": 105.99,
+      "originalPrice": 133.9,
+      "discountPercent": 20.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+      "url": "https://s.shopee.com.br/4qHrVHTxEP",
+      "rating": 4.9,
+      "salesCount": 7371,
+      "official": true,
+      "seller": "Cerave - Loja Oficial",
+      "category": "Beleza"
     },
     {
       "id": "22498067516",
@@ -560,6 +492,20 @@
       "category": "Ferramentas"
     },
     {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 87.29,
+      "originalPrice": 166.59,
+      "discountPercent": 47.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/115B4o6HtU",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 734,
+      "seller": "Compre Conosco Já",
+      "category": "Beleza"
+    },
+    {
       "id": "57054796969",
       "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
       "price": 61.99,
@@ -588,20 +534,6 @@
       "official": true,
       "seller": "Up Glass",
       "category": "Casa e organização"
-    },
-    {
-      "id": "23098838990",
-      "title": "Tapete de Água Mágico Brinquedo Educativo para Criatividade Reutilizável com 3 Canetas Presente",
-      "price": 19.99,
-      "originalPrice": 25.59,
-      "discountPercent": 21.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mpv39qxgcjya1e",
-      "url": "https://s.shopee.com.br/3qPKJKRmz7",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1920,
-      "seller": "ASER COMERCIO DE PRESENTES LTDA",
-      "category": "Pet e bebê"
     },
     {
       "id": "58207201868",
@@ -687,47 +619,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "23893056827",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 25.9,
-      "originalPrice": 39.9,
-      "discountPercent": 35.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
-      "url": "https://s.shopee.com.br/1qeFvlAv6W",
-      "rating": 4.9,
-      "salesCount": 1826,
-      "seller": "BEAUTY ON ",
-      "category": "Beleza"
-    },
-    {
-      "id": "22193842968",
-      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
-      "price": 107.91,
-      "originalPrice": 139.99,
-      "discountPercent": 22.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
-      "url": "https://s.shopee.com.br/9fN9OlCpcv",
-      "rating": 4.9,
-      "salesCount": 861,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "44221756147",
-      "title": "Vestido Feminino Sem Manga Midi Elegante Soltinho Casual Festa Linho Premium",
-      "price": 56.9,
-      "originalPrice": 68.9,
-      "discountPercent": 17.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mw0fo1qpn9c316",
-      "url": "https://s.shopee.com.br/7fc2sVsJ22",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3285,
-      "seller": "Anabystore",
-      "category": "Moda"
-    },
-    {
       "id": "52768536168",
       "title": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
       "price": 104.9,
@@ -764,12 +655,25 @@
       "discountPercent": 28.1,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82600-mlbw7dkwakudc3",
       "url": "https://s.shopee.com.br/4fyRJ0lNax",
-      "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 7134,
       "official": true,
       "seller": "INSIDER",
       "category": "Moda"
+    },
+    {
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 21.99,
+      "originalPrice": 31.9,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mse7a52f943pc4",
+      "url": "https://s.shopee.com.br/LpS90L6EB",
+      "rating": 4.9,
+      "salesCount": 2562,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     },
     {
       "id": "53750943172",
@@ -786,17 +690,17 @@
       "category": "Cozinha"
     },
     {
-      "id": "40752263772",
-      "title": "Modelador de Cachos Mondial Infinity EM-12 Bivolt",
-      "price": 66.29,
-      "originalPrice": 77.99,
-      "discountPercent": 15,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82593-mr1jcmxkxkw76f",
-      "url": "https://s.shopee.com.br/5LE8ASj5Bh",
+      "id": "22792524071",
+      "title": "Kit 3 Óleo Capilar Elseve L'Oréal Paris Óleo Extraordinário 100ml - 3 unidades",
+      "price": 89.9,
+      "originalPrice": 119.94,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
+      "url": "https://s.shopee.com.br/BW1whLjZ6",
       "rating": 4.9,
-      "salesCount": 560,
+      "salesCount": 2044,
       "official": true,
-      "seller": "LOI BRASIL",
+      "seller": "Perfumaria Sumirê",
       "category": "Beleza"
     },
     {
@@ -905,7 +809,7 @@
       "rating": 4.9,
       "salesCount": 2931,
       "seller": "Fuxi Store",
-      "category": "Casa e organização"
+      "category": "Ferramentas"
     },
     {
       "id": "58201761554",
