@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:11:12.175Z",
+  "updatedAt": "2026-12-13T04:42:57.518Z",
   "offers": [
     {
       "id": "58264924288",
@@ -61,6 +61,20 @@
       "category": "Beleza"
     },
     {
+      "id": "55957404904",
+      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
+      "price": 29.67,
+      "originalPrice": 34.9,
+      "discountPercent": 15,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
+      "url": "https://s.shopee.com.br/6fjaUfqR9U",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 3119,
+      "seller": "Lescent",
+      "category": "Beleza"
+    },
+    {
       "id": "58213134129",
       "title": "Porta Temperos Saleiro Premium em Plástico Resistente com Colher Inclusa",
       "price": 19.99,
@@ -118,6 +132,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 52.99,
+      "discountPercent": 24.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/8po5920AoT",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 757,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
+    },
+    {
       "id": "41278843530",
       "title": "Boné Masculino Five Panel Bordado Malha para Masculino Feminino Praia Corrida Ciclismo Estilo Moda Uso Diário Chapéu",
       "price": 20.7,
@@ -129,8 +157,7 @@
       "rating": 4.9,
       "salesCount": 1722,
       "seller": "A_crosail.br",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "56168786435",
@@ -276,6 +303,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "23793879757",
+      "title": "Daily T-shirt Insider",
+      "price": 75,
+      "originalPrice": 104.25,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82600-mlbw7dkwakudc3",
+      "url": "https://s.shopee.com.br/2LabPCdpIo",
+      "rating": 4.9,
+      "salesCount": 6972,
+      "official": true,
+      "seller": "INSIDER",
+      "category": "Moda"
+    },
+    {
       "id": "20499092615",
       "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
       "price": 29.99,
@@ -290,13 +331,28 @@
       "category": "Beleza"
     },
     {
+      "id": "24985898925",
+      "title": "50/30/20/10Pcs Simulação De Natal Ramo De Bagas Vermelhas-Estame De Baga De Azevinho Artificial Enfeites De Guirlanda De Plantas Falsas-Árvore Decoração De Festa Em Casa",
+      "price": 19.26,
+      "originalPrice": 28.18,
+      "discountPercent": 31.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxf-lzvr5bkh500yc0",
+      "url": "https://s.shopee.com.br/5qATZUhKzC",
+      "hasVariantPrices": true,
+      "rating": 4.5,
+      "salesCount": 3166,
+      "seller": "allland.br",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "23793819732",
       "title": "Luminária De Teto Led Decoração Minimalista Moderno Pendente Lustre Plafon para Sala Quarto Ceiling Light",
       "price": 41.49,
       "originalPrice": 52,
       "discountPercent": 20.2,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ghgdr5xeb67f",
-      "url": "https://s.shopee.com.br/4B2FYJW49Q",
+      "url": "https://s.shopee.com.br/9pgcKqjZV5",
       "rating": 4.8,
       "salesCount": 642,
       "seller": "HK  STORE",
@@ -343,20 +399,6 @@
       "official": true,
       "seller": " MISTERBOOT",
       "category": "Moda"
-    },
-    {
-      "id": "58201761554",
-      "title": "Kit Hair Lavitan Cabelos e Unhas c/60 + Lavitan A-Z Mulher c/60",
-      "price": 24.59,
-      "originalPrice": 29.89,
-      "discountPercent": 17.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822zo-mi3b2yhhm8754e",
-      "url": "https://s.shopee.com.br/9AQvTQGoR5",
-      "rating": 4.9,
-      "salesCount": 3221,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
     }
   ]
 }
