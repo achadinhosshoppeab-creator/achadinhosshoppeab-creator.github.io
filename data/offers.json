@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:36:53.004Z",
+  "updatedAt": "2026-12-14T07:08:43.386Z",
   "offers": [
     {
       "id": "58264924288",
@@ -74,8 +74,7 @@
       "salesCount": 3088,
       "official": true,
       "seller": "AURA Beauty Club",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "58213134129",
@@ -162,6 +161,35 @@
       "official": true,
       "seller": "Yamase Loja Oficial",
       "category": "Beleza"
+    },
+    {
+      "id": "21299367155",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 21,
+      "originalPrice": 27.89,
+      "discountPercent": 24.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
+      "url": "https://s.shopee.com.br/4qHwJLVo1G",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2261,
+      "seller": "Larsul",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "20999381894",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 21,
+      "originalPrice": 27.89,
+      "discountPercent": 24.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
+      "url": "https://s.shopee.com.br/LpWx4mw9R",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3719,
+      "seller": "Life Hack Homeware",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "58216689260",
@@ -293,6 +321,20 @@
       "official": true,
       "seller": "Perfumaria Sumirê",
       "category": "Beleza"
+    },
+    {
+      "id": "22193842968",
+      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
+      "price": 107.91,
+      "originalPrice": 139.99,
+      "discountPercent": 22.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
+      "url": "https://s.shopee.com.br/AUwJ3lAEWq",
+      "rating": 4.9,
+      "salesCount": 778,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
     },
     {
       "id": "23793879757",
