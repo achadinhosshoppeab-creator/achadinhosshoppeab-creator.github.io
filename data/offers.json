@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-14T10:47:36.399Z",
+  "updatedAt": "2026-12-14T11:18:13.559Z",
   "offers": [
-    {
-      "id": "58264924288",
-      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
-      "price": 15.98,
-      "originalPrice": 22.99,
-      "discountPercent": 30.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
-      "url": "https://s.shopee.com.br/8AYOJZwW5E",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1301,
-      "seller": "Cat Company",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "18866975811",
       "title": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
@@ -33,21 +18,6 @@
       "hot": true
     },
     {
-      "id": "46806231294",
-      "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
-      "price": 25.9,
-      "originalPrice": 49.9,
-      "discountPercent": 48.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwh962qwc2kia9",
-      "url": "https://s.shopee.com.br/9AQuQHOnBu",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1362,
-      "seller": "GR MARKET EXPRESS",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
       "id": "42363772189",
       "title": "[OFFICIAL] Numbuzin No.9 NAD Bio Lifting Eye Cream 10ml / 20ml /Duo Set",
       "price": 84.5,
@@ -60,20 +30,6 @@
       "salesCount": 4116,
       "official": true,
       "seller": "koksara.kbeauty",
-      "category": "Beleza"
-    },
-    {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/3LT5sfXUwC",
-      "rating": 4.9,
-      "salesCount": 3088,
-      "official": true,
-      "seller": "AURA Beauty Club",
       "category": "Beleza",
       "hot": true
     },
@@ -93,49 +49,6 @@
       "hot": true
     },
     {
-      "id": "48703194596",
-      "title": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Vonixx",
-      "price": 132.53,
-      "originalPrice": 169.9,
-      "discountPercent": 22,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mqxfxka52rd0a7",
-      "url": "https://s.shopee.com.br/3B9is7Hogu",
-      "rating": 5,
-      "salesCount": 3729,
-      "official": true,
-      "seller": "Yamase Loja Oficial",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/4qHwJLVo1G",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2261,
-      "seller": "Larsul",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 21,
-      "originalPrice": 27.89,
-      "discountPercent": 24.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/LpWx4mw9R",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3719,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58216689260",
       "title": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
       "price": 105.99,
@@ -147,7 +60,8 @@
       "salesCount": 6900,
       "official": true,
       "seller": "Cerave - Loja Oficial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "58258580689",
@@ -161,7 +75,8 @@
       "rating": 4.9,
       "salesCount": 2554,
       "seller": "lojadecoreasy",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "44251970715",
@@ -179,20 +94,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/8po56ntyjI",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 194,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
-    },
-    {
       "id": "57054796969",
       "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
       "price": 61.99,
@@ -206,35 +107,6 @@
       "official": true,
       "seller": "Balloon Kids",
       "category": "Moda"
-    },
-    {
-      "id": "23393745010",
-      "title": "Desentupidor De Pia Tufão 3/5/10 Metros Mola Flexível Tubulação Ralo Tanque Banheiro Cozinha Quintal",
-      "price": 28.78,
-      "originalPrice": 41.71,
-      "discountPercent": 31,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-moilivlwl2itd4",
-      "url": "https://s.shopee.com.br/3LTAQ9RH16",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 369,
-      "seller": "Outletofertass™",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22094656144",
-      "title": "Kit 36 Mini Borrachas Escolares Fofas Animais Bichinhos no Pote Borracha Infantil Colecionável Papelaria Criativa",
-      "price": 17.8,
-      "originalPrice": 26.97,
-      "discountPercent": 34,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwmxr3qxhrszcb",
-      "url": "https://s.shopee.com.br/6AnKQ16iBl",
-      "hasVariantPrices": true,
-      "rating": 4.5,
-      "salesCount": 385,
-      "seller": "Luxeor",
-      "category": "Presentes e papelaria",
-      "hot": true
     },
     {
       "id": "18071105004",
@@ -252,26 +124,12 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22193842968",
-      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
-      "price": 107.91,
-      "originalPrice": 139.99,
-      "discountPercent": 22.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
-      "url": "https://s.shopee.com.br/AUwJ3lAEWq",
-      "rating": 4.9,
-      "salesCount": 778,
-      "official": true,
-      "seller": "LuvinCo",
-      "category": "Casa e organização"
-    },
-    {
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
       "originalPrice": 104.25,
       "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvt-mimqxqykqcxw8f",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zw6-mimqzuhq8m4g75",
       "url": "https://s.shopee.com.br/2LabPCdpIo",
       "rating": 4.9,
       "salesCount": 6734,
@@ -292,7 +150,8 @@
       "rating": 4.8,
       "salesCount": 1310,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "18399729464",
@@ -348,7 +207,8 @@
       "salesCount": 3224,
       "official": true,
       "seller": "Droga Clara",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     }
   ]
 }
