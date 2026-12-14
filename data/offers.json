@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-14T02:57:17.948Z",
+  "updatedAt": "2026-12-14T03:28:45.079Z",
   "offers": [
+    {
+      "id": "58264924288",
+      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
+      "price": 15.98,
+      "originalPrice": 22.99,
+      "discountPercent": 30.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
+      "url": "https://s.shopee.com.br/8AYOJZwW5E",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1301,
+      "seller": "Cat Company",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "18866975811",
+      "title": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
+      "price": 29.68,
+      "originalPrice": 38.97,
+      "discountPercent": 23.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259u-mrqkxrp0z85if5",
+      "url": "https://s.shopee.com.br/8fUcCreJyw",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 5165,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "46806231294",
       "title": "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Original Gamer ou Case Protetora para Fone",
@@ -32,17 +63,17 @@
       "category": "Beleza"
     },
     {
-      "id": "55957404904",
-      "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
-      "price": 29.67,
-      "originalPrice": 34.9,
-      "discountPercent": 15,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
-      "url": "https://s.shopee.com.br/6fjaUfqR9U",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 3071,
-      "seller": "Lescent",
+      "id": "58255657495",
+      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
+      "price": 82,
+      "originalPrice": 119,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
+      "url": "https://s.shopee.com.br/3LT5sfXUwC",
+      "rating": 4.9,
+      "salesCount": 3088,
+      "official": true,
+      "seller": "AURA Beauty Club",
       "category": "Beleza"
     },
     {
@@ -58,6 +89,21 @@
       "salesCount": 427,
       "seller": "NEJ SHOP",
       "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "41278843530",
+      "title": "Boné Masculino Five Panel Bordado Malha para Masculino Feminino Praia Corrida Ciclismo Estilo Moda Uso Diário Chapéu",
+      "price": 19.79,
+      "originalPrice": 28.99,
+      "discountPercent": 31.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260i-ml307tm5a5ms48",
+      "url": "https://s.shopee.com.br/AAJSfGyzSK",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1717,
+      "seller": "A_crosail.br",
+      "category": "Moda",
       "hot": true
     },
     {
@@ -100,6 +146,20 @@
       "salesCount": 1424,
       "official": true,
       "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
+    },
+    {
+      "id": "48703194596",
+      "title": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Vonixx",
+      "price": 132.53,
+      "originalPrice": 169.9,
+      "discountPercent": 22,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mqxfxka52rd0a7",
+      "url": "https://s.shopee.com.br/3B9is7Hogu",
+      "rating": 5,
+      "salesCount": 3729,
+      "official": true,
+      "seller": "Yamase Loja Oficial",
       "category": "Beleza"
     },
     {
@@ -177,9 +237,9 @@
     {
       "id": "42484409473",
       "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 89.99,
+      "price": 83.69,
       "originalPrice": 166.59,
-      "discountPercent": 46,
+      "discountPercent": 49.8,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
       "url": "https://s.shopee.com.br/1BOdwZbdSx",
       "hasVariantPrices": true,
@@ -188,6 +248,21 @@
       "seller": "Compre Conosco Já",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/BW6pDm4hZ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3353,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
     },
     {
       "id": "22094656144",
@@ -234,19 +309,32 @@
       "category": "Cozinha"
     },
     {
+      "id": "22193842968",
+      "title": "Kit 15 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Trava Recipientes De Organização Luvinco",
+      "price": 107.91,
+      "originalPrice": 139.99,
+      "discountPercent": 22.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m95yqituqmnt5f",
+      "url": "https://s.shopee.com.br/AUwJ3lAEWq",
+      "rating": 4.9,
+      "salesCount": 778,
+      "official": true,
+      "seller": "LuvinCo",
+      "category": "Casa e organização"
+    },
+    {
       "id": "23793879757",
       "title": "Daily T-shirt Insider",
       "price": 75,
       "originalPrice": 104.25,
       "discountPercent": 28.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261y-ml5jgzzl0av47c",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zto-mimqzrbp86is9a",
       "url": "https://s.shopee.com.br/2LabPCdpIo",
       "rating": 4.9,
       "salesCount": 6734,
       "official": true,
       "seller": "INSIDER",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "20499092615",
@@ -260,23 +348,21 @@
       "rating": 4.8,
       "salesCount": 1310,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
-      "id": "24985898925",
-      "title": "50/30/20/10Pcs Simulação De Natal Ramo De Bagas Vermelhas-Estame De Baga De Azevinho Artificial Enfeites De Guirlanda De Plantas Falsas-Árvore Decoração De Festa Em Casa",
-      "price": 19.26,
-      "originalPrice": 28.18,
-      "discountPercent": 31.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxf-lzvr5bkh500yc0",
-      "url": "https://s.shopee.com.br/5qATZUhKzC",
-      "hasVariantPrices": true,
-      "rating": 4.5,
-      "salesCount": 3115,
-      "seller": "allland.br",
-      "category": "Casa e organização",
-      "hot": true
+      "id": "22792524071",
+      "title": "Kit 3 Óleo Capilar Elseve L'Oréal Paris Óleo Extraordinário 100ml - 3 unidades",
+      "price": 89.9,
+      "originalPrice": 119.94,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpwbn5e7277nd7",
+      "url": "https://s.shopee.com.br/1qeKjwIKdH",
+      "rating": 4.9,
+      "salesCount": 2001,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
     },
     {
       "id": "23793819732",
@@ -292,16 +378,32 @@
       "category": "Casa e organização"
     },
     {
-      "id": "50467877890",
-      "title": "Sandália Chinelo Botons Ursinho Lançamento Confortável 23/24AO35/36",
-      "price": 30.99,
-      "originalPrice": 36.99,
-      "discountPercent": 16.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mtdrhgslkiki8a",
-      "url": "https://s.shopee.com.br/4LLfiZlbVk",
-      "rating": 4.8,
-      "salesCount": 8291,
-      "seller": "Gabizinha Calçados 02",
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 24.99,
+      "originalPrice": 31.9,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mse7a52f943pc4",
+      "url": "https://s.shopee.com.br/2LabKrGQcQ",
+      "rating": 4.9,
+      "salesCount": 2715,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
+    },
+    {
+      "id": "20597347457",
+      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
+      "price": 67.7,
+      "originalPrice": 79.9,
+      "discountPercent": 15.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
+      "url": "https://s.shopee.com.br/9V3ls3WjqM",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 1274,
+      "official": true,
+      "seller": " MISTERBOOT",
       "category": "Moda"
     },
     {
