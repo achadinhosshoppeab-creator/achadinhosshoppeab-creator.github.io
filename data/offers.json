@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:31:55.857Z",
+  "updatedAt": "2026-12-15T08:02:21.723Z",
   "offers": [
     {
       "id": "29564832567",
@@ -121,34 +121,6 @@
       "hot": true
     },
     {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/4qHwJRotri",
-      "rating": 4.9,
-      "salesCount": 2567,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza"
-    },
-    {
-      "id": "47856315499",
-      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
-      "price": 39.99,
-      "originalPrice": 47.69,
-      "discountPercent": 16.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
-      "url": "https://s.shopee.com.br/8po5920AoT",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 756,
-      "seller": "R.s.arranjosdecor",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -175,21 +147,6 @@
       "salesCount": 172,
       "seller": "Loja do Abençoado F",
       "category": "Beleza"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 87.29,
-      "originalPrice": 166.59,
-      "discountPercent": 47.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/1BOdwZbdSx",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 845,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
     },
     {
       "id": "57054796969",
@@ -235,20 +192,6 @@
       "category": "Cozinha"
     },
     {
-      "id": "23393745010",
-      "title": "Desentupidor De Pia Tufão 3/5/10 Metros Mola Flexível Tubulação Ralo Tanque Banheiro Cozinha Quintal",
-      "price": 28.79,
-      "originalPrice": 41.13,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-moilivlwl2itd4",
-      "url": "https://s.shopee.com.br/3LTAQ9RH16",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 366,
-      "seller": "Outletofertass™",
-      "category": "Casa e organização"
-    },
-    {
       "id": "22094656144",
       "title": "Kit 36 Mini Borrachas Escolares Fofas Animais Bichinhos no Pote Borracha Infantil Colecionável Papelaria Criativa",
       "price": 17.8,
@@ -260,7 +203,8 @@
       "rating": 4.5,
       "salesCount": 388,
       "seller": "Luxeor",
-      "category": "Presentes e papelaria"
+      "category": "Presentes e papelaria",
+      "hot": true
     },
     {
       "id": "42183748200",
@@ -277,35 +221,6 @@
       "hot": true
     },
     {
-      "id": "18071105004",
-      "title": "Kit Cabides Veludo Para Roupas Adulto 30 Unidades Fino Resistente",
-      "price": 43.45,
-      "originalPrice": 52.9,
-      "discountPercent": 17.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6qu5cyullio31",
-      "url": "https://s.shopee.com.br/3qPP7XlWTy",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1401,
-      "official": true,
-      "seller": "Na Web Group De Marcas",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "19750021098",
-      "title": "Kit 50 Cabides Veludo Infantil Bebê Slim Ultra Fino Antiderrapante Antideslizante Suporte Roupas Criança Bege Resistente",
-      "price": 59.9,
-      "originalPrice": 74.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mu3vaqp4mz9db3",
-      "url": "https://s.shopee.com.br/3B9iKJo3pu",
-      "rating": 5,
-      "salesCount": 1053,
-      "official": true,
-      "seller": "OPACOTE",
-      "category": "Casa e organização"
-    },
-    {
       "id": "20499092615",
       "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
       "price": 29.99,
@@ -318,33 +233,6 @@
       "salesCount": 1131,
       "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza"
-    },
-    {
-      "id": "20997990763",
-      "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
-      "price": 15.99,
-      "originalPrice": 20.99,
-      "discountPercent": 23.8,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpm30j70y6p52",
-      "url": "https://s.shopee.com.br/AAJSjRVVVy",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 753,
-      "seller": "jeffralda.br",
-      "category": "Cozinha"
-    },
-    {
-      "id": "58214853747",
-      "title": "Bastão Tripé 1.75m  para Celular Live Video + Controle Bluetooth Para Gravar Video Clips Ml",
-      "price": 47.88,
-      "originalPrice": 57.88,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mr0fiyglxlhh0a",
-      "url": "https://s.shopee.com.br/115DmW3NAF",
-      "rating": 4.9,
-      "salesCount": 672,
-      "seller": "Hybe Store",
-      "category": "Eletrônicos"
     },
     {
       "id": "18399729464",
@@ -361,20 +249,6 @@
       "category": "Ferramentas"
     },
     {
-      "id": "19897499204",
-      "title": "Protetor Solar Facial com Cor Toque Seco FPS 50 Alta Proteção Efeito Natural Sunless Envio Imediato",
-      "price": 26.99,
-      "originalPrice": 31.98,
-      "discountPercent": 15.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65",
-      "url": "https://s.shopee.com.br/1gKuZlE6vN",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1856,
-      "seller": "Shop Mais Vida",
-      "category": "Beleza"
-    },
-    {
       "id": "20597347457",
       "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
       "price": 67.7,
@@ -387,20 +261,6 @@
       "salesCount": 1270,
       "official": true,
       "seller": " MISTERBOOT",
-      "category": "Moda"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/8po5BI0xFy",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2861,
-      "seller": "Bliss Femme",
       "category": "Moda"
     }
   ]
