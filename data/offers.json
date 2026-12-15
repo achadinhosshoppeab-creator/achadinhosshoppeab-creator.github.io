@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:02:21.723Z",
+  "updatedAt": "2026-12-15T08:34:45.932Z",
   "offers": [
     {
       "id": "29564832567",
@@ -121,6 +121,62 @@
       "hot": true
     },
     {
+      "id": "26992173230",
+      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
+      "price": 29.4,
+      "originalPrice": 37.5,
+      "discountPercent": 21.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
+      "url": "https://s.shopee.com.br/4qHwJRotri",
+      "rating": 4.9,
+      "salesCount": 2567,
+      "official": true,
+      "seller": "Salon Line",
+      "category": "Beleza"
+    },
+    {
+      "id": "56168786435",
+      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
+      "price": 29.9,
+      "originalPrice": 38.87,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
+      "url": "https://s.shopee.com.br/8po54nrgQW",
+      "rating": 5,
+      "salesCount": 1480,
+      "official": true,
+      "seller": "Perfumaria Sumirê",
+      "category": "Beleza"
+    },
+    {
+      "id": "48703194596",
+      "title": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Vonixx",
+      "price": 132.53,
+      "originalPrice": 169.9,
+      "discountPercent": 22,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mqxfxka52rd0a7",
+      "url": "https://s.shopee.com.br/3g617WDmgd",
+      "rating": 5,
+      "salesCount": 3667,
+      "official": true,
+      "seller": "Yamase Loja Oficial",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "price": 39.99,
+      "originalPrice": 47.69,
+      "discountPercent": 16.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "url": "https://s.shopee.com.br/8po5920AoT",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 756,
+      "seller": "R.s.arranjosdecor",
+      "category": "Casa e organização"
+    },
+    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -132,6 +188,21 @@
       "rating": 4.9,
       "salesCount": 2529,
       "seller": "lojadecoreasy",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "44251970715",
+      "title": "Planta Artificial Palmeira com Vaso 15 Folhas  Polietileno Cone Romano",
+      "price": 64.76,
+      "originalPrice": 80.9,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtr3kl0m40zmd0",
+      "url": "https://s.shopee.com.br/3B9j89CGcN",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1734,
+      "official": true,
+      "seller": "Agiani Decor",
       "category": "Casa e organização"
     },
     {
@@ -147,6 +218,21 @@
       "salesCount": 172,
       "seller": "Loja do Abençoado F",
       "category": "Beleza"
+    },
+    {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 87.29,
+      "originalPrice": 166.59,
+      "discountPercent": 47.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/1BOdwZbdSx",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 845,
+      "seller": "Rei das Maletas",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "57054796969",
@@ -178,33 +264,18 @@
       "hot": true
     },
     {
-      "id": "22003404130",
-      "title": "Frigideira Panquequeira Antiaderente 22Cm Cereja Nacional",
-      "price": 26.97,
-      "originalPrice": 39.2,
-      "discountPercent": 31.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mlrx7nyznxfo07",
-      "url": "https://s.shopee.com.br/3g5yv8FNpZ",
-      "rating": 4.8,
-      "salesCount": 626,
-      "official": true,
-      "seller": "Alumínio Nacional",
-      "category": "Cozinha"
-    },
-    {
-      "id": "22094656144",
-      "title": "Kit 36 Mini Borrachas Escolares Fofas Animais Bichinhos no Pote Borracha Infantil Colecionável Papelaria Criativa",
-      "price": 17.8,
-      "originalPrice": 26.97,
-      "discountPercent": 34,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwmxr3qxhrszcb",
-      "url": "https://s.shopee.com.br/6AnKQ16iBl",
+      "id": "23393745010",
+      "title": "Desentupidor De Pia Tufão 3/5/10 Metros Mola Flexível Tubulação Ralo Tanque Banheiro Cozinha Quintal",
+      "price": 28.79,
+      "originalPrice": 41.13,
+      "discountPercent": 30,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-moilivlwl2itd4",
+      "url": "https://s.shopee.com.br/3LTAQ9RH16",
       "hasVariantPrices": true,
-      "rating": 4.5,
-      "salesCount": 388,
-      "seller": "Luxeor",
-      "category": "Presentes e papelaria",
-      "hot": true
+      "rating": 4.7,
+      "salesCount": 366,
+      "seller": "Outletofertass™",
+      "category": "Casa e organização"
     },
     {
       "id": "42183748200",
@@ -235,6 +306,19 @@
       "category": "Beleza"
     },
     {
+      "id": "58214853747",
+      "title": "Bastão Tripé 1.75m  para Celular Live Video + Controle Bluetooth Para Gravar Video Clips Ml",
+      "price": 47.88,
+      "originalPrice": 57.88,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mr0fiyglxlhh0a",
+      "url": "https://s.shopee.com.br/115DmW3NAF",
+      "rating": 4.9,
+      "salesCount": 672,
+      "seller": "Hybe Store",
+      "category": "Eletrônicos"
+    },
+    {
       "id": "18399729464",
       "title": "5/3/1 Discos Diamantado Para Corte De Vidro Porcelanato Piso e Cerâmica 100mm X 20mm",
       "price": 29.88,
@@ -249,6 +333,34 @@
       "category": "Ferramentas"
     },
     {
+      "id": "19897499204",
+      "title": "Protetor Solar Facial com Cor Toque Seco FPS 50 Alta Proteção Efeito Natural Sunless Envio Imediato",
+      "price": 26.99,
+      "originalPrice": 31.98,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65",
+      "url": "https://s.shopee.com.br/1gKuZlE6vN",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1856,
+      "seller": "Shop Mais Vida",
+      "category": "Beleza"
+    },
+    {
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 24.99,
+      "originalPrice": 31.9,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
+      "url": "https://s.shopee.com.br/2LabKrGQcQ",
+      "rating": 4.9,
+      "salesCount": 2769,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
+    },
+    {
       "id": "20597347457",
       "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
       "price": 67.7,
@@ -261,6 +373,20 @@
       "salesCount": 1270,
       "official": true,
       "seller": " MISTERBOOT",
+      "category": "Moda"
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/8po5BI0xFy",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2861,
+      "seller": "Bliss Femme",
       "category": "Moda"
     }
   ]
