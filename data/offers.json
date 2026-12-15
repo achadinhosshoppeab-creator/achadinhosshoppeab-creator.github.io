@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:58:25.020Z",
+  "updatedAt": "2026-12-15T06:29:55.697Z",
   "offers": [
     {
       "id": "29564832567",
@@ -44,7 +44,8 @@
       "rating": 4.9,
       "salesCount": 1259,
       "seller": "Cat Company",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "18866975811",
@@ -174,7 +175,7 @@
       "salesCount": 3667,
       "official": true,
       "seller": "Yamase Loja Oficial",
-      "category": "Beleza"
+      "category": "Casa e organização"
     },
     {
       "id": "47856315499",
@@ -262,20 +263,6 @@
       "official": true,
       "seller": "Balloon Kids",
       "category": "Moda"
-    },
-    {
-      "id": "22397902815",
-      "title": "Desinfetante Pet Concentrado Herbal 1L Elimina Odor de Xixi Bactericida Rende 200L",
-      "price": 26.99,
-      "originalPrice": 39.69,
-      "discountPercent": 32,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mo9w59wup1xj7a",
-      "url": "https://s.shopee.com.br/6fjccj4y6L",
-      "rating": 4.9,
-      "salesCount": 2439,
-      "seller": "MANIAPLAST",
-      "category": "Pet e bebê",
-      "hot": true
     },
     {
       "id": "22003404130",
