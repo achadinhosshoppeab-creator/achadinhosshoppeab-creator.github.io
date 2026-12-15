@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-15T15:06:03.719Z",
+  "updatedAt": "2026-12-15T15:27:32.999Z",
   "offers": [
+    {
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/7VIhULRtNk",
+      "rating": 4.9,
+      "salesCount": 1208,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "23194244914",
       "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
@@ -28,51 +43,36 @@
       "salesCount": 3667,
       "official": true,
       "seller": "Yamase Loja Oficial",
+      "category": "Beleza"
+    },
+    {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 87.29,
+      "originalPrice": 166.59,
+      "discountPercent": 47.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/4qI035Hqf4",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 845,
+      "seller": "Rei das Maletas",
       "category": "Beleza",
       "hot": true
     },
     {
-      "id": "44251970715",
-      "title": "Planta Artificial Palmeira com Vaso 15 Folhas  Polietileno Cone Romano",
-      "price": 64.76,
-      "originalPrice": 80.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwr6kmbi4lj40b",
-      "url": "https://s.shopee.com.br/3B9j89CGcN",
+      "id": "23393745010",
+      "title": "Desentupidor De Pia Tufão 3/5/10 Metros Mola Flexível Tubulação Ralo Tanque Banheiro Cozinha Quintal",
+      "price": 28.79,
+      "originalPrice": 41.13,
+      "discountPercent": 30,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-moilivlwl2itd4",
+      "url": "https://s.shopee.com.br/3LTAQ9RH16",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1734,
-      "official": true,
-      "seller": "Agiani Decor",
+      "rating": 4.7,
+      "salesCount": 366,
+      "seller": "Outletofertass™",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "22397902815",
-      "title": "Desinfetante Pet Concentrado Herbal 1L Elimina Odor de Xixi Bactericida Rende 200L",
-      "price": 26.99,
-      "originalPrice": 39.69,
-      "discountPercent": 32,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mo9w59wup1xj7a",
-      "url": "https://s.shopee.com.br/6fjccj4y6L",
-      "rating": 4.9,
-      "salesCount": 2439,
-      "seller": "MANIAPLAST",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "42183748200",
-      "title": "Kit 6 12 18 Enfeites de Natal para Árvore Pendentes Papai Noel Rena Boneco de Neve Pelúcia Decoração Natalina",
-      "price": 24.9,
-      "originalPrice": 37.71,
-      "discountPercent": 34,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82597-ms5rmvbzssue69",
-      "url": "https://s.shopee.com.br/2qWrvqGtes",
-      "rating": 4.6,
-      "salesCount": 2821,
-      "seller": "VCOMMERCE_",
-      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -107,6 +107,35 @@
       "hot": true
     },
     {
+      "id": "58214853747",
+      "title": "Bastão Tripé 1.75m  para Celular Live Video + Controle Bluetooth Para Gravar Video Clips Ml",
+      "price": 47.88,
+      "originalPrice": 57.88,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mr0fiyglxlhh0a",
+      "url": "https://s.shopee.com.br/6fjeEXDJlb",
+      "rating": 4.9,
+      "salesCount": 672,
+      "seller": "Hybe Store",
+      "category": "Eletrônicos",
+      "hot": true
+    },
+    {
+      "id": "18399729464",
+      "title": "5/3/1 Discos Diamantado Para Corte De Vidro Porcelanato Piso e Cerâmica 100mm X 20mm",
+      "price": 29.88,
+      "originalPrice": 35.88,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ap-mvh4mklc60hz3f",
+      "url": "https://s.shopee.com.br/7KzHHveIAm",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2734,
+      "seller": "WAL OUTLET",
+      "category": "Ferramentas",
+      "hot": true
+    },
+    {
       "id": "20597347457",
       "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
       "price": 67.7,
@@ -119,8 +148,7 @@
       "salesCount": 1270,
       "official": true,
       "seller": " MISTERBOOT",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     }
   ]
 }
