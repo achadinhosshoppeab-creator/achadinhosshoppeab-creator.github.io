@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:00:40.644Z",
+  "updatedAt": "2026-12-15T07:31:55.857Z",
   "offers": [
     {
       "id": "29564832567",
@@ -135,34 +135,6 @@
       "category": "Beleza"
     },
     {
-      "id": "56168786435",
-      "title": "Óleo Capilar Nutritivo OX Nutre 120ml",
-      "price": 29.9,
-      "originalPrice": 38.87,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
-      "url": "https://s.shopee.com.br/8po54nrgQW",
-      "rating": 5,
-      "salesCount": 1480,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
-    },
-    {
-      "id": "48703194596",
-      "title": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Vonixx",
-      "price": 132.53,
-      "originalPrice": 169.9,
-      "discountPercent": 22,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mqxfxka52rd0a7",
-      "url": "https://s.shopee.com.br/3g617WDmgd",
-      "rating": 5,
-      "salesCount": 3667,
-      "official": true,
-      "seller": "Yamase Loja Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "47856315499",
       "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
       "price": 39.99,
@@ -188,21 +160,6 @@
       "rating": 4.9,
       "salesCount": 2529,
       "seller": "lojadecoreasy",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "44251970715",
-      "title": "Planta Artificial Palmeira com Vaso 15 Folhas  Polietileno Cone Romano",
-      "price": 64.76,
-      "originalPrice": 80.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtr3kl0m40zmd0",
-      "url": "https://s.shopee.com.br/3B9j89CGcN",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1734,
-      "official": true,
-      "seller": "Agiani Decor",
       "category": "Casa e organização"
     },
     {
@@ -232,6 +189,35 @@
       "salesCount": 845,
       "seller": "Rei das Maletas",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "57054796969",
+      "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
+      "price": 61.99,
+      "originalPrice": 74.99,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
+      "url": "https://s.shopee.com.br/BW6pDm4hZ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3426,
+      "official": true,
+      "seller": "Balloon Kids",
+      "category": "Moda"
+    },
+    {
+      "id": "22397902815",
+      "title": "Desinfetante Pet Concentrado Herbal 1L Elimina Odor de Xixi Bactericida Rende 200L",
+      "price": 26.99,
+      "originalPrice": 39.69,
+      "discountPercent": 32,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mo9w59wup1xj7a",
+      "url": "https://s.shopee.com.br/6fjccj4y6L",
+      "rating": 4.9,
+      "salesCount": 2439,
+      "seller": "MANIAPLAST",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -274,8 +260,7 @@
       "rating": 4.5,
       "salesCount": 388,
       "seller": "Luxeor",
-      "category": "Presentes e papelaria",
-      "hot": true
+      "category": "Presentes e papelaria"
     },
     {
       "id": "42183748200",
@@ -321,20 +306,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "23699118431",
-      "title": "Kit Wella Profissional Invigo Nutri-Enrich",
-      "price": 499.98,
-      "originalPrice": 730.1700000000001,
-      "discountPercent": 31.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258i-mg6htfwcrrij4f",
-      "url": "https://s.shopee.com.br/3VmbjGO25Q",
-      "rating": 4.9,
-      "salesCount": 1549,
-      "official": true,
-      "seller": "Perfumaria Sumirê",
-      "category": "Beleza"
-    },
-    {
       "id": "20499092615",
       "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
       "price": 29.99,
@@ -376,6 +347,20 @@
       "category": "Eletrônicos"
     },
     {
+      "id": "18399729464",
+      "title": "5/3/1 Discos Diamantado Para Corte De Vidro Porcelanato Piso e Cerâmica 100mm X 20mm",
+      "price": 29.88,
+      "originalPrice": 35.88,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ap-mvh4mklc60hz3f",
+      "url": "https://s.shopee.com.br/7KzHHveIAm",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2734,
+      "seller": "WAL OUTLET",
+      "category": "Ferramentas"
+    },
+    {
       "id": "19897499204",
       "title": "Protetor Solar Facial com Cor Toque Seco FPS 50 Alta Proteção Efeito Natural Sunless Envio Imediato",
       "price": 26.99,
@@ -387,20 +372,6 @@
       "rating": 4.9,
       "salesCount": 1856,
       "seller": "Shop Mais Vida",
-      "category": "Beleza"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 24.99,
-      "originalPrice": 31.9,
-      "discountPercent": 21.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
-      "url": "https://s.shopee.com.br/2LabKrGQcQ",
-      "rating": 4.9,
-      "salesCount": 2769,
-      "official": true,
-      "seller": "Droga Clara",
       "category": "Beleza"
     },
     {
