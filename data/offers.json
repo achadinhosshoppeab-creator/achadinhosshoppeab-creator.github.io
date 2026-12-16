@@ -1,47 +1,33 @@
 {
-  "updatedAt": "2026-12-16T20:51:38.441Z",
+  "updatedAt": "2026-12-16T21:12:20.104Z",
   "offers": [
     {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/6L6otCpdSI",
+      "id": "58255657495",
+      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
+      "price": 82,
+      "originalPrice": 119,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
+      "url": "https://s.shopee.com.br/5VXgtJJIpe",
       "rating": 4.9,
-      "salesCount": 1103,
+      "salesCount": 3021,
       "official": true,
-      "seller": "Zencial",
+      "seller": "AURA Beauty Club",
       "category": "Beleza",
       "hot": true
     },
     {
-      "id": "44464548182",
-      "title": "Body Splash Corporal Cheiro de Rica N2 Kokeshi 200ml Floral Fresco Frutado",
-      "price": 24.9,
-      "originalPrice": 32.9,
-      "discountPercent": 24.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mtquf9epl34371",
-      "url": "https://s.shopee.com.br/qlsyc6VXB",
-      "rating": 4.8,
-      "salesCount": 2462,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58264677672",
-      "title": "Batom Semi Matte Alta Pigmentação Não Transfere Acabamento Aveludado 6 Cores 3,1g Lua&Neve",
-      "price": 24.9,
-      "originalPrice": 38.91,
+      "id": "55050251437",
+      "title": "KIT BODY SPLASH MASCULINO BARBARIUS E MIDTOWN 200ML - PRIMACIAL PERFUME FRESCO AMADEIRADO",
+      "price": 54.32,
+      "originalPrice": 84.9,
       "discountPercent": 36,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwpdf2okjxfn81",
-      "url": "https://s.shopee.com.br/4B2JhqacfX",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-mukoqlfbynszf3",
+      "url": "https://s.shopee.com.br/2LagC0Si1N",
       "rating": 4.8,
-      "salesCount": 204,
-      "seller": "Lua & Neve Cosméticos Loja Oficial",
+      "salesCount": 2188,
+      "official": true,
+      "seller": "Primacial",
       "category": "Beleza",
       "hot": true
     },
@@ -58,20 +44,6 @@
       "salesCount": 2536,
       "seller": "lojadecoreasy",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "22392870690",
-      "title": "Kit Cozinha Infantil de Brinquedo Modelo Novo Eletrodomésticos Utensílios C/ 6 peças Acessórios",
-      "price": 49.49,
-      "originalPrice": 59.98,
-      "discountPercent": 17.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mm1touuww0sm60",
-      "url": "https://s.shopee.com.br/5fr8gWNF02",
-      "rating": 4.9,
-      "salesCount": 5408,
-      "seller": "Amoritta Kids",
-      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -105,18 +77,18 @@
       "hot": true
     },
     {
-      "id": "20499092615",
-      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 29.99,
-      "originalPrice": 40.99,
-      "discountPercent": 26.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mp51i7w3hts6c7",
-      "url": "https://s.shopee.com.br/A007I5jcGZ",
+      "id": "18399729464",
+      "title": "5/3/1 Discos Diamantado Para Corte De Vidro Porcelanato Piso e Cerâmica 100mm X 20mm",
+      "price": 29.88,
+      "originalPrice": 35.88,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ap-mvh4mklc60hz3f",
+      "url": "https://s.shopee.com.br/5fr8f1yKHa",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 919,
-      "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
+      "salesCount": 2509,
+      "seller": "WAL OUTLET",
+      "category": "Ferramentas",
       "hot": true
     },
     {
@@ -132,7 +104,8 @@
       "salesCount": 1276,
       "official": true,
       "seller": " MISTERBOOT",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     }
   ]
 }
