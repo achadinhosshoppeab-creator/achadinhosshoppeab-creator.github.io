@@ -1,62 +1,19 @@
 {
-  "updatedAt": "2026-12-16T00:23:41.504Z",
+  "updatedAt": "2026-12-16T00:45:31.093Z",
   "offers": [
     {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/7VIhULRtNk",
-      "rating": 4.9,
-      "salesCount": 1152,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/60TthUixnT",
+      "id": "18866975811",
+      "title": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
+      "price": 29.68,
+      "originalPrice": 38.97,
+      "discountPercent": 23.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259u-mrqkxrp0z85if5",
+      "url": "https://s.shopee.com.br/4B2HfRYDcc",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 757,
-      "seller": "RRV Express",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "22697502615",
-      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
-      "price": 135.92,
-      "originalPrice": 169.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mspkcyvxh8uc6a",
-      "url": "https://s.shopee.com.br/gSNPxFHQM",
-      "rating": 4.9,
-      "salesCount": 836,
+      "rating": 5,
+      "salesCount": 5137,
       "official": true,
-      "seller": "Hinode ",
-      "category": "Beleza"
-    },
-    {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/5VXgtJJIpe",
-      "rating": 4.9,
-      "salesCount": 2988,
-      "official": true,
-      "seller": "AURA Beauty Club",
+      "seller": "koksara.kbeauty",
       "category": "Beleza",
       "hot": true
     },
@@ -118,20 +75,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58258580689",
-      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
-      "price": 31.91,
-      "originalPrice": 39.99,
-      "discountPercent": 20.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
-      "url": "https://s.shopee.com.br/5LECwLzJra",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2536,
-      "seller": "lojadecoreasy",
-      "category": "Casa e organização"
-    },
-    {
       "id": "57054796969",
       "title": "Kit 10 Peças Roupa Infantil Menino Verão 5 Bermudas + 5 Camisetas Conjunto Criança Masculino",
       "price": 61.99,
@@ -147,21 +90,6 @@
       "category": "Moda"
     },
     {
-      "id": "23393745010",
-      "title": "Desentupidor De Pia Tufão 3/5/10 Metros Mola Flexível Tubulação Ralo Tanque Banheiro Cozinha Quintal",
-      "price": 28.79,
-      "originalPrice": 41.13,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-moilivlwl2itd4",
-      "url": "https://s.shopee.com.br/3LTAQ9RH16",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 370,
-      "seller": "Outletofertass™",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "22397902815",
       "title": "Desinfetante Pet Concentrado Herbal 1L Elimina Odor de Xixi Bactericida Rende 200L",
       "price": 27.99,
@@ -173,6 +101,21 @@
       "salesCount": 2399,
       "seller": "MANIAPLAST",
       "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "22094656144",
+      "title": "Kit 36 Mini Borrachas Escolares Fofas Animais Bichinhos no Pote Borracha Infantil Colecionável Papelaria Criativa",
+      "price": 15,
+      "originalPrice": 22.73,
+      "discountPercent": 34,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwmxr3qxhrszcb",
+      "url": "https://s.shopee.com.br/6AnKQ16iBl",
+      "hasVariantPrices": true,
+      "rating": 4.5,
+      "salesCount": 389,
+      "seller": "Luxeor",
+      "category": "Presentes e papelaria",
       "hot": true
     },
     {
@@ -190,6 +133,21 @@
       "hot": true
     },
     {
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 29.99,
+      "originalPrice": 40.99,
+      "discountPercent": 26.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mp51i7w3hts6c7",
+      "url": "https://s.shopee.com.br/9fNC6S5v9X",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1030,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "20997990763",
       "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
       "price": 15.99,
@@ -201,7 +159,8 @@
       "rating": 4.9,
       "salesCount": 739,
       "seller": "jeffralda.br",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "58214853747",
@@ -215,6 +174,20 @@
       "salesCount": 669,
       "seller": "Hybe Store",
       "category": "Eletrônicos"
+    },
+    {
+      "id": "18399729464",
+      "title": "5/3/1 Discos Diamantado Para Corte De Vidro Porcelanato Piso e Cerâmica 100mm X 20mm",
+      "price": 29.88,
+      "originalPrice": 35.88,
+      "discountPercent": 16.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ap-mvh4mklc60hz3f",
+      "url": "https://s.shopee.com.br/7KzHHveIAm",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2617,
+      "seller": "WAL OUTLET",
+      "category": "Ferramentas"
     },
     {
       "id": "20597347457",
