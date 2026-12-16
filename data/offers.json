@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:16:42.624Z",
+  "updatedAt": "2026-12-16T04:47:21.176Z",
   "offers": [
     {
       "id": "58261587690",
@@ -69,7 +69,7 @@
       "originalPrice": 169.9,
       "discountPercent": 20,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mspkcyvxh8uc6a",
-      "url": "https://s.shopee.com.br/gSNPxFHQM",
+      "url": "https://s.shopee.com.br/2qWwmvQo0o",
       "rating": 4.9,
       "salesCount": 836,
       "official": true,
@@ -105,19 +105,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58264677672",
-      "title": "Batom Semi Matte Alta Pigmentação Não Transfere Acabamento Aveludado 6 Cores 3,1g Lua&Neve",
-      "price": 24.9,
-      "originalPrice": 38.91,
-      "discountPercent": 36,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwpdf2okjxfn81",
-      "url": "https://s.shopee.com.br/4B2JhqacfX",
-      "rating": 4.8,
-      "salesCount": 215,
-      "seller": "Lua & Neve Cosméticos Loja Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "48703194596",
       "title": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Vonixx",
       "price": 132.53,
@@ -129,7 +116,7 @@
       "salesCount": 3636,
       "official": true,
       "seller": "Yamase Loja Oficial",
-      "category": "Beleza"
+      "category": "Casa e organização"
     },
     {
       "id": "58258580689",
@@ -166,28 +153,13 @@
       "originalPrice": 74.99,
       "discountPercent": 17.3,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82632-mjjwlroaheyrb2",
-      "url": "https://s.shopee.com.br/BW6pDm4hZ",
+      "url": "https://s.shopee.com.br/BWBcBjyp5",
       "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 3506,
       "official": true,
       "seller": "Balloon Kids",
       "category": "Moda"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/BWBXjh4oe",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 877,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
     },
     {
       "id": "22397902815",
@@ -210,7 +182,7 @@
       "originalPrice": 41.71,
       "discountPercent": 31,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-moilivlwl2itd4",
-      "url": "https://s.shopee.com.br/3LTAQ9RH16",
+      "url": "https://s.shopee.com.br/1gKzOrt90j",
       "hasVariantPrices": true,
       "rating": 4.7,
       "salesCount": 370,
@@ -229,7 +201,8 @@
       "rating": 4.5,
       "salesCount": 389,
       "seller": "Luxeor",
-      "category": "Presentes e papelaria"
+      "category": "Presentes e papelaria",
+      "hot": true
     },
     {
       "id": "42183748200",
