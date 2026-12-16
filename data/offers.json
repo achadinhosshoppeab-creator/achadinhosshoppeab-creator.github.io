@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:53:27.715Z",
+  "updatedAt": "2026-12-16T07:25:22.378Z",
   "offers": [
     {
       "id": "58261587690",
@@ -76,6 +76,21 @@
       "category": "Beleza"
     },
     {
+      "id": "58255657495",
+      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
+      "price": 82,
+      "originalPrice": 119,
+      "discountPercent": 31.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
+      "url": "https://s.shopee.com.br/5VXgtJJIpe",
+      "rating": 4.9,
+      "salesCount": 2988,
+      "official": true,
+      "seller": "AURA Beauty Club",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "26992173230",
       "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
       "price": 29.4,
@@ -100,8 +115,7 @@
       "rating": 4.8,
       "salesCount": 215,
       "seller": "Lua & Neve Cosméticos Loja Oficial",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "48703194596",
