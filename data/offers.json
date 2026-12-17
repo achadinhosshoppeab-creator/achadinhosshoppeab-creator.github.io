@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:59:54.803Z",
+  "updatedAt": "2026-12-17T08:30:47.523Z",
   "offers": [
     {
       "id": "58261587690",
@@ -188,34 +188,6 @@
       "hot": true
     },
     {
-      "id": "22397902815",
-      "title": "Desinfetante Pet Concentrado Herbal 1L Elimina Odor de Xixi Bactericida Rende 200L",
-      "price": 26.99,
-      "originalPrice": 39.69,
-      "discountPercent": 32,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mo9w59wup1xj7a",
-      "url": "https://s.shopee.com.br/7VInqQvGTk",
-      "rating": 4.9,
-      "salesCount": 2387,
-      "seller": "MANIAPLAST",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "23393745010",
-      "title": "Desentupidor De Pia Tufão 3/5/10 Metros Mola Flexível Tubulação Ralo Tanque Banheiro Cozinha Quintal",
-      "price": 28.79,
-      "originalPrice": 41.13,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-moilivlwl2itd4",
-      "url": "https://s.shopee.com.br/6VQGge9mR7",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 369,
-      "seller": "Outletofertass™",
-      "category": "Casa e organização"
-    },
-    {
       "id": "42183748200",
       "title": "Kit 6 12 18 Enfeites de Natal para Árvore Pendentes Papai Noel Rena Boneco de Neve Pelúcia Decoração Natalina",
       "price": 24.9,
@@ -269,7 +241,22 @@
       "rating": 4.8,
       "salesCount": 919,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.99,
+      "discountPercent": 26.3,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/9AR1pHCArK",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 716,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     },
     {
       "id": "20997990763",
@@ -313,21 +300,6 @@
       "salesCount": 388,
       "seller": "Luxeor",
       "category": "Presentes e papelaria"
-    },
-    {
-      "id": "20597347457",
-      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
-      "price": 67.7,
-      "originalPrice": 79.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
-      "url": "https://s.shopee.com.br/1gL0tgMgF3",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 1276,
-      "official": true,
-      "seller": " MISTERBOOT",
-      "category": "Moda"
     },
     {
       "id": "22394455386",
