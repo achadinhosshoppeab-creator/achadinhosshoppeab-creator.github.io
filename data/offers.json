@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-17T19:00:09.093Z",
+  "updatedAt": "2026-12-17T19:21:44.675Z",
   "offers": [
+    {
+      "id": "58221218066",
+      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
+      "price": 27.98,
+      "originalPrice": 79.94,
+      "discountPercent": 65,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
+      "url": "https://s.shopee.com.br/W94TjkI6X",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 682,
+      "seller": "CB Shop Brasil",
+      "category": "Presentes e papelaria",
+      "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/6fjgql6t3S",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 730,
+      "seller": "RRV Express",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "22697502615",
+      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
+      "price": 135.92,
+      "originalPrice": 169.9,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
+      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
+      "rating": 4.9,
+      "salesCount": 802,
+      "official": true,
+      "seller": "Hinode ",
+      "category": "Beleza"
+    },
     {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
@@ -41,23 +85,49 @@
       "salesCount": 1000,
       "official": true,
       "seller": "Garnier - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
+      "id": "58264677672",
+      "title": "Batom Semi Matte Alta Pigmentação Não Transfere Acabamento Aveludado 6 Cores 3,1g Lua&Neve",
+      "price": 24.9,
+      "originalPrice": 38.91,
+      "discountPercent": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwpdf2okjxfn81",
+      "url": "https://s.shopee.com.br/30qOyGKGM9",
+      "rating": 4.8,
+      "salesCount": 204,
+      "seller": "Lua & Neve Cosméticos Loja Oficial",
       "category": "Beleza",
       "hot": true
     },
     {
-      "id": "17222082495",
-      "title": "Bota feminina Gigil bico fino salto alto com zíper",
-      "price": 39.99,
-      "originalPrice": 76.61,
-      "discountPercent": 47.8,
-      "imageUrl": "https://cf.shopee.com.br/file/a920373854fc2b8efc1814511f323a7a",
-      "url": "https://s.shopee.com.br/70MXFUxusR",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 405,
+      "id": "44284115757",
+      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
+      "price": 17.9,
+      "originalPrice": 24.9,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
+      "url": "https://s.shopee.com.br/8KrvUyhBoW",
+      "rating": 4.8,
+      "salesCount": 2601,
       "official": true,
-      "seller": "GiGiL",
-      "category": "Moda",
+      "seller": "Adora ",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "42183748200",
+      "title": "Kit 6 12 18 Enfeites de Natal para Árvore Pendentes Papai Noel Rena Boneco de Neve Pelúcia Decoração Natalina",
+      "price": 21.16,
+      "originalPrice": 37.71,
+      "discountPercent": 43.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82597-ms5rmvbzssue69",
+      "url": "https://s.shopee.com.br/3B9oidWqCF",
+      "rating": 4.6,
+      "salesCount": 2383,
+      "seller": "VCOMMERCE_",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -70,10 +140,9 @@
       "url": "https://s.shopee.com.br/9AR1pHd3O5",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 2536,
+      "salesCount": 2503,
       "seller": "lojadecoreasy",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "22398906461",
@@ -85,8 +154,22 @@
       "url": "https://s.shopee.com.br/8VBL25EO0t",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 186,
+      "salesCount": 187,
       "seller": "Loja do Abençoado F",
+      "category": "Beleza"
+    },
+    {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 88.19,
+      "originalPrice": 166.59,
+      "discountPercent": 47.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/7Afy6meWZD",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 896,
+      "seller": "Rei das Maletas",
       "category": "Beleza",
       "hot": true
     },
@@ -102,8 +185,7 @@
       "rating": 4.8,
       "salesCount": 6632,
       "seller": "HF NOVO LTDA",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "20499092615",
@@ -121,6 +203,21 @@
       "hot": true
     },
     {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.99,
+      "discountPercent": 26.3,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/3g65wKNJiD",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 716,
+      "seller": "caybax.br",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "20997990763",
       "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
       "price": 15.99,
@@ -132,37 +229,7 @@
       "rating": 4.9,
       "salesCount": 732,
       "seller": "jeffralda.br",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "22094656144",
-      "title": "Kit 36 Mini Borrachas Potinho Escolares Fofas Animais Bichinhos  Infantil Colecionável Papelaria Criativa",
-      "price": 15,
-      "originalPrice": 17.8,
-      "discountPercent": 15.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwmxr3qxhrszcb",
-      "url": "https://s.shopee.com.br/50bTVHpTfZ",
-      "hasVariantPrices": true,
-      "rating": 4.5,
-      "salesCount": 388,
-      "seller": "Luxeor",
-      "category": "Presentes e papelaria"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/2Lahj5Rgbu",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2738,
-      "seller": "Bliss Femme",
-      "category": "Moda",
-      "hot": true
+      "category": "Cozinha"
     }
   ]
 }
