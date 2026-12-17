@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:20:27.215Z",
+  "updatedAt": "2026-12-17T04:51:26.209Z",
   "offers": [
     {
       "id": "58261587690",
@@ -17,6 +17,21 @@
       "hot": true
     },
     {
+      "id": "58221218066",
+      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
+      "price": 27.98,
+      "originalPrice": 79.94,
+      "discountPercent": 65,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
+      "url": "https://s.shopee.com.br/9fNIQAgI4l",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 682,
+      "seller": "CB Shop Brasil",
+      "category": "Presentes e papelaria",
+      "hot": true
+    },
+    {
       "id": "23194244914",
       "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
       "price": 15.9,
@@ -30,6 +45,20 @@
       "seller": "RRV Express",
       "category": "Cozinha",
       "hot": true
+    },
+    {
+      "id": "22697502615",
+      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
+      "price": 135.92,
+      "originalPrice": 169.9,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
+      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
+      "rating": 4.9,
+      "salesCount": 802,
+      "official": true,
+      "seller": "Hinode ",
+      "category": "Beleza"
     },
     {
       "id": "22298665204",
@@ -173,6 +202,20 @@
       "hot": true
     },
     {
+      "id": "23393745010",
+      "title": "Desentupidor De Pia Tufão 3/5/10 Metros Mola Flexível Tubulação Ralo Tanque Banheiro Cozinha Quintal",
+      "price": 28.79,
+      "originalPrice": 41.13,
+      "discountPercent": 30,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-moilivlwl2itd4",
+      "url": "https://s.shopee.com.br/6VQGge9mR7",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 369,
+      "seller": "Outletofertass™",
+      "category": "Casa e organização"
+    },
+    {
       "id": "42183748200",
       "title": "Kit 6 12 18 Enfeites de Natal para Árvore Pendentes Papai Noel Rena Boneco de Neve Pelúcia Decoração Natalina",
       "price": 24.9,
@@ -226,8 +269,7 @@
       "rating": 4.8,
       "salesCount": 919,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "25440182699",
@@ -273,6 +315,20 @@
       "hot": true
     },
     {
+      "id": "22094656144",
+      "title": "Kit 36 Mini Borrachas Escolares Fofas Animais Bichinhos no Pote Borracha Infantil Colecionável Papelaria Criativa",
+      "price": 15,
+      "originalPrice": 17.8,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwmxr3qxhrszcb",
+      "url": "https://s.shopee.com.br/8VBL4BEfZ3",
+      "hasVariantPrices": true,
+      "rating": 4.5,
+      "salesCount": 388,
+      "seller": "Luxeor",
+      "category": "Presentes e papelaria"
+    },
+    {
       "id": "20597347457",
       "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
       "price": 67.7,
@@ -286,6 +342,20 @@
       "official": true,
       "seller": " MISTERBOOT",
       "category": "Moda"
+    },
+    {
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 26.5,
+      "originalPrice": 31.9,
+      "discountPercent": 16.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
+      "url": "https://s.shopee.com.br/30qOU79YNr",
+      "rating": 4.9,
+      "salesCount": 3090,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     }
   ]
 }
