@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:56:33.701Z",
+  "updatedAt": "2026-12-17T07:28:35.608Z",
   "offers": [
     {
       "id": "58261587690",
@@ -29,21 +29,6 @@
       "salesCount": 682,
       "seller": "CB Shop Brasil",
       "category": "Presentes e papelaria",
-      "hot": true
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/6fjgql6t3S",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 730,
-      "seller": "RRV Express",
-      "category": "Cozinha",
       "hot": true
     },
     {
@@ -101,6 +86,20 @@
       "salesCount": 1447,
       "official": true,
       "seller": "Brand Choice",
+      "category": "Beleza"
+    },
+    {
+      "id": "58262795578",
+      "title": "Sabonete Limpeza Facial Vitamina C Antioleosidade, Remove Oleosidade e Maquiagem, Garnier Uniform & Matte 120g",
+      "price": 26.9,
+      "originalPrice": 33.9,
+      "discountPercent": 20.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mqdg2cid73sw16",
+      "url": "https://s.shopee.com.br/6q375J7EJt",
+      "rating": 5,
+      "salesCount": 1000,
+      "official": true,
+      "seller": "Garnier - Loja Oficial",
       "category": "Beleza"
     },
     {
@@ -255,7 +254,8 @@
       "rating": 4.8,
       "salesCount": 919,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "25440182699",
