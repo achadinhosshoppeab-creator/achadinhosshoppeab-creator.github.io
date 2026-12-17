@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-17T08:30:47.523Z",
+  "updatedAt": "2026-12-17T09:01:27.698Z",
   "offers": [
-    {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/1LiAV2l6F0",
-      "rating": 4.9,
-      "salesCount": 1103,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "58221218066",
       "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
@@ -75,21 +60,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58255657495",
-      "title": "Body Splash Afrodite Garden 200ml - AURA Beauty by. Jade Picon",
-      "price": 82,
-      "originalPrice": 119,
-      "discountPercent": 31.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrhc4ue2rz0mba",
-      "url": "https://s.shopee.com.br/9KkS3v5lQs",
-      "rating": 4.9,
-      "salesCount": 3021,
-      "official": true,
-      "seller": "AURA Beauty Club",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "50752609828",
       "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
       "price": 23.33,
@@ -104,34 +74,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58262795578",
-      "title": "Sabonete Limpeza Facial Vitamina C Antioleosidade, Remove Oleosidade e Maquiagem, Garnier Uniform & Matte 120g",
-      "price": 26.9,
-      "originalPrice": 33.9,
-      "discountPercent": 20.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mqdg2cid73sw16",
-      "url": "https://s.shopee.com.br/6q375J7EJt",
-      "rating": 5,
-      "salesCount": 1000,
-      "official": true,
-      "seller": "Garnier - Loja Oficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/3B9ogPvr7s",
-      "rating": 4.9,
-      "salesCount": 2471,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza"
-    },
-    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -143,7 +85,8 @@
       "rating": 4.9,
       "salesCount": 2536,
       "seller": "lojadecoreasy",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "22398906461",
@@ -170,7 +113,8 @@
       "rating": 4.9,
       "salesCount": 5408,
       "seller": "Amoritta Kids",
-      "category": "Pet e bebê"
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "42484409473",
@@ -188,63 +132,6 @@
       "hot": true
     },
     {
-      "id": "42183748200",
-      "title": "Kit 6 12 18 Enfeites de Natal para Árvore Pendentes Papai Noel Rena Boneco de Neve Pelúcia Decoração Natalina",
-      "price": 24.9,
-      "originalPrice": 37.71,
-      "discountPercent": 34,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82597-ms5rmvbzssue69",
-      "url": "https://s.shopee.com.br/3B9oidWqCF",
-      "rating": 4.6,
-      "salesCount": 2573,
-      "seller": "VCOMMERCE_",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "19750021098",
-      "title": "Kit 50 Cabides Veludo Infantil Bebê Slim Ultra Fino Antiderrapante Antideslizante Suporte Roupas Criança Bege Resistente",
-      "price": 59.9,
-      "originalPrice": 74.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mu3vaqp4mz9db3",
-      "url": "https://s.shopee.com.br/AAJZ1D5wZv",
-      "rating": 5,
-      "salesCount": 1024,
-      "official": true,
-      "seller": "OPACOTE",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "58218045069",
-      "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
-      "price": 19.99,
-      "originalPrice": 23.99,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258t-mtby17vjhkaq23",
-      "url": "https://s.shopee.com.br/9KkS1gzudj",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 6632,
-      "seller": "HF NOVO LTDA",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "20499092615",
-      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 29.99,
-      "originalPrice": 40.99,
-      "discountPercent": 26.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mp51i7w3hts6c7",
-      "url": "https://s.shopee.com.br/5qAZrIhdjH",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 919,
-      "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "25440182699",
       "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
       "price": 41.99,
@@ -256,7 +143,8 @@
       "rating": 4.9,
       "salesCount": 716,
       "seller": "caybax.br",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "20997990763",
@@ -270,7 +158,8 @@
       "rating": 4.9,
       "salesCount": 732,
       "seller": "jeffralda.br",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "51416868843",
@@ -300,6 +189,21 @@
       "salesCount": 388,
       "seller": "Luxeor",
       "category": "Presentes e papelaria"
+    },
+    {
+      "id": "20597347457",
+      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
+      "price": 67.7,
+      "originalPrice": 79.9,
+      "discountPercent": 15.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
+      "url": "https://s.shopee.com.br/1gL0tgMgF3",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 1276,
+      "official": true,
+      "seller": " MISTERBOOT",
+      "category": "Moda"
     },
     {
       "id": "22394455386",
