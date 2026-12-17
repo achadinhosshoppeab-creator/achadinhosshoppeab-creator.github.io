@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T02:14:45.415Z",
+  "updatedAt": "2026-12-17T02:46:39.600Z",
   "offers": [
     {
-      "id": "58221218066",
-      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
-      "price": 27.98,
-      "originalPrice": 79.94,
-      "discountPercent": 65,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
-      "url": "https://s.shopee.com.br/7KzN65UHkJ",
-      "hasVariantPrices": true,
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/6L6otCpdSI",
       "rating": 4.9,
-      "salesCount": 682,
-      "seller": "CB Shop Brasil",
-      "category": "Presentes e papelaria",
+      "salesCount": 1103,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -61,6 +61,20 @@
       "hot": true
     },
     {
+      "id": "50752609828",
+      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
+      "price": 23.33,
+      "originalPrice": 27.67,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
+      "url": "https://s.shopee.com.br/115Jw2n420",
+      "rating": 4.8,
+      "salesCount": 1447,
+      "official": true,
+      "seller": "Brand Choice",
+      "category": "Beleza"
+    },
+    {
       "id": "55050251437",
       "title": "KIT BODY SPLASH MASCULINO BARBARIUS E MIDTOWN 200ML - PRIMACIAL PERFUME FRESCO AMADEIRADO",
       "price": 54.32,
@@ -90,19 +104,18 @@
       "hot": true
     },
     {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/9KkR3Es1C4",
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/1LiAKelnMA",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 896,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
+      "salesCount": 186,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
     },
     {
       "id": "23393745010",
@@ -116,20 +129,7 @@
       "rating": 4.7,
       "salesCount": 369,
       "seller": "Outletofertass™",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22397902815",
-      "title": "Desinfetante Pet Concentrado Herbal 1L Elimina Odor de Xixi Bactericida Rende 200L",
-      "price": 27.99,
-      "originalPrice": 39.99,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mo9w59wup1xj7a",
-      "url": "https://s.shopee.com.br/6L6otHIPAU",
-      "rating": 4.9,
-      "salesCount": 2387,
-      "seller": "MANIAPLAST",
-      "category": "Pet e bebê",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -175,18 +175,18 @@
       "category": "Beleza"
     },
     {
-      "id": "20997990763",
-      "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
-      "price": 15.99,
-      "originalPrice": 20.99,
-      "discountPercent": 23.8,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpm30j70y6p52",
-      "url": "https://s.shopee.com.br/1BOjLiL8v9",
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.99,
+      "discountPercent": 26.3,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/3g63i8UhKl",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 732,
-      "seller": "jeffralda.br",
-      "category": "Cozinha"
+      "salesCount": 716,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     },
     {
       "id": "51416868843",
@@ -200,7 +200,22 @@
       "salesCount": 738,
       "official": true,
       "seller": "Droga Clara",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "22094656144",
+      "title": "Kit 36 Mini Borrachas Escolares Fofas Animais Bichinhos no Pote Borracha Infantil Colecionável Papelaria Criativa",
+      "price": 15,
+      "originalPrice": 17.8,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwmxr3qxhrszcb",
+      "url": "https://s.shopee.com.br/1BOjKD5ueH",
+      "hasVariantPrices": true,
+      "rating": 4.5,
+      "salesCount": 388,
+      "seller": "Luxeor",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "19897499204",
@@ -217,6 +232,21 @@
       "category": "Beleza"
     },
     {
+      "id": "20597347457",
+      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
+      "price": 67.7,
+      "originalPrice": 79.9,
+      "discountPercent": 15.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
+      "url": "https://s.shopee.com.br/40iu6wka1P",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 1276,
+      "official": true,
+      "seller": " MISTERBOOT",
+      "category": "Moda"
+    },
+    {
       "id": "22394455386",
       "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
       "price": 33.06,
@@ -229,20 +259,6 @@
       "salesCount": 2738,
       "seller": "Bliss Femme",
       "category": "Moda"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 26.5,
-      "originalPrice": 31.9,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
-      "url": "https://s.shopee.com.br/7VImHM7GFp",
-      "rating": 4.9,
-      "salesCount": 3090,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
     }
   ]
 }
