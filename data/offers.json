@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-17T10:04:23.790Z",
+  "updatedAt": "2026-12-17T10:36:28.639Z",
   "offers": [
-    {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/1LiAV2l6F0",
-      "rating": 4.9,
-      "salesCount": 1103,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "58221218066",
       "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
@@ -47,6 +32,35 @@
       "hot": true
     },
     {
+      "id": "58264677672",
+      "title": "Batom Semi Matte Alta Pigmentação Não Transfere Acabamento Aveludado 6 Cores 3,1g Lua&Neve",
+      "price": 24.9,
+      "originalPrice": 38.91,
+      "discountPercent": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwpdf2okjxfn81",
+      "url": "https://s.shopee.com.br/30qOyGKGM9",
+      "rating": 4.8,
+      "salesCount": 204,
+      "seller": "Lua & Neve Cosméticos Loja Oficial",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "58258580689",
+      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
+      "price": 31.91,
+      "originalPrice": 39.99,
+      "discountPercent": 20.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
+      "url": "https://s.shopee.com.br/9AR1pHd3O5",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2536,
+      "seller": "lojadecoreasy",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "22392870690",
       "title": "Kit Cozinha Infantil de Brinquedo Modelo Novo Eletrodomésticos Utensílios C/ 6 peças Acessórios",
       "price": 49.49,
@@ -58,21 +72,6 @@
       "salesCount": 5408,
       "seller": "Amoritta Kids",
       "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/BWD6ljyN2",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 896,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
       "hot": true
     },
     {
@@ -90,34 +89,19 @@
       "hot": true
     },
     {
-      "id": "22094656144",
-      "title": "Kit 36 Mini Borrachas Escolares Fofas Animais Bichinhos no Pote Borracha Infantil Colecionável Papelaria Criativa",
-      "price": 15,
-      "originalPrice": 17.8,
-      "discountPercent": 15.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwmxr3qxhrszcb",
-      "url": "https://s.shopee.com.br/8VBL4BEfZ3",
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.99,
+      "discountPercent": 26.3,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/9AR1pHCArK",
       "hasVariantPrices": true,
-      "rating": 4.5,
-      "salesCount": 388,
-      "seller": "Luxeor",
-      "category": "Presentes e papelaria",
+      "rating": 4.9,
+      "salesCount": 716,
+      "seller": "caybax.br",
+      "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "20597347457",
-      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
-      "price": 67.7,
-      "originalPrice": 79.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
-      "url": "https://s.shopee.com.br/1gL0tgMgF3",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 1276,
-      "official": true,
-      "seller": " MISTERBOOT",
-      "category": "Moda"
     },
     {
       "id": "55066852442",
