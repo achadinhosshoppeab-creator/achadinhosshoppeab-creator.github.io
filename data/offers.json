@@ -1,35 +1,19 @@
 {
-  "updatedAt": "2026-12-17T12:54:15.541Z",
+  "updatedAt": "2026-12-17T13:15:35.936Z",
   "offers": [
     {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/1LiAV2l6F0",
+      "id": "22697502615",
+      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
+      "price": 135.92,
+      "originalPrice": 169.9,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
+      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
       "rating": 4.9,
-      "salesCount": 1103,
+      "salesCount": 802,
       "official": true,
-      "seller": "Zencial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58221218066",
-      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
-      "price": 27.98,
-      "originalPrice": 79.94,
-      "discountPercent": 65,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
-      "url": "https://s.shopee.com.br/9fNIQAgI4l",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 682,
-      "seller": "CB Shop Brasil",
-      "category": "Presentes e papelaria",
-      "hot": true
+      "seller": "Hinode ",
+      "category": "Beleza"
     },
     {
       "id": "22298665204",
@@ -60,6 +44,20 @@
       "category": "Beleza"
     },
     {
+      "id": "58262795578",
+      "title": "Sabonete Limpeza Facial Vitamina C Antioleosidade, Remove Oleosidade e Maquiagem, Garnier Uniform & Matte 120g",
+      "price": 26.9,
+      "originalPrice": 33.9,
+      "discountPercent": 20.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mqdg2cid73sw16",
+      "url": "https://s.shopee.com.br/6q375J7EJt",
+      "rating": 5,
+      "salesCount": 1000,
+      "official": true,
+      "seller": "Garnier - Loja Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "58263135016",
       "title": "Vela De Massagem Corporal Aromática Hidratante Perfumado 100g",
       "price": 35.2,
@@ -71,6 +69,21 @@
       "rating": 5,
       "salesCount": 280,
       "seller": "laessencevelas",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "44284115757",
+      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
+      "price": 17.9,
+      "originalPrice": 24.9,
+      "discountPercent": 28.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
+      "url": "https://s.shopee.com.br/8KrvUyhBoW",
+      "rating": 4.8,
+      "salesCount": 2601,
+      "official": true,
+      "seller": "Adora ",
       "category": "Casa e organização",
       "hot": true
     },
@@ -114,7 +127,21 @@
       "rating": 4.9,
       "salesCount": 5408,
       "seller": "Amoritta Kids",
-      "category": "Pet e bebê",
+      "category": "Pet e bebê"
+    },
+    {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 88.19,
+      "originalPrice": 166.59,
+      "discountPercent": 47.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/7Afy6meWZD",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 896,
+      "seller": "Rei das Maletas",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -139,12 +166,27 @@
       "originalPrice": 56.99,
       "discountPercent": 26.3,
       "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/9AR1pHCArK",
+      "url": "https://s.shopee.com.br/3g65wKNJiD",
       "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 716,
       "seller": "caybax.br",
       "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "20997990763",
+      "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
+      "price": 15.99,
+      "originalPrice": 20.99,
+      "discountPercent": 23.8,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpm30j70y6p52",
+      "url": "https://s.shopee.com.br/7fcEhjboRO",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 732,
+      "seller": "jeffralda.br",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -161,63 +203,6 @@
       "seller": "Droga Clara",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "22094656144",
-      "title": "Kit 36 Mini Borrachas Escolares Fofas Animais Bichinhos no Pote Borracha Infantil Colecionável Papelaria Criativa",
-      "price": 15,
-      "originalPrice": 17.8,
-      "discountPercent": 15.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mwmxr3qxhrszcb",
-      "url": "https://s.shopee.com.br/50bTVHpTfZ",
-      "hasVariantPrices": true,
-      "rating": 4.5,
-      "salesCount": 388,
-      "seller": "Luxeor",
-      "category": "Presentes e papelaria"
-    },
-    {
-      "id": "20597347457",
-      "title": "Kit 2 Tênis Masculino Polo Fran Sapatênis Básico Casual Com Carteira Cinto e Relógio London",
-      "price": 67.7,
-      "originalPrice": 79.9,
-      "discountPercent": 15.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98p-ll9k0xrw95jfef",
-      "url": "https://s.shopee.com.br/1gL0tgMgF3",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 1276,
-      "official": true,
-      "seller": " MISTERBOOT",
-      "category": "Moda"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/2Lahj5Rgbu",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2738,
-      "seller": "Bliss Femme",
-      "category": "Moda"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 26.5,
-      "originalPrice": 31.9,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
-      "url": "https://s.shopee.com.br/30qOU79YNr",
-      "rating": 4.9,
-      "salesCount": 3090,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
     }
   ]
 }
