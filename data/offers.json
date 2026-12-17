@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:51:26.209Z",
+  "updatedAt": "2026-12-17T05:23:10.867Z",
   "offers": [
     {
       "id": "58261587690",
@@ -29,21 +29,6 @@
       "salesCount": 682,
       "seller": "CB Shop Brasil",
       "category": "Presentes e papelaria",
-      "hot": true
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/6fjgql6t3S",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 730,
-      "seller": "RRV Express",
-      "category": "Cozinha",
       "hot": true
     },
     {
@@ -166,7 +151,7 @@
       "originalPrice": 59.98,
       "discountPercent": 17.5,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mm1touuww0sm60",
-      "url": "https://s.shopee.com.br/7AfxRfMz7s",
+      "url": "https://s.shopee.com.br/AUwPYNSVjc",
       "rating": 4.9,
       "salesCount": 5408,
       "seller": "Amoritta Kids",
@@ -230,20 +215,6 @@
       "hot": true
     },
     {
-      "id": "19750021098",
-      "title": "Kit 50 Cabides Veludo Infantil Bebê Slim Ultra Fino Antiderrapante Antideslizante Suporte Roupas Criança Bege Resistente",
-      "price": 59.9,
-      "originalPrice": 74.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mu3vaqp4mz9db3",
-      "url": "https://s.shopee.com.br/AAJZ1D5wZv",
-      "rating": 5,
-      "salesCount": 1024,
-      "official": true,
-      "seller": "OPACOTE",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58218045069",
       "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
       "price": 19.99,
@@ -269,7 +240,8 @@
       "rating": 4.8,
       "salesCount": 919,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "25440182699",
