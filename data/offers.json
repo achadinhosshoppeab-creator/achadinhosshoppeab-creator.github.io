@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:28:35.608Z",
+  "updatedAt": "2026-12-17T07:59:54.803Z",
   "offers": [
     {
       "id": "58261587690",
@@ -29,6 +29,21 @@
       "salesCount": 682,
       "seller": "CB Shop Brasil",
       "category": "Presentes e papelaria",
+      "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/6fjgql6t3S",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 730,
+      "seller": "RRV Express",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -254,22 +269,7 @@
       "rating": 4.8,
       "salesCount": 919,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.99,
-      "discountPercent": 26.3,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/9AR1pHCArK",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 716,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
+      "category": "Beleza"
     },
     {
       "id": "20997990763",
