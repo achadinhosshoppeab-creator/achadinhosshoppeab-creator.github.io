@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:28:31.351Z",
+  "updatedAt": "2026-12-18T09:00:10.279Z",
   "offers": [
     {
       "id": "58261587690",
@@ -72,6 +72,21 @@
       "official": true,
       "seller": "Hinode ",
       "category": "Beleza"
+    },
+    {
+      "id": "58257623816",
+      "title": "Álbum Scrapbook A5 Kraft 180g Capa Dura Colagem Fotos Lettering Presente Criativo Namorado Romântico",
+      "price": 33.75,
+      "originalPrice": 71.81,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mm956xmuu6tcfe",
+      "url": "https://s.shopee.com.br/6q37ma1VTW",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 537,
+      "seller": "Customizei",
+      "category": "Presentes e papelaria",
+      "hot": true
     },
     {
       "id": "22298665204",
@@ -198,7 +213,7 @@
       "salesCount": 938,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Casa e organização"
     },
     {
       "id": "58264677672",
@@ -243,21 +258,6 @@
       "hot": true
     },
     {
-      "id": "22098082869",
-      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
-      "price": 16.95,
-      "originalPrice": 30.95,
-      "discountPercent": 45.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
-      "url": "https://s.shopee.com.br/6AnQFkkPY0",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2193,
-      "seller": "Panda Max Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "20598032089",
       "title": "Kit Toalhas de Banho Estampada Grande 140x70cm Felpuda Macia Alta Qualidade Bordada Sortida",
       "price": 26.08,
@@ -269,21 +269,6 @@
       "rating": 4.9,
       "salesCount": 7734,
       "seller": "Lojas Amo.",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "18997982042",
-      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
-      "price": 19.2,
-      "originalPrice": 30.89,
-      "discountPercent": 37.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
-      "url": "https://s.shopee.com.br/4LLmnzoYM7",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1515,
-      "seller": "Ulife.Loja.Oficial",
       "category": "Casa e organização",
       "hot": true
     },
@@ -330,6 +315,64 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/8VBL25EO0t",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 187,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
+    },
+    {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 89.09,
+      "originalPrice": 166.59,
+      "discountPercent": 46.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/7Afy6meWZD",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 917,
+      "seller": "Rei das Maletas",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23699194017",
+      "title": "Varal De Chão Varal de Apartamento Retratil Com Abas Reforçado Dobrável Aço Secalux 12kg",
+      "price": 38.6,
+      "originalPrice": 59.9,
+      "discountPercent": 35.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqf3kve1wchb4",
+      "url": "https://s.shopee.com.br/1gL1Yj6ZLc",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 1513,
+      "seller": "Big_ecommerce",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "19750021098",
+      "title": "Kit 50 Cabides Veludo Infantil Bebê Slim Ultra Fino Antiderrapante Antideslizante Suporte Roupas Criança Bege Resistente",
+      "price": 59.9,
+      "originalPrice": 74.9,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mu3vaqp4mz9db3",
+      "url": "https://s.shopee.com.br/AAJZ1D5wZv",
+      "rating": 5,
+      "salesCount": 1008,
+      "official": true,
+      "seller": "OPACOTE",
+      "category": "Casa e organização"
+    },
+    {
       "id": "58218045069",
       "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
       "price": 19.99,
@@ -354,8 +397,7 @@
       "rating": 4.9,
       "salesCount": 1991,
       "seller": "BEAUTY ON ",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "20499092615",
