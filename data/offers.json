@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:27:17.786Z",
+  "updatedAt": "2026-12-18T01:48:44.012Z",
   "offers": [
     {
       "id": "23194244914",
@@ -17,34 +17,6 @@
       "hot": true
     },
     {
-      "id": "22697502615",
-      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
-      "price": 135.92,
-      "originalPrice": 169.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
-      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
-      "rating": 4.9,
-      "salesCount": 758,
-      "official": true,
-      "seller": "Hinode ",
-      "category": "Beleza"
-    },
-    {
-      "id": "22298665204",
-      "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
-      "price": 31.9,
-      "originalPrice": 38,
-      "discountPercent": 16.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb0530cqv855a5",
-      "url": "https://s.shopee.com.br/AAJZ18qRUP",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 682,
-      "seller": "MYSHOPSITE",
-      "category": "Beleza"
-    },
-    {
       "id": "58262795578",
       "title": "Sabonete Limpeza Facial Vitamina C Antioleosidade, Remove Oleosidade e Maquiagem, Garnier Uniform & Matte 120g",
       "price": 26.9,
@@ -56,20 +28,20 @@
       "salesCount": 1063,
       "official": true,
       "seller": "Garnier - Loja Oficial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/3B9ogPvr7s",
-      "rating": 4.9,
-      "salesCount": 2407,
-      "official": true,
-      "seller": "Salon Line",
+      "id": "58264677672",
+      "title": "Batom Semi Matte Alta Pigmentação Não Transfere Acabamento Aveludado 6 Cores 3,1g Lua&Neve",
+      "price": 24.9,
+      "originalPrice": 38.91,
+      "discountPercent": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwpdf2okjxfn81",
+      "url": "https://s.shopee.com.br/30qOyGKGM9",
+      "rating": 4.8,
+      "salesCount": 190,
+      "seller": "Lua & Neve Cosméticos Loja Oficial",
       "category": "Beleza",
       "hot": true
     },
@@ -89,6 +61,20 @@
       "hot": true
     },
     {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/4qI2fUblqm",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1180,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
+    },
+    {
       "id": "18997982042",
       "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
       "price": 20.68,
@@ -104,35 +90,6 @@
       "hot": true
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/8VBL25EO0t",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 187,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/7Afy6meWZD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 917,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "58218045069",
       "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
       "price": 19.99,
@@ -144,7 +101,8 @@
       "rating": 4.8,
       "salesCount": 6410,
       "seller": "HF NOVO LTDA",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "20499092615",
@@ -159,21 +117,6 @@
       "salesCount": 815,
       "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.99,
-      "discountPercent": 26.3,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/3g65wKNJiD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 709,
-      "seller": "caybax.br",
-      "category": "Casa e organização",
       "hot": true
     },
     {
