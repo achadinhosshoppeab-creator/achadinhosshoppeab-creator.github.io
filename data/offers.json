@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:53:46.483Z",
+  "updatedAt": "2026-12-18T07:25:33.674Z",
   "offers": [
     {
       "id": "58261587690",
@@ -31,21 +31,6 @@
       "hot": true
     },
     {
-      "id": "52364763614",
-      "title": "Body Splash Natura Tododia Noz Pecã e Cacau Feminino 200ml",
-      "price": 47.45,
-      "originalPrice": 93.9,
-      "discountPercent": 49.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258s-mr1n0pofx6v9fa",
-      "url": "https://s.shopee.com.br/6AnQFn0n14",
-      "rating": 4.9,
-      "salesCount": 704,
-      "official": true,
-      "seller": "NATURA",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "22094238842",
       "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
       "price": 17.7,
@@ -61,18 +46,18 @@
       "hot": true
     },
     {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/6fjgql6t3S",
-      "hasVariantPrices": true,
+      "id": "22697502615",
+      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
+      "price": 135.92,
+      "originalPrice": 169.9,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
+      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
       "rating": 4.9,
-      "salesCount": 711,
-      "seller": "RRV Express",
-      "category": "Cozinha"
+      "salesCount": 758,
+      "official": true,
+      "seller": "Hinode ",
+      "category": "Beleza"
     },
     {
       "id": "58257623816",
@@ -101,20 +86,6 @@
       "rating": 4.9,
       "salesCount": 682,
       "seller": "MYSHOPSITE",
-      "category": "Beleza"
-    },
-    {
-      "id": "58262795578",
-      "title": "Sabonete Limpeza Facial Vitamina C Antioleosidade, Remove Oleosidade e Maquiagem, Garnier Uniform & Matte 120g",
-      "price": 26.9,
-      "originalPrice": 33.9,
-      "discountPercent": 20.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mqdg2cid73sw16",
-      "url": "https://s.shopee.com.br/6q375J7EJt",
-      "rating": 4.9,
-      "salesCount": 1063,
-      "official": true,
-      "seller": "Garnier - Loja Oficial",
       "category": "Beleza"
     },
     {
@@ -229,34 +200,6 @@
       "category": "Beleza"
     },
     {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 19.3,
-      "originalPrice": 27.89,
-      "discountPercent": 30.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/9V3sDxe5Yf",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1730,
-      "seller": "Larsul",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 19.3,
-      "originalPrice": 27.89,
-      "discountPercent": 30.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/A008oscBXo",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3491,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização"
-    },
-    {
       "id": "22098082869",
       "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
       "price": 16.95,
@@ -344,6 +287,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/8VBL25EO0t",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 187,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
+    },
+    {
       "id": "42484409473",
       "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
       "price": 89.09,
@@ -355,7 +312,8 @@
       "rating": 4.9,
       "salesCount": 917,
       "seller": "Rei das Maletas",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "23699194017",
@@ -428,20 +386,6 @@
       "category": "Beleza"
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.99,
-      "discountPercent": 26.3,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/3g65wKNJiD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 709,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
-    },
-    {
       "id": "53750943172",
       "title": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
       "price": 161.9,
@@ -496,6 +440,20 @@
       "salesCount": 2677,
       "seller": "Bliss Femme",
       "category": "Moda"
+    },
+    {
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 24.99,
+      "originalPrice": 29.89,
+      "discountPercent": 16.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
+      "url": "https://s.shopee.com.br/30qOU79YNr",
+      "rating": 4.9,
+      "salesCount": 3316,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     }
   ]
 }
