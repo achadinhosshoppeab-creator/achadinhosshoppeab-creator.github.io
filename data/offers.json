@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:16:31.126Z",
+  "updatedAt": "2026-12-18T04:47:45.418Z",
   "offers": [
     {
       "id": "58261587690",
@@ -72,21 +72,6 @@
       "official": true,
       "seller": "Hinode ",
       "category": "Beleza"
-    },
-    {
-      "id": "58257623816",
-      "title": "Álbum Scrapbook A5 Kraft 180g Capa Dura Colagem Fotos Lettering Presente Criativo Namorado Romântico",
-      "price": 33.75,
-      "originalPrice": 71.81,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mm956xmuu6tcfe",
-      "url": "https://s.shopee.com.br/6q37ma1VTW",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 537,
-      "seller": "Customizei",
-      "category": "Presentes e papelaria",
-      "hot": true
     },
     {
       "id": "22298665204",
@@ -253,7 +238,8 @@
       "rating": 4.9,
       "salesCount": 3491,
       "seller": "Life Hack Homeware",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "22098082869",
@@ -312,6 +298,48 @@
       "rating": 5,
       "salesCount": 1180,
       "seller": "nsursugar.br",
+      "category": "Beleza"
+    },
+    {
+      "id": "22698935244",
+      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
+      "price": 43.82,
+      "originalPrice": 58.09,
+      "discountPercent": 24.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
+      "url": "https://s.shopee.com.br/20xrIFMy0B",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 440,
+      "seller": "EXEED SHOPPING",
+      "category": "Eletrônicos"
+    },
+    {
+      "id": "58258580689",
+      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
+      "price": 31.91,
+      "originalPrice": 39.99,
+      "discountPercent": 20.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
+      "url": "https://s.shopee.com.br/9AR1pHd3O5",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2503,
+      "seller": "lojadecoreasy",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/8VBL25EO0t",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 187,
+      "seller": "Loja do Abençoado F",
       "category": "Beleza"
     },
     {
