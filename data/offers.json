@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:50:28.019Z",
+  "updatedAt": "2026-12-18T06:22:08.939Z",
   "offers": [
     {
       "id": "58261587690",
@@ -31,6 +31,21 @@
       "hot": true
     },
     {
+      "id": "52364763614",
+      "title": "Body Splash Natura Tododia Noz Pecã e Cacau Feminino 200ml",
+      "price": 47.45,
+      "originalPrice": 93.9,
+      "discountPercent": 49.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258s-mr1n0pofx6v9fa",
+      "url": "https://s.shopee.com.br/6AnQFn0n14",
+      "rating": 4.9,
+      "salesCount": 704,
+      "official": true,
+      "seller": "NATURA",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "22094238842",
       "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
       "price": 17.7,
@@ -44,6 +59,20 @@
       "seller": "Primacial",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/6fjgql6t3S",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 711,
+      "seller": "RRV Express",
+      "category": "Cozinha"
     },
     {
       "id": "22697502615",
@@ -113,8 +142,7 @@
       "rating": 4.9,
       "salesCount": 1744,
       "seller": "A_crosail.br",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "26992173230",
@@ -187,19 +215,6 @@
       "category": "Pet e bebê"
     },
     {
-      "id": "58264677672",
-      "title": "Batom Semi Matte Alta Pigmentação Não Transfere Acabamento Aveludado 6 Cores 3,1g Lua&Neve",
-      "price": 24.9,
-      "originalPrice": 38.91,
-      "discountPercent": 36,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwpdf2okjxfn81",
-      "url": "https://s.shopee.com.br/7VIpMgBGC2",
-      "rating": 4.8,
-      "salesCount": 190,
-      "seller": "Lua & Neve Cosméticos Loja Oficial",
-      "category": "Beleza"
-    },
-    {
       "id": "21299367155",
       "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
       "price": 19.3,
@@ -225,8 +240,7 @@
       "rating": 4.9,
       "salesCount": 3491,
       "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "22098082869",
@@ -342,6 +356,21 @@
       "salesCount": 917,
       "seller": "Rei das Maletas",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23699194017",
+      "title": "Varal De Chão Varal de Apartamento Retratil Com Abas Reforçado Dobrável Aço Secalux 12kg",
+      "price": 38.6,
+      "originalPrice": 59.9,
+      "discountPercent": 35.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqf3kve1wchb4",
+      "url": "https://s.shopee.com.br/1gL1Yj6ZLc",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 1513,
+      "seller": "Big_ecommerce",
+      "category": "Casa e organização",
       "hot": true
     },
     {
