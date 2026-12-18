@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:57:01.936Z",
+  "updatedAt": "2026-12-18T08:28:31.351Z",
   "offers": [
     {
       "id": "58261587690",
@@ -74,21 +74,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58257623816",
-      "title": "Álbum Scrapbook A5 Kraft 180g Capa Dura Colagem Fotos Lettering Presente Criativo Namorado Romântico",
-      "price": 33.75,
-      "originalPrice": 71.81,
-      "discountPercent": 53,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mm956xmuu6tcfe",
-      "url": "https://s.shopee.com.br/6q37ma1VTW",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 537,
-      "seller": "Customizei",
-      "category": "Presentes e papelaria",
-      "hot": true
-    },
-    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -142,7 +127,8 @@
       "rating": 4.9,
       "salesCount": 1744,
       "seller": "A_crosail.br",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "26992173230",
@@ -212,7 +198,7 @@
       "salesCount": 938,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Casa e organização"
+      "category": "Pet e bebê"
     },
     {
       "id": "58264677672",
@@ -226,6 +212,35 @@
       "salesCount": 190,
       "seller": "Lua & Neve Cosméticos Loja Oficial",
       "category": "Beleza"
+    },
+    {
+      "id": "21299367155",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 19.3,
+      "originalPrice": 27.89,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
+      "url": "https://s.shopee.com.br/9V3sDxe5Yf",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1730,
+      "seller": "Larsul",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "20999381894",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 19.3,
+      "originalPrice": 27.89,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
+      "url": "https://s.shopee.com.br/A008oscBXo",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3491,
+      "seller": "Life Hack Homeware",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "22098082869",
@@ -315,64 +330,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/8VBL25EO0t",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 187,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 89.09,
-      "originalPrice": 166.59,
-      "discountPercent": 46.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/7Afy6meWZD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 917,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23699194017",
-      "title": "Varal De Chão Varal de Apartamento Retratil Com Abas Reforçado Dobrável Aço Secalux 12kg",
-      "price": 38.6,
-      "originalPrice": 59.9,
-      "discountPercent": 35.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqf3kve1wchb4",
-      "url": "https://s.shopee.com.br/1gL1Yj6ZLc",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 1513,
-      "seller": "Big_ecommerce",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "19750021098",
-      "title": "Kit 50 Cabides Veludo Infantil Bebê Slim Ultra Fino Antiderrapante Antideslizante Suporte Roupas Criança Bege Resistente",
-      "price": 59.9,
-      "originalPrice": 74.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mu3vaqp4mz9db3",
-      "url": "https://s.shopee.com.br/AAJZ1D5wZv",
-      "rating": 5,
-      "salesCount": 1008,
-      "official": true,
-      "seller": "OPACOTE",
-      "category": "Casa e organização"
-    },
-    {
       "id": "58218045069",
       "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
       "price": 19.99,
@@ -397,7 +354,8 @@
       "rating": 4.9,
       "salesCount": 1991,
       "seller": "BEAUTY ON ",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "20499092615",
