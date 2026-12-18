@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:22:08.939Z",
+  "updatedAt": "2026-12-18T06:53:46.483Z",
   "offers": [
     {
       "id": "58261587690",
@@ -75,18 +75,19 @@
       "category": "Cozinha"
     },
     {
-      "id": "22697502615",
-      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
-      "price": 135.92,
-      "originalPrice": 169.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
-      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
+      "id": "58257623816",
+      "title": "Álbum Scrapbook A5 Kraft 180g Capa Dura Colagem Fotos Lettering Presente Criativo Namorado Romântico",
+      "price": 33.75,
+      "originalPrice": 71.81,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mm956xmuu6tcfe",
+      "url": "https://s.shopee.com.br/6q37ma1VTW",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 758,
-      "official": true,
-      "seller": "Hinode ",
-      "category": "Beleza"
+      "salesCount": 537,
+      "seller": "Customizei",
+      "category": "Presentes e papelaria",
+      "hot": true
     },
     {
       "id": "22298665204",
@@ -215,6 +216,19 @@
       "category": "Pet e bebê"
     },
     {
+      "id": "58264677672",
+      "title": "Batom Semi Matte Alta Pigmentação Não Transfere Acabamento Aveludado 6 Cores 3,1g Lua&Neve",
+      "price": 24.9,
+      "originalPrice": 38.91,
+      "discountPercent": 36,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwpdf2okjxfn81",
+      "url": "https://s.shopee.com.br/7VIpMgBGC2",
+      "rating": 4.8,
+      "salesCount": 190,
+      "seller": "Lua & Neve Cosméticos Loja Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "21299367155",
       "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
       "price": 19.3,
@@ -330,20 +344,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/8VBL25EO0t",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 187,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
-    },
-    {
       "id": "42484409473",
       "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
       "price": 89.09,
@@ -355,8 +355,7 @@
       "rating": 4.9,
       "salesCount": 917,
       "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "23699194017",
@@ -497,20 +496,6 @@
       "salesCount": 2677,
       "seller": "Bliss Femme",
       "category": "Moda"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 24.99,
-      "originalPrice": 29.89,
-      "discountPercent": 16.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
-      "url": "https://s.shopee.com.br/30qOU79YNr",
-      "rating": 4.9,
-      "salesCount": 3316,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
     }
   ]
 }
