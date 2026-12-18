@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:47:45.418Z",
+  "updatedAt": "2026-12-18T05:19:03.452Z",
   "offers": [
     {
       "id": "58261587690",
@@ -28,6 +28,21 @@
       "salesCount": 668,
       "seller": "CB Shop Brasil",
       "category": "Presentes e papelaria",
+      "hot": true
+    },
+    {
+      "id": "52364763614",
+      "title": "Body Splash Natura Tododia Noz Pecã e Cacau Feminino 200ml",
+      "price": 47.45,
+      "originalPrice": 93.9,
+      "discountPercent": 49.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258s-mr1n0pofx6v9fa",
+      "url": "https://s.shopee.com.br/6AnQFn0n14",
+      "rating": 4.9,
+      "salesCount": 704,
+      "official": true,
+      "seller": "NATURA",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -60,18 +75,19 @@
       "category": "Cozinha"
     },
     {
-      "id": "22697502615",
-      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
-      "price": 135.92,
-      "originalPrice": 169.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
-      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
+      "id": "58257623816",
+      "title": "Álbum Scrapbook A5 Kraft 180g Capa Dura Colagem Fotos Lettering Presente Criativo Namorado Romântico",
+      "price": 33.75,
+      "originalPrice": 71.81,
+      "discountPercent": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mm956xmuu6tcfe",
+      "url": "https://s.shopee.com.br/6q37ma1VTW",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 758,
-      "official": true,
-      "seller": "Hinode ",
-      "category": "Beleza"
+      "salesCount": 537,
+      "seller": "Customizei",
+      "category": "Presentes e papelaria",
+      "hot": true
     },
     {
       "id": "22298665204",
@@ -238,8 +254,7 @@
       "rating": 4.9,
       "salesCount": 3491,
       "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "22098082869",
@@ -301,20 +316,6 @@
       "category": "Beleza"
     },
     {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/20xrIFMy0B",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 440,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
-    },
-    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -354,8 +355,7 @@
       "rating": 4.9,
       "salesCount": 917,
       "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "23699194017",
@@ -428,20 +428,6 @@
       "category": "Beleza"
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.99,
-      "discountPercent": 26.3,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/3g65wKNJiD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 709,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
-    },
-    {
       "id": "53750943172",
       "title": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
       "price": 161.9,
@@ -482,20 +468,6 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/2Lahj5Rgbu",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2677,
-      "seller": "Bliss Femme",
-      "category": "Moda"
     },
     {
       "id": "55066852442",
