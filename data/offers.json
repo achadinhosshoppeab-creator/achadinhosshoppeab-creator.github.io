@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:27:09.020Z",
+  "updatedAt": "2026-12-19T07:58:30.958Z",
   "offers": [
     {
       "id": "58261587690",
@@ -16,6 +16,20 @@
       "category": "Beleza"
     },
     {
+      "id": "58264924288",
+      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
+      "price": 15.98,
+      "originalPrice": 22.98,
+      "discountPercent": 30.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
+      "url": "https://s.shopee.com.br/2qWzgZWoPG",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1138,
+      "seller": "Cat Company",
+      "category": "Beleza"
+    },
+    {
       "id": "22094238842",
       "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
       "price": 17.7,
@@ -29,6 +43,20 @@
       "seller": "Primacial",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/6fjgql6t3S",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 717,
+      "seller": "RRV Express",
+      "category": "Cozinha"
     },
     {
       "id": "58221218066",
@@ -171,7 +199,7 @@
       "salesCount": 894,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Casa e organização"
+      "category": "Pet e bebê"
     },
     {
       "id": "20998201587",
@@ -304,6 +332,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/8VBL25EO0t",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 183,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
+    },
+    {
       "id": "42484409473",
       "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
       "price": 88.19,
@@ -429,6 +471,20 @@
       "salesCount": 823,
       "seller": "M.A DECOR ",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/2Lahj5Rgbu",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2661,
+      "seller": "Bliss Femme",
+      "category": "Moda"
     },
     {
       "id": "55066852442",
