@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:35:51.617Z",
+  "updatedAt": "2026-12-19T11:05:56.707Z",
   "offers": [
     {
       "id": "22094238842",
@@ -32,20 +32,6 @@
       "hot": true
     },
     {
-      "id": "22697502615",
-      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
-      "price": 135.92,
-      "originalPrice": 169.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
-      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
-      "rating": 4.9,
-      "salesCount": 728,
-      "official": true,
-      "seller": "Hinode ",
-      "category": "Beleza"
-    },
-    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -57,7 +43,8 @@
       "rating": 4.9,
       "salesCount": 638,
       "seller": "MYSHOPSITE",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "21678240017",
@@ -100,66 +87,8 @@
       "salesCount": 184,
       "official": true,
       "seller": "Lumiss",
-      "category": "Moda"
-    },
-    {
-      "id": "22894246754",
-      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
-      "price": 34.7,
-      "originalPrice": 43.54,
-      "discountPercent": 20.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
-      "url": "https://s.shopee.com.br/907bfJ726q",
-      "rating": 4.7,
-      "salesCount": 2651,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
+      "category": "Moda",
       "hot": true
-    },
-    {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/2gDaE0eEZK",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 894,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/4qI2fUblqm",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1164,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
-    },
-    {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/20xrIFMy0B",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 426,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
     },
     {
       "id": "58258580689",
@@ -192,21 +121,6 @@
       "hot": true
     },
     {
-      "id": "51416868843",
-      "title": "Geléia de Vaselina Vasenol Original 100g",
-      "price": 28.49,
-      "originalPrice": 39.57,
-      "discountPercent": 28,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825an-mseoa61r3imddf",
-      "url": "https://s.shopee.com.br/1gL0vpHhBr",
-      "rating": 5,
-      "salesCount": 532,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "58264328606",
       "title": "KIT 2 MESAS DE CABECEIRA NICHO ORGANIZADOR +ENCOSTO DE CAMA PAINEL FRISADO MDF",
       "price": 149.9,
@@ -218,21 +132,8 @@
       "rating": 4.7,
       "salesCount": 823,
       "seller": "M.A DECOR ",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 24.99,
-      "originalPrice": 29.89,
-      "discountPercent": 16.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
-      "url": "https://s.shopee.com.br/9fNKYqWTRs",
-      "rating": 4.9,
-      "salesCount": 3828,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
+      "category": "Casa e organização",
+      "hot": true
     }
   ]
 }
