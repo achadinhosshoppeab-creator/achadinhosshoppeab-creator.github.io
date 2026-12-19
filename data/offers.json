@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-19T01:49:49.839Z",
+  "updatedAt": "2026-12-19T02:11:18.710Z",
   "offers": [
     {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/1LiAV2l6F0",
+      "id": "58221218066",
+      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
+      "price": 27.98,
+      "originalPrice": 79.94,
+      "discountPercent": 65,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
+      "url": "https://s.shopee.com.br/7pvgNKygj9",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1024,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza",
+      "salesCount": 667,
+      "seller": "CB Shop Brasil",
+      "category": "Presentes e papelaria",
       "hot": true
     },
     {
@@ -32,19 +32,18 @@
       "hot": true
     },
     {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/6fjgql6t3S",
-      "hasVariantPrices": true,
+      "id": "22697502615",
+      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
+      "price": 135.92,
+      "originalPrice": 169.9,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
+      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
       "rating": 4.9,
-      "salesCount": 717,
-      "seller": "RRV Express",
-      "category": "Cozinha",
-      "hot": true
+      "salesCount": 728,
+      "official": true,
+      "seller": "Hinode ",
+      "category": "Beleza"
     },
     {
       "id": "22298665204",
@@ -58,6 +57,20 @@
       "rating": 4.9,
       "salesCount": 638,
       "seller": "MYSHOPSITE",
+      "category": "Beleza"
+    },
+    {
+      "id": "21678240017",
+      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+      "price": 33.52,
+      "originalPrice": 39.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
+      "url": "https://s.shopee.com.br/2qWyHbX6f8",
+      "rating": 4.9,
+      "salesCount": 12524,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
       "category": "Beleza"
     },
     {
@@ -104,34 +117,6 @@
       "hot": true
     },
     {
-      "id": "23898670446",
-      "title": "KIT 3 Blusas Feminina Manga Longa Cacharrel Confortável Básico Gola Alta",
-      "price": 34.9,
-      "originalPrice": 46.9,
-      "discountPercent": 25.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfes7idiiy9wa2",
-      "url": "https://s.shopee.com.br/8poBQrHjtz",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 2099,
-      "seller": "WM FASHION",
-      "category": "Moda"
-    },
-    {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/3B9ogPvr7s",
-      "rating": 4.9,
-      "salesCount": 2350,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza"
-    },
-    {
       "id": "52311303643",
       "title": "BODY SPLASH MASCULINO VIBRATION 200ML - PRIMACIAL PERFUME CÍTRICO",
       "price": 36.47,
@@ -146,6 +131,21 @@
       "category": "Beleza"
     },
     {
+      "id": "23793592187",
+      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
+      "price": 15.35,
+      "originalPrice": 21.06,
+      "discountPercent": 27.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
+      "url": "https://s.shopee.com.br/2gDaE0eEZK",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 894,
+      "official": true,
+      "seller": "Pet Charm",
+      "category": "Casa e organização"
+    },
+    {
       "id": "20998201587",
       "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
       "price": 54.52,
@@ -157,6 +157,35 @@
       "rating": 4.8,
       "salesCount": 558,
       "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "21299367155",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 19.3,
+      "originalPrice": 27.89,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
+      "url": "https://s.shopee.com.br/9V3sDxe5Yf",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1644,
+      "seller": "Larsul",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "20999381894",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 19.3,
+      "originalPrice": 27.89,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
+      "url": "https://s.shopee.com.br/A008oscBXo",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3474,
+      "seller": "Life Hack Homeware",
       "category": "Casa e organização",
       "hot": true
     },
@@ -205,18 +234,18 @@
       "category": "Beleza"
     },
     {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/20xrIFMy0B",
+      "id": "22499534433",
+      "title": "82 Peças Jogo de Pesca Magnético de Madeira, Brinquedo Educativo Montessori, Presente Criativo para Crianças",
+      "price": 25.9,
+      "originalPrice": 32.9,
+      "discountPercent": 21.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mp94pojanls53b",
+      "url": "https://s.shopee.com.br/6q39BV2Ukr",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 426,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
+      "salesCount": 229,
+      "seller": "MEDOOSIGL",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "58258580689",
@@ -276,18 +305,18 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "58218045069",
-      "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
-      "price": 19.99,
-      "originalPrice": 23.99,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258t-mtby17vjhkaq23",
-      "url": "https://s.shopee.com.br/9KkS1gzudj",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 6233,
-      "seller": "HF NOVO LTDA",
-      "category": "Casa e organização"
+      "id": "16292030564",
+      "title": "Mini Teclado Air Mouse Controle Remoto Sem Fio 2.4GHz para Smart TV Box Android PC Projetor",
+      "price": 40.99,
+      "originalPrice": 60.28,
+      "discountPercent": 32,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822wo-mia540xe2xhc0d",
+      "url": "https://s.shopee.com.br/3g67PiDbV6",
+      "rating": 4.7,
+      "salesCount": 656,
+      "official": true,
+      "seller": "MAXMAY",
+      "category": "Eletrônicos"
     },
     {
       "id": "20499092615",
@@ -302,6 +331,20 @@
       "salesCount": 750,
       "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.99,
+      "discountPercent": 26.3,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/BWFFGw8A8",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 699,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     },
     {
       "id": "53750943172",
@@ -330,6 +373,20 @@
       "salesCount": 686,
       "seller": "jeffralda.br",
       "category": "Cozinha"
+    },
+    {
+      "id": "58264328606",
+      "title": "KIT 2 MESAS DE CABECEIRA NICHO ORGANIZADOR +ENCOSTO DE CAMA PAINEL FRISADO MDF",
+      "price": 149.9,
+      "originalPrice": 199.87,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mwsu5lh4gx6r85",
+      "url": "https://s.shopee.com.br/AKd1M28GSi",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 823,
+      "seller": "M.A DECOR ",
+      "category": "Casa e organização"
     },
     {
       "id": "22394455386",
