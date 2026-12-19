@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-19T04:18:36.202Z",
+  "updatedAt": "2026-12-19T04:50:07.191Z",
   "offers": [
-    {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/1LiAV2l6F0",
-      "rating": 4.9,
-      "salesCount": 1024,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza"
-    },
     {
       "id": "58264924288",
       "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
@@ -42,6 +28,21 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/6fjgql6t3S",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 717,
+      "seller": "RRV Express",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -145,20 +146,6 @@
       "hot": true
     },
     {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/3B9ogPvr7s",
-      "rating": 4.9,
-      "salesCount": 2350,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza"
-    },
-    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -185,7 +172,7 @@
       "salesCount": 894,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Casa e organização"
+      "category": "Pet e bebê"
     },
     {
       "id": "20998201587",
@@ -318,21 +305,6 @@
       "category": "Beleza"
     },
     {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/7Afy6meWZD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 928,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "20899761631",
       "title": "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria",
       "price": 101.92,
@@ -429,20 +401,6 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza"
-    },
-    {
-      "id": "58264328606",
-      "title": "KIT 2 MESAS DE CABECEIRA NICHO ORGANIZADOR +ENCOSTO DE CAMA PAINEL FRISADO MDF",
-      "price": 149.9,
-      "originalPrice": 199.87,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mwsu5lh4gx6r85",
-      "url": "https://s.shopee.com.br/AKd1M28GSi",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 823,
-      "seller": "M.A DECOR ",
-      "category": "Casa e organização"
     },
     {
       "id": "22394455386",
