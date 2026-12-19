@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-19T04:50:07.191Z",
+  "updatedAt": "2026-12-19T05:21:26.610Z",
   "offers": [
+    {
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/1LiAV2l6F0",
+      "rating": 4.9,
+      "salesCount": 1024,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "58264924288",
       "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
@@ -16,21 +31,6 @@
       "category": "Beleza"
     },
     {
-      "id": "22094238842",
-      "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-      "price": 17.7,
-      "originalPrice": 24.9,
-      "discountPercent": 28.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-      "url": "https://s.shopee.com.br/gSThgLjAV",
-      "rating": 4.8,
-      "salesCount": 12941,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "23194244914",
       "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
       "price": 15.9,
@@ -42,8 +42,7 @@
       "rating": 4.9,
       "salesCount": 717,
       "seller": "RRV Express",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
     },
     {
       "id": "58221218066",
@@ -146,6 +145,20 @@
       "hot": true
     },
     {
+      "id": "26992173230",
+      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
+      "price": 29.4,
+      "originalPrice": 37.5,
+      "discountPercent": 21.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
+      "url": "https://s.shopee.com.br/3B9ogPvr7s",
+      "rating": 4.9,
+      "salesCount": 2350,
+      "official": true,
+      "seller": "Salon Line",
+      "category": "Beleza"
+    },
+    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -172,7 +185,7 @@
       "salesCount": 894,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Casa e organização"
     },
     {
       "id": "20998201587",
@@ -249,6 +262,20 @@
       "hot": true
     },
     {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/4qI2fUblqm",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1164,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
+    },
+    {
       "id": "22698935244",
       "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
       "price": 43.82,
@@ -305,6 +332,21 @@
       "category": "Beleza"
     },
     {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 88.19,
+      "originalPrice": 166.59,
+      "discountPercent": 47.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/7Afy6meWZD",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 928,
+      "seller": "Rei das Maletas",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "20899761631",
       "title": "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria",
       "price": 101.92,
@@ -333,20 +375,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "58218045069",
-      "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
-      "price": 19.99,
-      "originalPrice": 23.99,
-      "discountPercent": 16.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258t-mtby17vjhkaq23",
-      "url": "https://s.shopee.com.br/9KkS1gzudj",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 6233,
-      "seller": "HF NOVO LTDA",
-      "category": "Casa e organização"
-    },
-    {
       "id": "20499092615",
       "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
       "price": 29.99,
@@ -359,20 +387,6 @@
       "salesCount": 750,
       "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.99,
-      "discountPercent": 26.3,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/BWFFGw8A8",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 699,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
     },
     {
       "id": "20997990763",
@@ -401,6 +415,20 @@
       "official": true,
       "seller": "Droga Clara",
       "category": "Beleza"
+    },
+    {
+      "id": "58264328606",
+      "title": "KIT 2 MESAS DE CABECEIRA NICHO ORGANIZADOR +ENCOSTO DE CAMA PAINEL FRISADO MDF",
+      "price": 149.9,
+      "originalPrice": 199.87,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mwsu5lh4gx6r85",
+      "url": "https://s.shopee.com.br/AKd1M28GSi",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 823,
+      "seller": "M.A DECOR ",
+      "category": "Casa e organização"
     },
     {
       "id": "22394455386",
