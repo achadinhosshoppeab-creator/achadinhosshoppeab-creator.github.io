@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T03:46:53.238Z",
+  "updatedAt": "2026-12-19T04:18:36.202Z",
   "offers": [
+    {
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/1LiAV2l6F0",
+      "rating": 4.9,
+      "salesCount": 1024,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza"
+    },
     {
       "id": "58264924288",
       "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
@@ -29,20 +43,6 @@
       "seller": "Primacial",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/6fjgql6t3S",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 717,
-      "seller": "RRV Express",
-      "category": "Cozinha"
     },
     {
       "id": "58221218066",
@@ -185,7 +185,7 @@
       "salesCount": 894,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Casa e organização"
     },
     {
       "id": "20998201587",
@@ -262,18 +262,18 @@
       "hot": true
     },
     {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/4qI2fUblqm",
+      "id": "22698935244",
+      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
+      "price": 43.82,
+      "originalPrice": 58.09,
+      "discountPercent": 24.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
+      "url": "https://s.shopee.com.br/20xrIFMy0B",
       "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1164,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
+      "rating": 4.9,
+      "salesCount": 426,
+      "seller": "EXEED SHOPPING",
+      "category": "Eletrônicos"
     },
     {
       "id": "22499534433",
@@ -403,6 +403,20 @@
       "category": "Casa e organização"
     },
     {
+      "id": "20997990763",
+      "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
+      "price": 15.99,
+      "originalPrice": 20.99,
+      "discountPercent": 23.8,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpm30j70y6p52",
+      "url": "https://s.shopee.com.br/7fcEhjboRO",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 686,
+      "seller": "jeffralda.br",
+      "category": "Cozinha"
+    },
+    {
       "id": "51416868843",
       "title": "Geléia de Vaselina Vasenol Original 100g",
       "price": 28.49,
@@ -429,6 +443,20 @@
       "salesCount": 823,
       "seller": "M.A DECOR ",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/2Lahj5Rgbu",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2661,
+      "seller": "Bliss Femme",
+      "category": "Moda"
     },
     {
       "id": "55066852442",
