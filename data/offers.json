@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-19T09:33:00.471Z",
+  "updatedAt": "2026-12-19T10:03:09.585Z",
   "offers": [
+    {
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/1LiAV2l6F0",
+      "rating": 4.9,
+      "salesCount": 1024,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "22094238842",
       "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
@@ -14,21 +29,6 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58221218066",
-      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
-      "price": 35.99,
-      "originalPrice": 85.69,
-      "discountPercent": 58,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
-      "url": "https://s.shopee.com.br/7pvgNKygj9",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 667,
-      "seller": "CB Shop Brasil",
-      "category": "Presentes e papelaria",
       "hot": true
     },
     {
@@ -57,7 +57,8 @@
       "salesCount": 12524,
       "official": true,
       "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "41278843530",
@@ -86,51 +87,7 @@
       "salesCount": 2651,
       "official": true,
       "seller": "Primacial",
-      "category": "Beleza"
-    },
-    {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/2gDaE0eEZK",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 894,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Pet e bebê"
-    },
-    {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 19.3,
-      "originalPrice": 27.89,
-      "discountPercent": 30.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/9V3sDxe5Yf",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1644,
-      "seller": "Larsul",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 19.3,
-      "originalPrice": 27.89,
-      "discountPercent": 30.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/A008oscBXo",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3474,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -164,77 +121,6 @@
       "hot": true
     },
     {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/20xrIFMy0B",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 426,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
-    },
-    {
-      "id": "22499534433",
-      "title": "82 Peças Jogo de Pesca Magnético de Madeira, Brinquedo Educativo Montessori, Presente Criativo para Crianças",
-      "price": 25.9,
-      "originalPrice": 32.9,
-      "discountPercent": 21.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mp94pojanls53b",
-      "url": "https://s.shopee.com.br/6q39BV2Ukr",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 229,
-      "seller": "MEDOOSIGL",
-      "category": "Presentes e papelaria"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/7Afy6meWZD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 928,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "20899761631",
-      "title": "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria",
-      "price": 101.92,
-      "originalPrice": 119.99,
-      "discountPercent": 15.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-manzmd5jc0l56b",
-      "url": "https://s.shopee.com.br/907bd60mOw",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2411,
-      "seller": "INTER VARIEDADES",
-      "category": "Eletrônicos"
-    },
-    {
-      "id": "16292030564",
-      "title": "Mini Teclado Air Mouse Controle Remoto Sem Fio 2.4GHz para Smart TV Box Android PC Projetor",
-      "price": 40.99,
-      "originalPrice": 60.28,
-      "discountPercent": 32,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822wo-mia540xe2xhc0d",
-      "url": "https://s.shopee.com.br/3g67PiDbV6",
-      "rating": 4.7,
-      "salesCount": 656,
-      "official": true,
-      "seller": "MAXMAY",
-      "category": "Eletrônicos"
-    },
-    {
       "id": "58218045069",
       "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
       "price": 19.99,
@@ -249,48 +135,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "20499092615",
-      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 29.99,
-      "originalPrice": 40.99,
-      "discountPercent": 26.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mp51i7w3hts6c7",
-      "url": "https://s.shopee.com.br/5qAZrIhdjH",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 750,
-      "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.99,
-      "discountPercent": 26.3,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/BWFFGw8A8",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 699,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "20997990763",
-      "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
-      "price": 15.99,
-      "originalPrice": 20.99,
-      "discountPercent": 23.8,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpm30j70y6p52",
-      "url": "https://s.shopee.com.br/7fcEhjboRO",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 686,
-      "seller": "jeffralda.br",
-      "category": "Cozinha"
-    },
-    {
       "id": "51416868843",
       "title": "Geléia de Vaselina Vasenol Original 100g",
       "price": 28.49,
@@ -302,7 +146,8 @@
       "salesCount": 532,
       "official": true,
       "seller": "Droga Clara",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     }
   ]
 }
