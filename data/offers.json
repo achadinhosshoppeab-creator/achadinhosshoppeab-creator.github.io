@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-19T00:43:38.369Z",
+  "updatedAt": "2026-12-19T01:05:06.701Z",
   "offers": [
+    {
+      "id": "58221218066",
+      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
+      "price": 27.98,
+      "originalPrice": 79.94,
+      "discountPercent": 65,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
+      "url": "https://s.shopee.com.br/7pvgNKygj9",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 667,
+      "seller": "CB Shop Brasil",
+      "category": "Presentes e papelaria",
+      "hot": true
+    },
     {
       "id": "22094238842",
       "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
@@ -32,20 +47,6 @@
       "hot": true
     },
     {
-      "id": "22697502615",
-      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
-      "price": 135.92,
-      "originalPrice": 169.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
-      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
-      "rating": 4.9,
-      "salesCount": 728,
-      "official": true,
-      "seller": "Hinode ",
-      "category": "Beleza"
-    },
-    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -75,76 +76,34 @@
       "hot": true
     },
     {
-      "id": "23598365903",
-      "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
-      "price": 88.13,
-      "originalPrice": 114.49,
-      "discountPercent": 23,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
-      "url": "https://s.shopee.com.br/907bdAqIod",
-      "rating": 4.9,
-      "salesCount": 91,
-      "official": true,
-      "seller": "Lumiss",
-      "category": "Moda"
-    },
-    {
-      "id": "4158008477",
-      "title": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
-      "price": 73.22,
-      "originalPrice": 94.89,
-      "discountPercent": 22.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
-      "url": "https://s.shopee.com.br/6fjgqszBYL",
-      "rating": 4.9,
-      "salesCount": 184,
-      "official": true,
-      "seller": "Lumiss",
-      "category": "Moda"
-    },
-    {
-      "id": "22894246754",
-      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
-      "price": 29.67,
-      "originalPrice": 43.54,
-      "discountPercent": 31.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
-      "url": "https://s.shopee.com.br/907bfJ726q",
-      "rating": 4.7,
-      "salesCount": 2651,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "52311303643",
-      "title": "BODY SPLASH MASCULINO VIBRATION 200ML - PRIMACIAL PERFUME CÍTRICO",
-      "price": 36.47,
-      "originalPrice": 45.16,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mukmdt0ea1hec7",
-      "url": "https://s.shopee.com.br/qltwIc7g2",
-      "rating": 4.8,
-      "salesCount": 5891,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/4qI2fUblqm",
+      "id": "23898670446",
+      "title": "KIT 3 Blusas Feminina Manga Longa Cacharrel Confortável Básico Gola Alta",
+      "price": 34.9,
+      "originalPrice": 46.9,
+      "discountPercent": 25.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfes7idiiy9wa2",
+      "url": "https://s.shopee.com.br/8poBQrHjtz",
       "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1164,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
+      "rating": 4.7,
+      "salesCount": 2099,
+      "seller": "WM FASHION",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "26992173230",
+      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
+      "price": 29.4,
+      "originalPrice": 37.5,
+      "discountPercent": 21.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
+      "url": "https://s.shopee.com.br/3B9ogPvr7s",
+      "rating": 4.9,
+      "salesCount": 2350,
+      "official": true,
+      "seller": "Salon Line",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "22698935244",
@@ -158,8 +117,21 @@
       "rating": 4.9,
       "salesCount": 426,
       "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos",
-      "hot": true
+      "category": "Eletrônicos"
+    },
+    {
+      "id": "22499534433",
+      "title": "82 Peças Jogo de Pesca Magnético de Madeira, Brinquedo Educativo Montessori, Presente Criativo para Crianças",
+      "price": 25.9,
+      "originalPrice": 32.9,
+      "discountPercent": 21.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mp94pojanls53b",
+      "url": "https://s.shopee.com.br/6q39BV2Ukr",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 229,
+      "seller": "MEDOOSIGL",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "58258580689",
@@ -177,18 +149,19 @@
       "hot": true
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/8VBL25EO0t",
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 89.09,
+      "originalPrice": 166.59,
+      "discountPercent": 46.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/7Afy6meWZD",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 183,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
+      "salesCount": 928,
+      "seller": "Rei das Maletas",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "20899761631",
@@ -203,35 +176,6 @@
       "salesCount": 2411,
       "seller": "INTER VARIEDADES",
       "category": "Eletrônicos"
-    },
-    {
-      "id": "20499092615",
-      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 29.99,
-      "originalPrice": 40.99,
-      "discountPercent": 26.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mp51i7w3hts6c7",
-      "url": "https://s.shopee.com.br/5qAZrIhdjH",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 750,
-      "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/2Lahj5Rgbu",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2661,
-      "seller": "Bliss Femme",
-      "category": "Moda"
     }
   ]
 }
