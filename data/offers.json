@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:27:37.105Z",
+  "updatedAt": "2026-12-19T01:49:49.839Z",
   "offers": [
     {
       "id": "58261587690",
@@ -14,21 +14,6 @@
       "official": true,
       "seller": "Zencial",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58221218066",
-      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
-      "price": 27.98,
-      "originalPrice": 79.94,
-      "discountPercent": 65,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
-      "url": "https://s.shopee.com.br/7pvgNKygj9",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 667,
-      "seller": "CB Shop Brasil",
-      "category": "Presentes e papelaria",
       "hot": true
     },
     {
@@ -62,20 +47,6 @@
       "hot": true
     },
     {
-      "id": "22697502615",
-      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
-      "price": 135.92,
-      "originalPrice": 169.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
-      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
-      "rating": 4.9,
-      "salesCount": 728,
-      "official": true,
-      "seller": "Hinode ",
-      "category": "Beleza"
-    },
-    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -87,20 +58,6 @@
       "rating": 4.9,
       "salesCount": 638,
       "seller": "MYSHOPSITE",
-      "category": "Beleza"
-    },
-    {
-      "id": "21678240017",
-      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
-      "price": 33.52,
-      "originalPrice": 39.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
-      "url": "https://s.shopee.com.br/2qWyHbX6f8",
-      "rating": 4.9,
-      "salesCount": 12524,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
       "category": "Beleza"
     },
     {
@@ -158,8 +115,7 @@
       "rating": 4.7,
       "salesCount": 2099,
       "seller": "WM FASHION",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "26992173230",
@@ -190,18 +146,63 @@
       "category": "Beleza"
     },
     {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/2gDaE0eEZK",
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/8VBL28v29z",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 558,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 30.95,
+      "discountPercent": 45.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/6AnQFkkPY0",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 894,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "salesCount": 2217,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 30.89,
+      "discountPercent": 37.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/4LLmnzoYM7",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1462,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/4qI2fUblqm",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1164,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
     },
     {
       "id": "22698935244",
@@ -218,20 +219,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "22499534433",
-      "title": "82 Peças Jogo de Pesca Magnético de Madeira, Brinquedo Educativo Montessori, Presente Criativo para Crianças",
-      "price": 25.9,
-      "originalPrice": 32.9,
-      "discountPercent": 21.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mp94pojanls53b",
-      "url": "https://s.shopee.com.br/6q39BV2Ukr",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 229,
-      "seller": "MEDOOSIGL",
-      "category": "Presentes e papelaria"
-    },
-    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -244,6 +231,20 @@
       "salesCount": 2489,
       "seller": "lojadecoreasy",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/8VBL25EO0t",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 183,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
     },
     {
       "id": "42484409473",
@@ -275,21 +276,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "16292030564",
-      "title": "Mini Teclado Air Mouse Controle Remoto Sem Fio 2.4GHz para Smart TV Box Android PC Projetor",
-      "price": 40.99,
-      "originalPrice": 60.28,
-      "discountPercent": 32,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822wo-mia540xe2xhc0d",
-      "url": "https://s.shopee.com.br/3g67PiDbV6",
-      "rating": 4.7,
-      "salesCount": 656,
-      "official": true,
-      "seller": "MAXMAY",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
       "id": "58218045069",
       "title": "Kit 6 Blocos Sanitários para Caixa Acoplada Pedra Azul Limpeza Profunda Anti-Odor",
       "price": 19.99,
@@ -318,20 +304,6 @@
       "category": "Beleza"
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.99,
-      "discountPercent": 26.3,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/BWFFGw8A8",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 699,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
-    },
-    {
       "id": "53750943172",
       "title": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
       "price": 161.9,
@@ -358,6 +330,20 @@
       "salesCount": 686,
       "seller": "jeffralda.br",
       "category": "Cozinha"
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/2Lahj5Rgbu",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2661,
+      "seller": "Bliss Femme",
+      "category": "Moda"
     }
   ]
 }
