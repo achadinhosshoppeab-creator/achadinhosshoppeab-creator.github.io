@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T17:33:33.239Z",
+  "updatedAt": "2026-12-19T17:55:38.030Z",
   "offers": [
+    {
+      "id": "58263519901",
+      "title": "Kit Capilar Óleo Extraordinário NEW HAIR Profissional 1L Salão + Óleo Extraordinário 100ml NEW HAIR",
+      "price": 63.9,
+      "originalPrice": 127.8,
+      "discountPercent": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mq5h5h1rfkeaf1",
+      "url": "https://s.shopee.com.br/A00CZwzuYe",
+      "rating": 4.9,
+      "salesCount": 648,
+      "seller": "Bela Beleza Oficial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "58261587690",
       "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
@@ -32,6 +46,50 @@
       "hot": true
     },
     {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/6fjgql6t3S",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 717,
+      "seller": "RRV Express",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "58221218066",
+      "title": "Kit Enfeite Natalino de Parede para Interruptor Presente de Natal Decoração Criativa",
+      "price": 35.99,
+      "originalPrice": 85.69,
+      "discountPercent": 58,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-munj2nk2cni8f3",
+      "url": "https://s.shopee.com.br/7pvgNKygj9",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 667,
+      "seller": "CB Shop Brasil",
+      "category": "Presentes e papelaria",
+      "hot": true
+    },
+    {
+      "id": "22697502615",
+      "title": "Perfume Masculino Lattitude Brave Hinode 100ml",
+      "price": 135.92,
+      "originalPrice": 169.9,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mwsy6zmj7f9d11",
+      "url": "https://s.shopee.com.br/6VQGeP4Ovr",
+      "rating": 4.9,
+      "salesCount": 728,
+      "official": true,
+      "seller": "Hinode ",
+      "category": "Beleza"
+    },
+    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -43,6 +101,20 @@
       "rating": 4.9,
       "salesCount": 638,
       "seller": "MYSHOPSITE",
+      "category": "Beleza"
+    },
+    {
+      "id": "21678240017",
+      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+      "price": 33.52,
+      "originalPrice": 39.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
+      "url": "https://s.shopee.com.br/2qWyHbX6f8",
+      "rating": 4.9,
+      "salesCount": 12524,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
       "category": "Beleza"
     },
     {
@@ -61,49 +133,32 @@
       "hot": true
     },
     {
-      "id": "22098082869",
-      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
-      "price": 16.95,
-      "originalPrice": 30.95,
-      "discountPercent": 45.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
-      "url": "https://s.shopee.com.br/6AnQFkkPY0",
+      "id": "22698935244",
+      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
+      "price": 43.82,
+      "originalPrice": 58.09,
+      "discountPercent": 24.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
+      "url": "https://s.shopee.com.br/20xrIFMy0B",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 2217,
-      "seller": "Panda Max Brasil",
-      "category": "Casa e organização",
-      "hot": true
+      "salesCount": 426,
+      "seller": "EXEED SHOPPING",
+      "category": "Eletrônicos"
     },
     {
-      "id": "18997982042",
-      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
-      "price": 19.2,
-      "originalPrice": 30.89,
-      "discountPercent": 37.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
-      "url": "https://s.shopee.com.br/4LLmnzoYM7",
+      "id": "22499534433",
+      "title": "82 Peças Jogo de Pesca Magnético de Madeira, Brinquedo Educativo Montessori, Presente Criativo para Crianças",
+      "price": 25.9,
+      "originalPrice": 32.9,
+      "discountPercent": 21.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mp94pojanls53b",
+      "url": "https://s.shopee.com.br/6q39BV2Ukr",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1462,
-      "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/4qI2fUblqm",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1164,
-      "seller": "nsursugar.br",
-      "category": "Beleza",
-      "hot": true
+      "salesCount": 229,
+      "seller": "MEDOOSIGL",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "20499092615",
@@ -121,6 +176,21 @@
       "hot": true
     },
     {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.99,
+      "discountPercent": 26.3,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/BWFFGw8A8",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 699,
+      "seller": "caybax.br",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "20997990763",
       "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
       "price": 15.99,
@@ -131,8 +201,35 @@
       "rating": 4.9,
       "salesCount": 686,
       "seller": "jeffralda.br",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
+    },
+    {
+      "id": "58264328606",
+      "title": "KIT 2 MESAS DE CABECEIRA NICHO ORGANIZADOR +ENCOSTO DE CAMA PAINEL FRISADO MDF",
+      "price": 149.9,
+      "originalPrice": 199.87,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mwsu5lh4gx6r85",
+      "url": "https://s.shopee.com.br/AKd1M28GSi",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 823,
+      "seller": "M.A DECOR ",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 24.99,
+      "originalPrice": 29.89,
+      "discountPercent": 16.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
+      "url": "https://s.shopee.com.br/AAJcmFzHDh",
+      "rating": 4.9,
+      "salesCount": 3828,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     }
   ]
 }
