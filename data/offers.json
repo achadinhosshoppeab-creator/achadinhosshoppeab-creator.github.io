@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T07:27:10.740Z",
+  "updatedAt": "2026-12-20T07:57:59.885Z",
   "offers": [
+    {
+      "id": "58263519901",
+      "title": "Kit Capilar Óleo Extraordinário NEW HAIR Profissional 1L Salão + Óleo Extraordinário 100ml NEW HAIR",
+      "price": 63.9,
+      "originalPrice": 127.8,
+      "discountPercent": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mq5h5h1rfkeaf1",
+      "url": "https://s.shopee.com.br/5VXoHJRk4m",
+      "rating": 4.9,
+      "salesCount": 544,
+      "seller": "Bela Beleza Oficial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "58261587690",
       "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
@@ -30,6 +44,20 @@
       "seller": "Primacial",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/1W1fVrwaqn",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 713,
+      "seller": "RRV Express",
+      "category": "Cozinha"
     },
     {
       "id": "22298665204",
@@ -158,6 +186,20 @@
       "category": "Beleza"
     },
     {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/6fjlfNpJ3d",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 586,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização"
+    },
+    {
       "id": "21299367155",
       "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
       "price": 19.3,
@@ -246,20 +288,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "58258580689",
-      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
-      "price": 31.91,
-      "originalPrice": 39.99,
-      "discountPercent": 20.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
-      "url": "https://s.shopee.com.br/40j0WYmwn8",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2464,
-      "seller": "lojadecoreasy",
-      "category": "Casa e organização"
-    },
-    {
       "id": "22398906461",
       "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
       "price": 15.3,
@@ -272,21 +300,6 @@
       "salesCount": 183,
       "seller": "Loja do Abençoado F",
       "category": "Beleza"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 89.99,
-      "originalPrice": 166.59,
-      "discountPercent": 46,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/60U4s6BP20",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 944,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
     },
     {
       "id": "20899761631",
@@ -345,6 +358,20 @@
       "category": "Pet e bebê"
     },
     {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.89,
+      "discountPercent": 26.2,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/BWFFGw8A8",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 680,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
+    },
+    {
       "id": "20997990763",
       "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
       "price": 15.99,
@@ -398,6 +425,20 @@
       "salesCount": 2620,
       "seller": "Bliss Femme",
       "category": "Moda"
+    },
+    {
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 24.99,
+      "originalPrice": 29.89,
+      "discountPercent": 16.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
+      "url": "https://s.shopee.com.br/5LEO50SNPl",
+      "rating": 4.9,
+      "salesCount": 4521,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     }
   ]
 }
