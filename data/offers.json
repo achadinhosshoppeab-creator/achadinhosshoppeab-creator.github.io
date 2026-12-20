@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:43:10.242Z",
+  "updatedAt": "2026-12-20T03:14:23.714Z",
   "offers": [
     {
       "id": "58263519901",
@@ -16,6 +16,21 @@
       "hot": true
     },
     {
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/4fygE8yHhv",
+      "rating": 4.9,
+      "salesCount": 959,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "22094238842",
       "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
       "price": 17.7,
@@ -28,21 +43,6 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/6fjgql6t3S",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 713,
-      "seller": "RRV Express",
-      "category": "Cozinha",
       "hot": true
     },
     {
@@ -130,6 +130,34 @@
       "category": "Moda"
     },
     {
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/6fjhVxHrqR",
+      "rating": 4.9,
+      "salesCount": 1284,
+      "seller": "Belezafemininacosmeticosoficial",
+      "category": "Beleza"
+    },
+    {
+      "id": "41278843530",
+      "title": "Boné Masculino Five Panel Bordado Malha para Masculino Feminino Praia Corrida Ciclismo Estilo Moda Uso Diário Chapéu",
+      "price": 19.79,
+      "originalPrice": 28.99,
+      "discountPercent": 31.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260i-ml307tm5a5ms48",
+      "url": "https://s.shopee.com.br/2gDY5Vk9q1",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1788,
+      "seller": "A_crosail.br",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "26992173230",
       "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
       "price": 29.4,
@@ -202,36 +230,6 @@
       "hot": true
     },
     {
-      "id": "22098082869",
-      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
-      "price": 16.95,
-      "originalPrice": 30.95,
-      "discountPercent": 45.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
-      "url": "https://s.shopee.com.br/6AnQFkkPY0",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2225,
-      "seller": "Panda Max Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "18997982042",
-      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
-      "price": 19.2,
-      "originalPrice": 30.89,
-      "discountPercent": 37.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
-      "url": "https://s.shopee.com.br/4LLmnzoYM7",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1400,
-      "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "47363323966",
       "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
       "price": 20.99,
@@ -260,20 +258,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "58258580689",
-      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
-      "price": 31.91,
-      "originalPrice": 39.99,
-      "discountPercent": 20.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
-      "url": "https://s.shopee.com.br/9AR1pHd3O5",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2464,
-      "seller": "lojadecoreasy",
-      "category": "Casa e organização"
-    },
-    {
       "id": "22398906461",
       "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
       "price": 15.3,
@@ -286,21 +270,6 @@
       "salesCount": 183,
       "seller": "Loja do Abençoado F",
       "category": "Beleza"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/7Afy6meWZD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 944,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
     },
     {
       "id": "20899761631",
@@ -317,6 +286,20 @@
       "category": "Eletrônicos"
     },
     {
+      "id": "21299179885",
+      "title": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap",
+      "price": 543.47,
+      "originalPrice": 649,
+      "discountPercent": 16.3,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba",
+      "url": "https://s.shopee.com.br/907cMbnVdj",
+      "rating": 4.9,
+      "salesCount": 568,
+      "official": true,
+      "seller": "Eletricario Loja Oficial",
+      "category": "Ferramentas"
+    },
+    {
       "id": "16292030564",
       "title": "Mini Teclado Air Mouse Controle Remoto Sem Fio 2.4GHz para Smart TV Box Android PC Projetor",
       "price": 40.99,
@@ -328,7 +311,8 @@
       "salesCount": 686,
       "official": true,
       "seller": "MAXMAY",
-      "category": "Eletrônicos"
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
       "id": "43201053975",
@@ -342,35 +326,8 @@
       "rating": 4.9,
       "salesCount": 427,
       "seller": "mdl333.br",
-      "category": "Pet e bebê"
-    },
-    {
-      "id": "20499092615",
-      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 29.99,
-      "originalPrice": 40.99,
-      "discountPercent": 26.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mp51i7w3hts6c7",
-      "url": "https://s.shopee.com.br/5qAZrIhdjH",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 669,
-      "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.99,
-      "discountPercent": 26.3,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/BWFFGw8A8",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 680,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
+      "category": "Pet e bebê",
+      "hot": true
     },
     {
       "id": "20997990763",
@@ -386,18 +343,18 @@
       "category": "Cozinha"
     },
     {
-      "id": "58264328606",
-      "title": "KIT 2 MESAS DE CABECEIRA NICHO ORGANIZADOR +ENCOSTO DE CAMA PAINEL FRISADO MDF",
-      "price": 149.9,
-      "originalPrice": 199.87,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mwsu5lh4gx6r85",
-      "url": "https://s.shopee.com.br/AKd1M28GSi",
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 32.55,
+      "originalPrice": 40.99,
+      "discountPercent": 20.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mp51i7w3hts6c7",
+      "url": "https://s.shopee.com.br/5qAZrIhdjH",
       "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 830,
-      "seller": "M.A DECOR ",
-      "category": "Casa e organização"
+      "rating": 4.8,
+      "salesCount": 669,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza"
     },
     {
       "id": "22394455386",
@@ -412,6 +369,20 @@
       "salesCount": 2620,
       "seller": "Bliss Femme",
       "category": "Moda"
+    },
+    {
+      "id": "55066852442",
+      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
+      "price": 24.99,
+      "originalPrice": 29.89,
+      "discountPercent": 16.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
+      "url": "https://s.shopee.com.br/AAJcmFzHDh",
+      "rating": 4.9,
+      "salesCount": 4521,
+      "official": true,
+      "seller": "Droga Clara",
+      "category": "Beleza"
     }
   ]
 }
