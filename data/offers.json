@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:56:57.093Z",
+  "updatedAt": "2026-12-20T14:18:19.401Z",
   "offers": [
     {
       "id": "22298665204",
@@ -42,8 +42,35 @@
       "salesCount": 1490,
       "official": true,
       "seller": "Brand Choice",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
+    },
+    {
+      "id": "23598365903",
+      "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
+      "price": 88.13,
+      "originalPrice": 114.49,
+      "discountPercent": 23,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
+      "url": "https://s.shopee.com.br/4VfH5Vqjxy",
+      "rating": 4.9,
+      "salesCount": 87,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
+      "id": "4158008477",
+      "title": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
+      "price": 73.22,
+      "originalPrice": 94.89,
+      "discountPercent": 22.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
+      "url": "https://s.shopee.com.br/qlyim4hPQ",
+      "rating": 4.9,
+      "salesCount": 184,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
     },
     {
       "id": "22894246754",
@@ -91,6 +118,36 @@
       "hot": true
     },
     {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 30.95,
+      "discountPercent": 45.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/8AYZUCpQlr",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2225,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 30.89,
+      "discountPercent": 37.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/7VIsgyry83",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1400,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "22398906461",
       "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
       "price": 15.3,
@@ -102,7 +159,35 @@
       "rating": 4.9,
       "salesCount": 183,
       "seller": "Loja do Abençoado F",
-      "category": "Beleza",
+      "category": "Beleza"
+    },
+    {
+      "id": "20899761631",
+      "title": "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria",
+      "price": 101.92,
+      "originalPrice": 119.99,
+      "discountPercent": 15.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-manzmd5jc0l56b",
+      "url": "https://s.shopee.com.br/70Mc420uTB",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2279,
+      "seller": "INTER VARIEDADES",
+      "category": "Eletrônicos"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.89,
+      "discountPercent": 26.2,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/BWFFGw8A8",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 680,
+      "seller": "caybax.br",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -117,8 +202,21 @@
       "rating": 4.8,
       "salesCount": 669,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
+    },
+    {
+      "id": "58264328606",
+      "title": "KIT 2 MESAS DE CABECEIRA NICHO ORGANIZADOR +ENCOSTO DE CAMA PAINEL FRISADO MDF",
+      "price": 149.9,
+      "originalPrice": 199.87,
+      "discountPercent": 25,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mwsu5lh4gx6r85",
+      "url": "https://s.shopee.com.br/gSYWNpp54",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 830,
+      "seller": "M.A DECOR ",
+      "category": "Casa e organização"
     },
     {
       "id": "22394455386",
