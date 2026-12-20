@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:21:07.380Z",
+  "updatedAt": "2026-12-20T05:52:43.215Z",
   "offers": [
     {
       "id": "58261587690",
@@ -43,8 +43,7 @@
       "rating": 4.9,
       "salesCount": 713,
       "seller": "RRV Express",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
     },
     {
       "id": "22298665204",
@@ -115,6 +114,19 @@
       "official": true,
       "seller": "Lumiss",
       "category": "Moda"
+    },
+    {
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/gSYWQAsOR",
+      "rating": 4.9,
+      "salesCount": 1284,
+      "seller": "Belezafemininacosmeticosoficial",
+      "category": "Beleza"
     },
     {
       "id": "41278843530",
@@ -200,6 +212,36 @@
       "rating": 4.9,
       "salesCount": 3426,
       "seller": "Life Hack Homeware",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 30.95,
+      "discountPercent": 45.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/8AYZUCpQlr",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2225,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 30.89,
+      "discountPercent": 37.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/7VIsgyry83",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1400,
+      "seller": "Ulife.Loja.Oficial",
       "category": "Casa e organização",
       "hot": true
     },
@@ -328,8 +370,7 @@
       "rating": 4.9,
       "salesCount": 427,
       "seller": "mdl333.br",
-      "category": "Pet e bebê",
-      "hot": true
+      "category": "Pet e bebê"
     },
     {
       "id": "25440182699",
