@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:13:53.642Z",
+  "updatedAt": "2026-12-21T21:36:11.083Z",
   "offers": [
     {
       "id": "44110609035",
@@ -17,19 +17,32 @@
       "hot": true
     },
     {
-      "id": "22094238842",
-      "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-      "price": 17.7,
-      "originalPrice": 24.9,
-      "discountPercent": 28.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-      "url": "https://s.shopee.com.br/4VfH5KzAeY",
-      "rating": 4.8,
-      "salesCount": 12730,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/1W1fVrwaqn",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 678,
+      "seller": "RRV Express",
+      "category": "Cozinha",
       "hot": true
+    },
+    {
+      "id": "23898376172",
+      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
+      "price": 36.9,
+      "originalPrice": 46.9,
+      "discountPercent": 21.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
+      "url": "https://s.shopee.com.br/2VuEEB2iI0",
+      "rating": 4.9,
+      "salesCount": 607,
+      "seller": "yofiecommerce",
+      "category": "Pet e bebê"
     },
     {
       "id": "22298665204",
@@ -44,6 +57,50 @@
       "salesCount": 516,
       "seller": "MYSHOPSITE",
       "category": "Beleza"
+    },
+    {
+      "id": "50614537025",
+      "title": "Base Líquida SACE LADY Matte Impermeável Cobertura Média Maquiagem",
+      "price": 38.99,
+      "originalPrice": 129.97,
+      "discountPercent": 70,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mqyi8p8gpnnrc4",
+      "url": "https://s.shopee.com.br/A00FED3tyY",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 516,
+      "official": true,
+      "seller": "SACE LADY Brasil",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "22894246754",
+      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
+      "price": 34.7,
+      "originalPrice": 43.54,
+      "discountPercent": 20.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
+      "url": "https://s.shopee.com.br/4qI7TwyNqv",
+      "rating": 4.7,
+      "salesCount": 2548,
+      "official": true,
+      "seller": "Primacial",
+      "category": "Beleza"
+    },
+    {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/6fjlfNpJ3d",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 607,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização"
     },
     {
       "id": "21299367155",
@@ -106,18 +163,18 @@
       "hot": true
     },
     {
-      "id": "20899761631",
-      "title": "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria",
-      "price": 101.92,
-      "originalPrice": 119.99,
-      "discountPercent": 15.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-manzmd5jc0l56b",
-      "url": "https://s.shopee.com.br/70Mc420uTB",
-      "hasVariantPrices": true,
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 88.19,
+      "originalPrice": 166.59,
+      "discountPercent": 47.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/60U4s6BP20",
       "rating": 4.9,
-      "salesCount": 2022,
-      "seller": "INTER VARIEDADES",
-      "category": "Eletrônicos"
+      "salesCount": 962,
+      "seller": "Rei das Maletas",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "20499092615",
@@ -131,23 +188,34 @@
       "rating": 4.8,
       "salesCount": 482,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/3B9tXCzM7r",
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 56.89,
+      "discountPercent": 26.2,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/3Vmm0WLqQR",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 2484,
-      "seller": "Bliss Femme",
-      "category": "Moda",
-      "hot": true
+      "salesCount": 636,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "20997990763",
+      "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
+      "price": 15.99,
+      "originalPrice": 20.99,
+      "discountPercent": 23.8,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpm30j70y6p52",
+      "url": "https://s.shopee.com.br/4qI7W9IF0Z",
+      "rating": 4.9,
+      "salesCount": 623,
+      "seller": "jeffralda.br",
+      "category": "Cozinha"
     }
   ]
 }
