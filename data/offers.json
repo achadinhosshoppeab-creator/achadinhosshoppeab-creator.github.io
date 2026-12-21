@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:07:05.386Z",
+  "updatedAt": "2026-12-21T02:39:34.454Z",
   "offers": [
     {
       "id": "58263519901",
@@ -12,6 +12,21 @@
       "rating": 4.9,
       "salesCount": 468,
       "seller": "Bela Beleza Oficial",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/3LTJhK57kK",
+      "rating": 4.9,
+      "salesCount": 913,
+      "official": true,
+      "seller": "Zencial",
       "category": "Beleza",
       "hot": true
     },
@@ -29,6 +44,34 @@
       "seller": "Primacial",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/1W1fVrwaqn",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 703,
+      "seller": "RRV Express",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "23898376172",
+      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
+      "price": 36.9,
+      "originalPrice": 46.9,
+      "discountPercent": 21.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
+      "url": "https://s.shopee.com.br/2VuEEB2iI0",
+      "rating": 4.9,
+      "salesCount": 617,
+      "seller": "yofiecommerce",
+      "category": "Pet e bebê"
     },
     {
       "id": "22298665204",
@@ -86,21 +129,6 @@
       "category": "Beleza"
     },
     {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/3g6A5wGi85",
-      "rating": 4.9,
-      "salesCount": 2237,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -113,21 +141,6 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza"
-    },
-    {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/6fjlfNpJ3d",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 596,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização",
-      "hot": true
     },
     {
       "id": "21299367155",
@@ -160,6 +173,36 @@
       "hot": true
     },
     {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 30.95,
+      "discountPercent": 45.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/8AYZUCpQlr",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2216,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 30.89,
+      "discountPercent": 37.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/7VIsgyry83",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1320,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "47363323966",
       "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
       "price": 20.99,
@@ -172,6 +215,19 @@
       "salesCount": 1137,
       "seller": "nsursugar.br",
       "category": "Beleza"
+    },
+    {
+      "id": "21898130192",
+      "title": "Panela De Pressão 4,5 Litros Antiaderente Teflon Com Tampa Externa Cinza PROMOÇAO",
+      "price": 148.92,
+      "originalPrice": 219,
+      "discountPercent": 32,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825av-mw76wvnuu6tc87",
+      "url": "https://s.shopee.com.br/6VQMzIB8ww",
+      "rating": 4.8,
+      "salesCount": 515,
+      "seller": "Big_ecommerce",
+      "category": "Cozinha"
     },
     {
       "id": "22398906461",
@@ -202,6 +258,20 @@
       "category": "Eletrônicos"
     },
     {
+      "id": "16292030564",
+      "title": "Mini Teclado Air Mouse Controle Remoto Sem Fio 2.4GHz para Smart TV Box Android PC Projetor",
+      "price": 40.99,
+      "originalPrice": 60.28,
+      "discountPercent": 32,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822wo-mia540xe2xhc0d",
+      "url": "https://s.shopee.com.br/6L6vIrQnwv",
+      "rating": 4.7,
+      "salesCount": 701,
+      "official": true,
+      "seller": "MAXMAY",
+      "category": "Eletrônicos"
+    },
+    {
       "id": "43201053975",
       "title": "82pcs Jogo de Pesca Magnético de Madeira Brinquedo Montessori Brinquedo Educativo Presente para Crianças",
       "price": 29.9,
@@ -213,8 +283,7 @@
       "rating": 4.9,
       "salesCount": 363,
       "seller": "mdl333.br",
-      "category": "Pet e bebê",
-      "hot": true
+      "category": "Pet e bebê"
     },
     {
       "id": "25440182699",
@@ -228,8 +297,7 @@
       "rating": 4.9,
       "salesCount": 655,
       "seller": "caybax.br",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "7360221057",
@@ -285,20 +353,6 @@
       "salesCount": 822,
       "seller": "M.A DECOR ",
       "category": "Casa e organização"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/3B9tXCzM7r",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2565,
-      "seller": "Bliss Femme",
-      "category": "Moda"
     }
   ]
 }
