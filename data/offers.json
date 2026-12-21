@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:17:23.922Z",
+  "updatedAt": "2026-12-21T05:48:46.132Z",
   "offers": [
     {
       "id": "58263519901",
@@ -27,8 +27,7 @@
       "salesCount": 913,
       "official": true,
       "seller": "Zencial",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "22094238842",
@@ -46,21 +45,6 @@
       "hot": true
     },
     {
-      "id": "18866975811",
-      "title": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
-      "price": 29.68,
-      "originalPrice": 38.97,
-      "discountPercent": 23.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259u-mrqkxrp0z85if5",
-      "url": "https://s.shopee.com.br/6fjlfGsThW",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 5278,
-      "official": true,
-      "seller": "koksara.kbeauty",
-      "category": "Beleza"
-    },
-    {
       "id": "23194244914",
       "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
       "price": 15.9,
@@ -72,8 +56,7 @@
       "rating": 4.9,
       "salesCount": 703,
       "seller": "RRV Express",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
     },
     {
       "id": "28867680104",
@@ -160,6 +143,35 @@
       "category": "Beleza"
     },
     {
+      "id": "23598365903",
+      "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
+      "price": 88.13,
+      "originalPrice": 114.49,
+      "discountPercent": 23,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
+      "url": "https://s.shopee.com.br/4VfH5Vqjxy",
+      "rating": 4.9,
+      "salesCount": 84,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
+      "id": "4158008477",
+      "title": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
+      "price": 73.22,
+      "originalPrice": 94.89,
+      "discountPercent": 22.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
+      "url": "https://s.shopee.com.br/qlyim4hPQ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 181,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
       "id": "50614537025",
       "title": "Base Líquida SACE LADY Matte Impermeável Cobertura Média Maquiagem",
       "price": 38.99,
@@ -186,20 +198,6 @@
       "rating": 4.9,
       "salesCount": 1282,
       "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/3g6A5wGi85",
-      "rating": 4.9,
-      "salesCount": 2237,
-      "official": true,
-      "seller": "Salon Line",
       "category": "Beleza"
     },
     {
@@ -261,6 +259,36 @@
       "hot": true
     },
     {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 30.95,
+      "discountPercent": 45.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/8AYZUCpQlr",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2216,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 30.89,
+      "discountPercent": 37.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/7VIsgyry83",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1320,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "47363323966",
       "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
       "price": 20.99,
@@ -273,6 +301,20 @@
       "salesCount": 1137,
       "seller": "nsursugar.br",
       "category": "Beleza"
+    },
+    {
+      "id": "58258580689",
+      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
+      "price": 31.91,
+      "originalPrice": 39.99,
+      "discountPercent": 20.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
+      "url": "https://s.shopee.com.br/40j0WYmwn8",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2449,
+      "seller": "lojadecoreasy",
+      "category": "Casa e organização"
     },
     {
       "id": "22398906461",
@@ -374,18 +416,31 @@
       "category": "Pet e bebê"
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 56.89,
-      "discountPercent": 26.2,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/BWFFGw8A8",
+      "id": "7360221057",
+      "title": "Cortina Blackout em Tecido Varias cores com ilhós",
+      "price": 75.99,
+      "originalPrice": 93.99,
+      "discountPercent": 19.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6mjd8gwtd2f80",
+      "url": "https://s.shopee.com.br/1gL5i76Ix9",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 655,
-      "seller": "caybax.br",
+      "rating": 4.8,
+      "salesCount": 1142,
+      "seller": "Gabi Pires Enxovais",
       "category": "Casa e organização"
+    },
+    {
+      "id": "20997990763",
+      "title": "Suporte Para Copos Acrílico Descartável De Chá De Água Prateleira Com Canecas De Pau Mais Longo Organizador Doméstico",
+      "price": 15.99,
+      "originalPrice": 20.99,
+      "discountPercent": 23.8,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpm30j70y6p52",
+      "url": "https://s.shopee.com.br/4qI7W9IF0Z",
+      "rating": 4.9,
+      "salesCount": 642,
+      "seller": "jeffralda.br",
+      "category": "Cozinha"
     },
     {
       "id": "58264328606",
