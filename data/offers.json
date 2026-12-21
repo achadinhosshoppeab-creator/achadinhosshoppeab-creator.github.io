@@ -1,18 +1,35 @@
 {
-  "updatedAt": "2026-12-21T16:55:38.190Z",
+  "updatedAt": "2026-12-21T17:17:18.880Z",
   "offers": [
     {
-      "id": "23898376172",
-      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
-      "price": 36.9,
-      "originalPrice": 46.9,
-      "discountPercent": 21.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
-      "url": "https://s.shopee.com.br/2VuEEB2iI0",
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/3LTJhK57kK",
       "rating": 4.9,
-      "salesCount": 617,
-      "seller": "yofiecommerce",
-      "category": "Pet e bebê",
+      "salesCount": 913,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "28867680104",
+      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
+      "price": 74.99,
+      "originalPrice": 92.68,
+      "discountPercent": 19.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
+      "url": "https://s.shopee.com.br/4LLqtA1JiM",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 2067,
+      "official": true,
+      "seller": "GLORY OF SEOUL",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -27,6 +44,20 @@
       "rating": 4.9,
       "salesCount": 563,
       "seller": "MYSHOPSITE",
+      "category": "Beleza"
+    },
+    {
+      "id": "50752609828",
+      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
+      "price": 23.33,
+      "originalPrice": 27.67,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
+      "url": "https://s.shopee.com.br/1qeVuRN0Iw",
+      "rating": 4.8,
+      "salesCount": 1501,
+      "official": true,
+      "seller": "Brand Choice",
       "category": "Beleza"
     },
     {
@@ -60,36 +91,6 @@
       "hot": true
     },
     {
-      "id": "22894246754",
-      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
-      "price": 34.7,
-      "originalPrice": 43.54,
-      "discountPercent": 20.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
-      "url": "https://s.shopee.com.br/4qI7TwyNqv",
-      "rating": 4.7,
-      "salesCount": 2595,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/6fjlfNpJ3d",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 596,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "22098082869",
       "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
       "price": 16.95,
@@ -120,18 +121,18 @@
       "hot": true
     },
     {
-      "id": "58258580689",
-      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
-      "price": 31.91,
-      "originalPrice": 39.99,
-      "discountPercent": 20.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
-      "url": "https://s.shopee.com.br/40j0WYmwn8",
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/2qX36HJCHE",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 2449,
-      "seller": "lojadecoreasy",
-      "category": "Casa e organização",
+      "salesCount": 174,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -147,6 +148,21 @@
       "salesCount": 2157,
       "seller": "INTER VARIEDADES",
       "category": "Eletrônicos"
+    },
+    {
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 27.44,
+      "originalPrice": 40.99,
+      "discountPercent": 33.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
+      "url": "https://s.shopee.com.br/3qPaIEUA0C",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 568,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza",
+      "hot": true
     }
   ]
 }
