@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-21T04:13:52.620Z",
+  "updatedAt": "2026-12-21T04:45:40.633Z",
   "offers": [
-    {
-      "id": "58263519901",
-      "title": "Kit Capilar Óleo Extraordinário NEW HAIR Profissional 1L Salão + Óleo Extraordinário 100ml NEW HAIR",
-      "price": 63.9,
-      "originalPrice": 127.8,
-      "discountPercent": 50,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mq5h5h1rfkeaf1",
-      "url": "https://s.shopee.com.br/5VXoHJRk4m",
-      "rating": 4.9,
-      "salesCount": 468,
-      "seller": "Bela Beleza Oficial",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "58261587690",
       "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
@@ -27,7 +13,8 @@
       "salesCount": 913,
       "official": true,
       "seller": "Zencial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "22094238842",
@@ -114,6 +101,19 @@
       "salesCount": 575,
       "seller": "LARUNO",
       "category": "Casa e organização"
+    },
+    {
+      "id": "23898376172",
+      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
+      "price": 36.9,
+      "originalPrice": 46.9,
+      "discountPercent": 21.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
+      "url": "https://s.shopee.com.br/2VuEEB2iI0",
+      "rating": 4.9,
+      "salesCount": 617,
+      "seller": "yofiecommerce",
+      "category": "Pet e bebê"
     },
     {
       "id": "22298665204",
@@ -216,6 +216,20 @@
       "category": "Beleza"
     },
     {
+      "id": "26992173230",
+      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
+      "price": 29.4,
+      "originalPrice": 37.5,
+      "discountPercent": 21.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
+      "url": "https://s.shopee.com.br/3g6A5wGi85",
+      "rating": 4.9,
+      "salesCount": 2237,
+      "official": true,
+      "seller": "Salon Line",
+      "category": "Beleza"
+    },
+    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -228,20 +242,6 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza"
-    },
-    {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/6fjlfNpJ3d",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 596,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização"
     },
     {
       "id": "21299367155",
@@ -403,6 +403,20 @@
       "category": "Beleza"
     },
     {
+      "id": "16292030564",
+      "title": "Mini Teclado Air Mouse Controle Remoto Sem Fio 2.4GHz para Smart TV Box Android PC Projetor",
+      "price": 40.99,
+      "originalPrice": 60.28,
+      "discountPercent": 32,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822wo-mia540xe2xhc0d",
+      "url": "https://s.shopee.com.br/6L6vIrQnwv",
+      "rating": 4.7,
+      "salesCount": 701,
+      "official": true,
+      "seller": "MAXMAY",
+      "category": "Eletrônicos"
+    },
+    {
       "id": "43201053975",
       "title": "82pcs Jogo de Pesca Magnético de Madeira Brinquedo Montessori Brinquedo Educativo Presente para Crianças",
       "price": 29.9,
@@ -458,20 +472,6 @@
       "category": "Cozinha"
     },
     {
-      "id": "58264328606",
-      "title": "KIT 2 MESAS DE CABECEIRA NICHO ORGANIZADOR +ENCOSTO DE CAMA PAINEL FRISADO MDF",
-      "price": 149.9,
-      "originalPrice": 199.87,
-      "discountPercent": 25,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mwsu5lh4gx6r85",
-      "url": "https://s.shopee.com.br/gSYWNpp54",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 822,
-      "seller": "M.A DECOR ",
-      "category": "Casa e organização"
-    },
-    {
       "id": "22394455386",
       "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
       "price": 33.06,
@@ -484,20 +484,6 @@
       "salesCount": 2565,
       "seller": "Bliss Femme",
       "category": "Moda"
-    },
-    {
-      "id": "55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 24.99,
-      "originalPrice": 29.89,
-      "discountPercent": 16.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
-      "url": "https://s.shopee.com.br/5LEO50SNPl",
-      "rating": 4.9,
-      "salesCount": 5061,
-      "official": true,
-      "seller": "Droga Clara",
-      "category": "Beleza"
     }
   ]
 }
