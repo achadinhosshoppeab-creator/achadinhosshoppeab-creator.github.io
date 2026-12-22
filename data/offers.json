@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:52:55.423Z",
+  "updatedAt": "2026-12-22T22:15:04.645Z",
   "offers": [
     {
       "id": "44110609035",
@@ -14,21 +14,6 @@
       "salesCount": 934,
       "seller": "HeyMa",
       "category": "Eletrônicos",
-      "hot": true
-    },
-    {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/3LTJhK57kK",
-      "rating": 4.9,
-      "salesCount": 837,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza",
       "hot": true
     },
     {
@@ -91,45 +76,61 @@
       "category": "Beleza"
     },
     {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 77.99,
-      "originalPrice": 92.68,
-      "discountPercent": 15.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/4LLqtA1JiM",
+      "id": "26992173230",
+      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
+      "price": 29.4,
+      "originalPrice": 37.5,
+      "discountPercent": 21.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
+      "url": "https://s.shopee.com.br/1gL9OVwuHn",
+      "rating": 4.9,
+      "salesCount": 2217,
+      "official": true,
+      "seller": "Salon Line",
+      "category": "Beleza"
+    },
+    {
+      "id": "21299367155",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 19.3,
+      "originalPrice": 27.89,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
+      "url": "https://s.shopee.com.br/6L6vGkQzfl",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1221,
+      "seller": "Larsul",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "20999381894",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 19.3,
+      "originalPrice": 27.89,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
+      "url": "https://s.shopee.com.br/5qAefpStgi",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3183,
+      "seller": "Life Hack Homeware",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/LplpZuk1X",
       "hasVariantPrices": true,
       "rating": 5,
-      "salesCount": 2211,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
-    },
-    {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/1qeZaoZrTc",
-      "rating": 4.9,
-      "salesCount": 1290,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "22894246754",
-      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
-      "price": 34.7,
-      "originalPrice": 43.54,
-      "discountPercent": 20.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
-      "url": "https://s.shopee.com.br/gScFcoJrM",
-      "rating": 4.7,
-      "salesCount": 2529,
-      "official": true,
-      "seller": "Primacial",
+      "salesCount": 1063,
+      "seller": "nsursugar.br",
       "category": "Beleza"
     },
     {
@@ -145,20 +146,6 @@
       "seller": "BEAUTY ON ",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/2qX36HJCHE",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 167,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
     },
     {
       "id": "42484409473",
@@ -189,19 +176,18 @@
       "category": "Beleza"
     },
     {
-      "id": "23699194017",
-      "title": "Varal De Chão Varal de Apartamento Retratil Com Abas Reforçado Dobrável Aço Secalux 12kg",
-      "price": 38.6,
-      "originalPrice": 59.9,
-      "discountPercent": 35.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqf3kve1wchb4",
-      "url": "https://s.shopee.com.br/30qTprPUm2",
-      "hasVariantPrices": true,
-      "rating": 4.6,
-      "salesCount": 1547,
-      "seller": "Big_ecommerce",
-      "category": "Casa e organização",
-      "hot": true
+      "id": "22892923302",
+      "title": "Scarpin Feminino Shekinah Bico Fino Salto Bloco Grosso Noiva Casamento",
+      "price": 67.79,
+      "originalPrice": 79.9,
+      "discountPercent": 15.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-msk80zc2xjpg6c",
+      "url": "https://s.shopee.com.br/7Ag2GP2vGt",
+      "rating": 4.9,
+      "salesCount": 3972,
+      "official": true,
+      "seller": "Shekinah Calçados",
+      "category": "Moda"
     },
     {
       "id": "20499092615",
@@ -219,18 +205,18 @@
       "hot": true
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/3Vmm0WLqQR",
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/3B9tXCzM7r",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 625,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
+      "salesCount": 2449,
+      "seller": "Bliss Femme",
+      "category": "Moda"
     }
   ]
 }
