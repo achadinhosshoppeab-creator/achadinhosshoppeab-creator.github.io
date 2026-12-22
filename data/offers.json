@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:30:31.794Z",
+  "updatedAt": "2026-12-22T08:01:16.673Z",
   "offers": [
     {
       "id": "44110609035",
@@ -28,7 +28,8 @@
       "salesCount": 862,
       "official": true,
       "seller": "Zencial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "58264924288",
@@ -160,48 +161,6 @@
       "category": "Beleza"
     },
     {
-      "id": "23598365903",
-      "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
-      "price": 88.13,
-      "originalPrice": 114.49,
-      "discountPercent": 23,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
-      "url": "https://s.shopee.com.br/4VfH5Vqjxy",
-      "rating": 4.9,
-      "salesCount": 78,
-      "official": true,
-      "seller": "Lumiss",
-      "category": "Moda"
-    },
-    {
-      "id": "4158008477",
-      "title": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
-      "price": 73.22,
-      "originalPrice": 94.89,
-      "discountPercent": 22.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
-      "url": "https://s.shopee.com.br/qlyim4hPQ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 180,
-      "official": true,
-      "seller": "Lumiss",
-      "category": "Moda"
-    },
-    {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/gSYWQAsOR",
-      "rating": 4.9,
-      "salesCount": 1250,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
-    },
-    {
       "id": "26992173230",
       "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
       "price": 29.4,
@@ -304,20 +263,6 @@
       "hot": true
     },
     {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/20xwJssGMq",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1100,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
-    },
-    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -344,20 +289,6 @@
       "salesCount": 168,
       "seller": "Loja do Abençoado F",
       "category": "Beleza"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 89.99,
-      "originalPrice": 166.59,
-      "discountPercent": 46,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/60U4s6BP20",
-      "rating": 4.9,
-      "salesCount": 962,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
     },
     {
       "id": "20899761631",
