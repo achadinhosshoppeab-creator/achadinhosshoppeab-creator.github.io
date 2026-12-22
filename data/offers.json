@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:57:08.908Z",
+  "updatedAt": "2026-12-22T23:19:04.528Z",
   "offers": [
     {
       "id": "18866975811",
@@ -15,21 +15,6 @@
       "official": true,
       "seller": "koksara.kbeauty",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/1W1fVrwaqn",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 678,
-      "seller": "RRV Express",
-      "category": "Cozinha",
       "hot": true
     },
     {
@@ -58,8 +43,7 @@
       "salesCount": 10885,
       "official": true,
       "seller": "KOKESHI OFICIAL",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "22894246754",
@@ -74,6 +58,21 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23793592187",
+      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
+      "price": 15.35,
+      "originalPrice": 21.06,
+      "discountPercent": 27.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
+      "url": "https://s.shopee.com.br/6VQP9QvMnp",
+      "rating": 4.9,
+      "salesCount": 587,
+      "official": true,
+      "seller": "Pet Charm",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -107,20 +106,6 @@
       "hot": true
     },
     {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/LplpZuk1X",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1063,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
-    },
-    {
       "id": "22698935244",
       "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
       "price": 43.82,
@@ -135,21 +120,6 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "58258580689",
-      "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
-      "price": 31.91,
-      "originalPrice": 39.99,
-      "discountPercent": 20.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-msiz72mua32f15",
-      "url": "https://s.shopee.com.br/40j0WYmwn8",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2376,
-      "seller": "lojadecoreasy",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "42484409473",
       "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
       "price": 89.99,
@@ -162,6 +132,64 @@
       "seller": "Rei das Maletas",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "21978586884",
+      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
+      "price": 19.41,
+      "originalPrice": 22.99,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
+      "url": "https://s.shopee.com.br/6VQPFCZSqz",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1338,
+      "seller": "All top Viagem",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "23699194017",
+      "title": "Varal De Chão Varal de Apartamento Retratil Com Abas Reforçado Dobrável Aço Secalux 12kg",
+      "price": 38.6,
+      "originalPrice": 59.9,
+      "discountPercent": 35.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqf3kve1wchb4",
+      "url": "https://s.shopee.com.br/30qTprPUm2",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 1547,
+      "seller": "Big_ecommerce",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 27.44,
+      "originalPrice": 40.99,
+      "discountPercent": 33.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
+      "url": "https://s.shopee.com.br/3qPaIEUA0C",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 453,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/3B9tXCzM7r",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2449,
+      "seller": "Bliss Femme",
+      "category": "Moda"
     }
   ]
 }
