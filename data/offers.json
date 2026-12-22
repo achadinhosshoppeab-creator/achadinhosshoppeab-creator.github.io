@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:01:16.673Z",
+  "updatedAt": "2026-12-22T08:32:50.675Z",
   "offers": [
     {
       "id": "44110609035",
@@ -43,21 +43,7 @@
       "rating": 4.9,
       "salesCount": 1002,
       "seller": "Cat Company",
-      "category": "Beleza"
-    },
-    {
-      "id": "58261016170",
-      "title": "2026 Chamada De Frequência Cardíaca Bluetooth À Prova D'água Iwo s10 Sport Smart Watch",
-      "price": 47.99,
-      "originalPrice": 119.98,
-      "discountPercent": 60,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mqg1enae9mgx68",
-      "url": "https://s.shopee.com.br/2LapAy8cWH",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1040,
-      "seller": "SmartTempo",
-      "category": "Eletrônicos",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -89,33 +75,6 @@
       "official": true,
       "seller": "koksara.kbeauty",
       "category": "Beleza"
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/1W1fVrwaqn",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 678,
-      "seller": "RRV Express",
-      "category": "Cozinha"
-    },
-    {
-      "id": "23898376172",
-      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
-      "price": 36.9,
-      "originalPrice": 46.9,
-      "discountPercent": 21.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
-      "url": "https://s.shopee.com.br/2VuEEB2iI0",
-      "rating": 4.9,
-      "salesCount": 607,
-      "seller": "yofiecommerce",
-      "category": "Pet e bebê"
     },
     {
       "id": "22298665204",
@@ -161,6 +120,48 @@
       "category": "Beleza"
     },
     {
+      "id": "23598365903",
+      "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
+      "price": 88.13,
+      "originalPrice": 114.49,
+      "discountPercent": 23,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
+      "url": "https://s.shopee.com.br/4VfH5Vqjxy",
+      "rating": 4.9,
+      "salesCount": 78,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
+      "id": "4158008477",
+      "title": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
+      "price": 73.22,
+      "originalPrice": 94.89,
+      "discountPercent": 22.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
+      "url": "https://s.shopee.com.br/qlyim4hPQ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 180,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/gSYWQAsOR",
+      "rating": 4.9,
+      "salesCount": 1250,
+      "seller": "Belezafemininacosmeticosoficial",
+      "category": "Beleza"
+    },
+    {
       "id": "26992173230",
       "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
       "price": 29.4,
@@ -187,50 +188,6 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza"
-    },
-    {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/6fjlfNpJ3d",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 607,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "21299367155",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 19.3,
-      "originalPrice": 27.89,
-      "discountPercent": 30.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
-      "url": "https://s.shopee.com.br/6L6vGkQzfl",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1274,
-      "seller": "Larsul",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "20999381894",
-      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "price": 19.3,
-      "originalPrice": 27.89,
-      "discountPercent": 30.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-      "url": "https://s.shopee.com.br/5qAefpStgi",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3217,
-      "seller": "Life Hack Homeware",
-      "category": "Casa e organização",
-      "hot": true
     },
     {
       "id": "22098082869",
@@ -263,6 +220,20 @@
       "hot": true
     },
     {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/20xwJssGMq",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1100,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
+    },
+    {
       "id": "58258580689",
       "title": "Kit 4 Capas de Almofadas para Sofá Premiun Suede Decorativo Casa Sala Quarto Slim",
       "price": 31.91,
@@ -291,6 +262,20 @@
       "category": "Beleza"
     },
     {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 89.99,
+      "originalPrice": 166.59,
+      "discountPercent": 46,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/60U4s6BP20",
+      "rating": 4.9,
+      "salesCount": 962,
+      "seller": "Rei das Maletas",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "20899761631",
       "title": "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria",
       "price": 101.92,
@@ -316,7 +301,8 @@
       "rating": 4.8,
       "salesCount": 482,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "25440182699",
