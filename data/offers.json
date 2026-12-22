@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:56:24.301Z",
+  "updatedAt": "2026-12-22T06:28:18.417Z",
   "offers": [
     {
       "id": "44110609035",
@@ -88,20 +88,6 @@
       "official": true,
       "seller": "koksara.kbeauty",
       "category": "Beleza"
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/1W1fVrwaqn",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 678,
-      "seller": "RRV Express",
-      "category": "Cozinha"
     },
     {
       "id": "23898376172",
@@ -218,20 +204,6 @@
       "category": "Beleza"
     },
     {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/3g6A5wGi85",
-      "rating": 4.9,
-      "salesCount": 2212,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza"
-    },
-    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -271,8 +243,7 @@
       "rating": 4.9,
       "salesCount": 1274,
       "seller": "Larsul",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "20999381894",
@@ -360,6 +331,20 @@
       "salesCount": 168,
       "seller": "Loja do Abençoado F",
       "category": "Beleza"
+    },
+    {
+      "id": "42484409473",
+      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+      "price": 89.99,
+      "originalPrice": 166.59,
+      "discountPercent": 46,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
+      "url": "https://s.shopee.com.br/60U4s6BP20",
+      "rating": 4.9,
+      "salesCount": 962,
+      "seller": "Rei das Maletas",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "20899761631",
