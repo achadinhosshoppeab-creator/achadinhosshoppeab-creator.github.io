@@ -1,79 +1,34 @@
 {
-  "updatedAt": "2026-12-23T06:24:10.377Z",
+  "updatedAt": "2026-12-23T06:55:41.235Z",
   "offers": [
     {
-      "id": "29564832567",
-      "title": "Medicube PDRN Pink Peptide Serum 30ml / Ultra Light 30ml / Mini 10ml / Refill 50ml",
-      "price": 45.5,
-      "originalPrice": 109.2,
-      "discountPercent": 58.3,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
-      "url": "https://s.shopee.com.br/70MgqlVGw9",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2069,
-      "official": true,
-      "seller": "koksara.kbeauty",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/AUwZ1CHwq0",
-      "rating": 4.9,
-      "salesCount": 837,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza"
-    },
-    {
-      "id": "58261016170",
-      "title": "2026 Chamada De Frequência Cardíaca Bluetooth À Prova D'água Iwo s10 Sport Smart Watch",
-      "price": 47.99,
-      "originalPrice": 119.98,
-      "discountPercent": 60,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mqg1enae9mgx68",
-      "url": "https://s.shopee.com.br/8fUuph1lDB",
+      "id": "44110609035",
+      "title": "2026 Mais Recente Smartwatch S10 Pro Relógio Série 10 2.08 Polegadas Sem Fio Bluetooth Esportes ALKF",
+      "price": 49.99,
+      "originalPrice": 113.61,
+      "discountPercent": 56,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-mcq1zoeuxmz7be",
+      "url": "https://s.shopee.com.br/115Rfufymm",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 1077,
-      "seller": "SmartTempo",
+      "salesCount": 934,
+      "seller": "HeyMa",
       "category": "Eletrônicos",
       "hot": true
     },
     {
-      "id": "21678240017",
-      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
-      "price": 33.52,
-      "originalPrice": 39.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
-      "url": "https://s.shopee.com.br/8VBUdL3bgN",
-      "rating": 4.9,
-      "salesCount": 10885,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
-    },
-    {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 77.99,
-      "originalPrice": 92.68,
-      "discountPercent": 15.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/6q3GeSVuH8",
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/2gDhiuguB8",
       "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2211,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
+      "rating": 4.9,
+      "salesCount": 678,
+      "seller": "RRV Express",
+      "category": "Cozinha"
     },
     {
       "id": "21651639094",
@@ -105,19 +60,6 @@
       "seller": "SACE LADY Brasil",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/7pvnqISEmh",
-      "rating": 4.9,
-      "salesCount": 1290,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
     },
     {
       "id": "26992173230",
@@ -220,20 +162,6 @@
       "hot": true
     },
     {
-      "id": "18897985217",
-      "title": "Conjunto Infantil Masculino De Verão - Bermuda + Camiseta Dry-Fit Veste 2 a 12 anos",
-      "price": 29.9,
-      "originalPrice": 39.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mpjknr5wh7ghd5",
-      "url": "https://s.shopee.com.br/7pvnsYJbJ7",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 6356,
-      "seller": "KJ Company",
-      "category": "Moda"
-    },
-    {
       "id": "18997982042",
       "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
       "price": 19.2,
@@ -261,6 +189,20 @@
       "salesCount": 1063,
       "seller": "nsursugar.br",
       "category": "Beleza"
+    },
+    {
+      "id": "22698935244",
+      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
+      "price": 43.82,
+      "originalPrice": 58.09,
+      "discountPercent": 24.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
+      "url": "https://s.shopee.com.br/60U9euZcWo",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 335,
+      "seller": "EXEED SHOPPING",
+      "category": "Eletrônicos"
     },
     {
       "id": "23893056827",
@@ -302,19 +244,6 @@
       "salesCount": 167,
       "seller": "Loja do Abençoado F",
       "category": "Beleza"
-    },
-    {
-      "id": "58215540542",
-      "title": "Capa iPhone com Cordão Capinha para Celular TPU Aveludada Antichoque para iPhone 11 12 13 14 15 16 17 ProMax",
-      "price": 28.1,
-      "originalPrice": 34.05,
-      "discountPercent": 17.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ae-muayyhd4ncox08",
-      "url": "https://s.shopee.com.br/9ARBbQO3v0",
-      "rating": 4.9,
-      "salesCount": 921,
-      "seller": "Urben Store",
-      "category": "Eletrônicos"
     },
     {
       "id": "42484409473",
@@ -360,6 +289,21 @@
       "category": "Presentes e papelaria"
     },
     {
+      "id": "23699194017",
+      "title": "Varal De Chão Varal de Apartamento Retratil Com Abas Reforçado Dobrável Aço Secalux 12kg",
+      "price": 38.6,
+      "originalPrice": 59.9,
+      "discountPercent": 35.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqf3kve1wchb4",
+      "url": "https://s.shopee.com.br/2BHR81rDFZ",
+      "hasVariantPrices": true,
+      "rating": 4.6,
+      "salesCount": 1547,
+      "seller": "Big_ecommerce",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "20499092615",
       "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
       "price": 27.44,
@@ -386,6 +330,20 @@
       "salesCount": 4011,
       "seller": "AfonteSP - Moda Em Marketplaces",
       "category": "Moda"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/60U9emGN8E",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 625,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     },
     {
       "id": "22394455386",
