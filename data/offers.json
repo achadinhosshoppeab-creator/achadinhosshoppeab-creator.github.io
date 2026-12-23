@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:58:23.687Z",
+  "updatedAt": "2026-12-23T08:29:45.722Z",
   "offers": [
     {
       "id": "44110609035",
@@ -31,21 +31,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58261016170",
-      "title": "2026 Chamada De Frequência Cardíaca Bluetooth À Prova D'água Iwo s10 Sport Smart Watch",
-      "price": 47.99,
-      "originalPrice": 119.98,
-      "discountPercent": 60,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mqg1enae9mgx68",
-      "url": "https://s.shopee.com.br/8fUuph1lDB",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1077,
-      "seller": "SmartTempo",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
       "id": "23194244914",
       "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
       "price": 15.9,
@@ -57,7 +42,8 @@
       "rating": 4.9,
       "salesCount": 678,
       "seller": "RRV Express",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "21678240017",
@@ -118,20 +104,6 @@
       "category": "Beleza"
     },
     {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/7KzXFNlbP2",
-      "rating": 4.9,
-      "salesCount": 2217,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza"
-    },
-    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -185,7 +157,8 @@
       "rating": 4.9,
       "salesCount": 1221,
       "seller": "Larsul",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "20999381894",
@@ -233,6 +206,20 @@
       "hot": true
     },
     {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/2BHR867GUg",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1063,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
+    },
+    {
       "id": "22698935244",
       "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
       "price": 43.82,
@@ -245,19 +232,6 @@
       "salesCount": 335,
       "seller": "EXEED SHOPPING",
       "category": "Eletrônicos"
-    },
-    {
-      "id": "23893056827",
-      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
-      "price": 27.6,
-      "originalPrice": 39.9,
-      "discountPercent": 30.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
-      "url": "https://s.shopee.com.br/20y0ta1VRr",
-      "rating": 4.9,
-      "salesCount": 2149,
-      "seller": "BEAUTY ON ",
-      "category": "Beleza"
     },
     {
       "id": "22398906461",
@@ -274,21 +248,6 @@
       "category": "Beleza"
     },
     {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/60U9enpAO6",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 964,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -301,6 +260,20 @@
       "salesCount": 1338,
       "seller": "All top Viagem",
       "category": "Beleza"
+    },
+    {
+      "id": "23493398563",
+      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
+      "price": 18.75,
+      "originalPrice": 22.16,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
+      "url": "https://s.shopee.com.br/2LarI1ZThx",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 114,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "23699194017",
@@ -335,8 +308,8 @@
       "id": "23298142175",
       "title": "Calça Jeans Feminina Wide Leg Pantalona Grafite Marmorizada Cintura Alta 34 ao 44",
       "price": 46.36,
-      "originalPrice": 59.99,
-      "discountPercent": 22.7,
+      "originalPrice": 58.99,
+      "discountPercent": 21.4,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mrmcbc9uji1068",
       "url": "https://s.shopee.com.br/5qAjSedRVf",
       "hasVariantPrices": true,
@@ -344,6 +317,20 @@
       "salesCount": 4011,
       "seller": "AfonteSP - Moda Em Marketplaces",
       "category": "Moda"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/60U9emGN8E",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 625,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     },
     {
       "id": "22394455386",
