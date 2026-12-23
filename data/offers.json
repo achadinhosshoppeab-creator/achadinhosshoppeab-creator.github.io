@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T15:45:27.183Z",
+  "updatedAt": "2026-12-23T16:06:24.567Z",
   "offers": [
+    {
+      "id": "50614537025",
+      "title": "Base Líquida SACE LADY Matte Impermeável Cobertura Média Maquiagem",
+      "price": 38.99,
+      "originalPrice": 129.97,
+      "discountPercent": 70,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mqyi8p8gpnnrc4",
+      "url": "https://s.shopee.com.br/1gLAUxG2BM",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 513,
+      "official": true,
+      "seller": "SACE LADY Brasil",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "23194335323",
       "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
@@ -12,7 +28,8 @@
       "rating": 4.9,
       "salesCount": 1290,
       "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "23793592187",
@@ -26,21 +43,7 @@
       "salesCount": 587,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22294343205",
-      "title": "Tênis Meia Masculino Casual Fashion | Super Leve e Confortável",
-      "price": 29.9,
-      "originalPrice": 69.53,
-      "discountPercent": 57,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk31v0o20w00dc",
-      "url": "https://s.shopee.com.br/7Ag7V0YxHr",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1292,
-      "seller": "Platina Shoes",
-      "category": "Moda",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -74,34 +77,18 @@
       "hot": true
     },
     {
-      "id": "22098082869",
-      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
-      "price": 16.95,
-      "originalPrice": 30.95,
-      "discountPercent": 45.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
-      "url": "https://s.shopee.com.br/1LiK8NbHa0",
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/2BHR867GUg",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2216,
-      "seller": "Panda Max Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "18997982042",
-      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
-      "price": 19.2,
-      "originalPrice": 30.89,
-      "discountPercent": 37.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
-      "url": "https://s.shopee.com.br/3VmoiMT2Bl",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1145,
-      "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização",
-      "hot": true
+      "rating": 5,
+      "salesCount": 1063,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
     },
     {
       "id": "23893056827",
@@ -114,21 +101,6 @@
       "rating": 4.9,
       "salesCount": 2149,
       "seller": "BEAUTY ON ",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 165.74,
-      "discountPercent": 46.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/60U9enpAO6",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 964,
-      "seller": "Rei das Maletas",
       "category": "Beleza",
       "hot": true
     },
@@ -176,18 +148,32 @@
       "hot": true
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/60U9emGN8E",
+      "id": "27268287432",
+      "title": "Brocas Titânio Escalonada Amarela Aço e Broca Corte Lateral Marcador Punção C/Estojo Organizador",
+      "price": 32.99,
+      "originalPrice": 39.99,
+      "discountPercent": 17.5,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m2ktqumjj3kj66",
+      "url": "https://s.shopee.com.br/BWNDxaOvh",
+      "rating": 4.8,
+      "salesCount": 86,
+      "seller": "Zestify.br",
+      "category": "Ferramentas"
+    },
+    {
+      "id": "22394455386",
+      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
+      "price": 33.06,
+      "originalPrice": 39.97,
+      "discountPercent": 17.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
+      "url": "https://s.shopee.com.br/3qPf7CYpQS",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 625,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
+      "salesCount": 2449,
+      "seller": "Bliss Femme",
+      "category": "Moda",
+      "hot": true
     }
   ]
 }
