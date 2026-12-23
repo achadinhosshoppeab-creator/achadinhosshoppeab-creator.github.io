@@ -1,20 +1,48 @@
 {
-  "updatedAt": "2026-12-23T19:21:01.332Z",
+  "updatedAt": "2026-12-23T19:42:31.016Z",
   "offers": [
     {
-      "id": "21651639094",
-      "title": "CABO PARA IOS TIPO C TIPO C DE CARREGAMENTO RÁPIDO DE 1M OU 2M PARA IOS COMPATÍVEL IPHONE",
-      "price": 19.89,
-      "originalPrice": 45.2,
-      "discountPercent": 56,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mwuecjdlh9mp0a",
-      "url": "https://s.shopee.com.br/3B9yHa56Fn",
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/8poLZCewj6",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 678,
+      "seller": "RRV Express",
+      "category": "Cozinha"
+    },
+    {
+      "id": "50614537025",
+      "title": "Base Líquida SACE LADY Matte Impermeável Cobertura Média Maquiagem",
+      "price": 38.99,
+      "originalPrice": 129.97,
+      "discountPercent": 70,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mqyi8p8gpnnrc4",
+      "url": "https://s.shopee.com.br/1gLAUxG2BM",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 891,
-      "seller": "LUFEE ACESSÓRIOS",
-      "category": "Eletrônicos",
+      "salesCount": 519,
+      "official": true,
+      "seller": "SACE LADY Brasil",
+      "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/8VBVC6v6s7",
+      "rating": 4.9,
+      "salesCount": 1298,
+      "seller": "Belezafemininacosmeticosoficial",
+      "category": "Beleza"
     },
     {
       "id": "44284115757",
@@ -25,7 +53,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
       "url": "https://s.shopee.com.br/9pgsjcFUTk",
       "rating": 4.8,
-      "salesCount": 1657,
+      "salesCount": 1559,
       "official": true,
       "seller": "Adora ",
       "category": "Casa e organização",
@@ -45,20 +73,6 @@
       "seller": "Adora ",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/2gDhiqMrjQ",
-      "rating": 4.9,
-      "salesCount": 587,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Casa e organização"
     },
     {
       "id": "21299367155",
@@ -100,7 +114,7 @@
       "url": "https://s.shopee.com.br/1LiK8NbHa0",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 2216,
+      "salesCount": 2278,
       "seller": "Panda Max Brasil",
       "category": "Casa e organização",
       "hot": true
@@ -121,18 +135,32 @@
       "hot": true
     },
     {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/60U9euZcWo",
-      "hasVariantPrices": true,
+      "id": "23893056827",
+      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
+      "price": 27.6,
+      "originalPrice": 39.9,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
+      "url": "https://s.shopee.com.br/20y0ta1VRr",
       "rating": 4.9,
-      "salesCount": 326,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
+      "salesCount": 2258,
+      "seller": "BEAUTY ON ",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "21978586884",
+      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
+      "price": 19.41,
+      "originalPrice": 22.99,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
+      "url": "https://s.shopee.com.br/8Ks51DHrkm",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1360,
+      "seller": "All top Viagem",
+      "category": "Beleza"
     },
     {
       "id": "23493398563",
@@ -160,8 +188,7 @@
       "rating": 4.8,
       "salesCount": 453,
       "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "23298142175",
@@ -176,6 +203,20 @@
       "salesCount": 4094,
       "seller": "AfonteSP - Moda Em Marketplaces",
       "category": "Moda"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/60U9emGN8E",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 626,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     }
   ]
 }
