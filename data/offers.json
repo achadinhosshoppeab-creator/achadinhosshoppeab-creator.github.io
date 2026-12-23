@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-23T06:55:41.235Z",
+  "updatedAt": "2026-12-23T07:26:34.897Z",
   "offers": [
     {
-      "id": "44110609035",
-      "title": "2026 Mais Recente Smartwatch S10 Pro Relógio Série 10 2.08 Polegadas Sem Fio Bluetooth Esportes ALKF",
-      "price": 49.99,
-      "originalPrice": 113.61,
-      "discountPercent": 56,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-mcq1zoeuxmz7be",
-      "url": "https://s.shopee.com.br/115Rfufymm",
+      "id": "58261016170",
+      "title": "2026 Chamada De Frequência Cardíaca Bluetooth À Prova D'água Iwo s10 Sport Smart Watch",
+      "price": 47.99,
+      "originalPrice": 119.98,
+      "discountPercent": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mqg1enae9mgx68",
+      "url": "https://s.shopee.com.br/8fUuph1lDB",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 934,
-      "seller": "HeyMa",
+      "salesCount": 1077,
+      "seller": "SmartTempo",
       "category": "Eletrônicos",
       "hot": true
     },
@@ -29,6 +29,20 @@
       "salesCount": 678,
       "seller": "RRV Express",
       "category": "Cozinha"
+    },
+    {
+      "id": "21678240017",
+      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+      "price": 33.52,
+      "originalPrice": 39.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
+      "url": "https://s.shopee.com.br/8VBUdL3bgN",
+      "rating": 4.9,
+      "salesCount": 10885,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
+      "category": "Beleza"
     },
     {
       "id": "21651639094",
@@ -62,17 +76,16 @@
       "hot": true
     },
     {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 29.4,
-      "originalPrice": 37.5,
-      "discountPercent": 21.6,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/7KzXFNlbP2",
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/7pvnqISEmh",
       "rating": 4.9,
-      "salesCount": 2217,
-      "official": true,
-      "seller": "Salon Line",
+      "salesCount": 1290,
+      "seller": "Belezafemininacosmeticosoficial",
       "category": "Beleza"
     },
     {
@@ -115,7 +128,7 @@
       "salesCount": 587,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Casa e organização"
     },
     {
       "id": "21299367155",
@@ -191,20 +204,6 @@
       "category": "Beleza"
     },
     {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/60U9euZcWo",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 335,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
-    },
-    {
       "id": "23893056827",
       "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
       "price": 27.6,
@@ -215,7 +214,8 @@
       "rating": 4.9,
       "salesCount": 2149,
       "seller": "BEAUTY ON ",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "58258580689",
@@ -232,35 +232,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/3VmoiOW92t",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 167,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 88.19,
-      "originalPrice": 166.59,
-      "discountPercent": 47.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/60U9enpAO6",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 964,
-      "seller": "Rei das Maletas",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -273,20 +244,6 @@
       "salesCount": 1338,
       "seller": "All top Viagem",
       "category": "Beleza"
-    },
-    {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/2LarI1ZThx",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 114,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
     },
     {
       "id": "23699194017",
