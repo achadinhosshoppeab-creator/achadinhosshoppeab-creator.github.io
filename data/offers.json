@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:57:09.615Z",
+  "updatedAt": "2026-12-24T08:27:50.807Z",
   "offers": [
     {
       "id": "44110609035",
@@ -29,35 +29,6 @@
       "official": true,
       "seller": "Zencial",
       "category": "Beleza"
-    },
-    {
-      "id": "58261016170",
-      "title": "2026 Chamada De Frequência Cardíaca Bluetooth À Prova D'água Iwo s10 Sport Smart Watch",
-      "price": 47.99,
-      "originalPrice": 119.98,
-      "discountPercent": 60,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mqg1enae9mgx68",
-      "url": "https://s.shopee.com.br/6AnbPkfT1x",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1087,
-      "seller": "SmartTempo",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/A00JypzOzJ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 675,
-      "seller": "RRV Express",
-      "category": "Cozinha"
     },
     {
       "id": "29374862474",
@@ -127,7 +98,8 @@
       "salesCount": 2009,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "26992173230",
@@ -141,7 +113,8 @@
       "salesCount": 2270,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "44169267861",
@@ -184,35 +157,6 @@
       "salesCount": 1298,
       "seller": "Belezafemininacosmeticosoficial",
       "category": "Beleza"
-    },
-    {
-      "id": "44284115757",
-      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
-      "price": 17.9,
-      "originalPrice": 29.9,
-      "discountPercent": 40.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
-      "url": "https://s.shopee.com.br/9V43Nw0tvK",
-      "rating": 4.8,
-      "salesCount": 1559,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "56716216489",
-      "title": "Varal Para Parede Portátil E Retrátil Apartamento Sacada Secador De Roupas - Kaziva",
-      "price": 17.9,
-      "originalPrice": 29.9,
-      "discountPercent": 40.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82583-ms1dglaza7ls1e",
-      "url": "https://s.shopee.com.br/5Av4DyHOiv",
-      "rating": 4.8,
-      "salesCount": 544,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização"
     },
     {
       "id": "21498313388",
@@ -287,21 +231,6 @@
       "hot": true
     },
     {
-      "id": "23899699078",
-      "title": "BML Relógio S20 PRO MAX Série 10 Smartwatch Tela AMOLED Monitor de Frequência Cardíaca com 7 pulseiras Esportivo",
-      "price": 58.68,
-      "originalPrice": 99.46,
-      "discountPercent": 41,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mtdibcnpz75u3e",
-      "url": "https://s.shopee.com.br/5qAl7bqTsW",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 1248,
-      "seller": "VIGO VARIEDADES",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
       "id": "21299367155",
       "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
       "price": 19.3,
@@ -356,7 +285,8 @@
       "rating": 4.9,
       "salesCount": 1116,
       "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "20999381894",
@@ -439,20 +369,7 @@
       "rating": 4.8,
       "salesCount": 1360,
       "seller": "All top Viagem",
-      "category": "Beleza"
-    },
-    {
-      "id": "42484409473",
-      "title": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
-      "price": 89.99,
-      "originalPrice": 164.89,
-      "discountPercent": 45.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb",
-      "url": "https://s.shopee.com.br/115VIRRr1X",
-      "rating": 4.9,
-      "salesCount": 954,
-      "seller": "Rei das Maletas",
-      "category": "Beleza"
+      "category": "Casa e organização"
     },
     {
       "id": "20499092615",
@@ -467,20 +384,6 @@
       "salesCount": 432,
       "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/7fcPEfytP0",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 626,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
     },
     {
       "id": "27268287432",
