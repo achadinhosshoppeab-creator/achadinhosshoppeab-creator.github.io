@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:35:42.203Z",
+  "updatedAt": "2026-12-24T18:56:32.720Z",
   "offers": [
     {
       "id": "58261587690",
@@ -32,6 +32,21 @@
       "hot": true
     },
     {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/4fyoGiJqls",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 675,
+      "seller": "RRV Express",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -43,6 +58,34 @@
       "rating": 4.9,
       "salesCount": 492,
       "seller": "MYSHOPSITE",
+      "category": "Beleza"
+    },
+    {
+      "id": "21678240017",
+      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+      "price": 33.52,
+      "originalPrice": 39.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
+      "url": "https://s.shopee.com.br/W9EfIkO0P",
+      "rating": 4.9,
+      "salesCount": 10546,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
+      "category": "Beleza"
+    },
+    {
+      "id": "50752609828",
+      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
+      "price": 23.33,
+      "originalPrice": 27.67,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
+      "url": "https://s.shopee.com.br/2gDjFKJBqT",
+      "rating": 4.8,
+      "salesCount": 1560,
+      "official": true,
+      "seller": "Brand Choice",
       "category": "Beleza"
     },
     {
@@ -71,36 +114,7 @@
       "salesCount": 2549,
       "official": true,
       "seller": "Primacial",
-      "category": "Beleza"
-    },
-    {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/AUwae1w2rl",
-      "rating": 4.9,
-      "salesCount": 551,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
-      "id": "22294343205",
-      "title": "Tênis Meia Masculino Casual Fashion | Super Leve e Confortável",
-      "price": 29.9,
-      "originalPrice": 69.53,
-      "discountPercent": 57,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk31v0o20w00dc",
-      "url": "https://s.shopee.com.br/2gDjFKwRh3",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1329,
-      "seller": "Platina Shoes",
-      "category": "Moda",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -119,21 +133,6 @@
       "hot": true
     },
     {
-      "id": "22393516179",
-      "title": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "price": 29.9,
-      "originalPrice": 39.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
-      "url": "https://s.shopee.com.br/80FFbG46tc",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 19633,
-      "seller": "KJ Company",
-      "category": "Moda",
-      "hot": true
-    },
-    {
       "id": "47363323966",
       "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
       "price": 20.99,
@@ -148,18 +147,48 @@
       "category": "Beleza"
     },
     {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/4qIDtkN7IQ",
+      "id": "23893056827",
+      "title": "Amend Essencial Acidificante Máscara Equilíbrio do PH - 250g",
+      "price": 27.6,
+      "originalPrice": 39.9,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r69b342ob5",
+      "url": "https://s.shopee.com.br/8VBWEN4sbi",
+      "rating": 4.9,
+      "salesCount": 2258,
+      "seller": "BEAUTY ON ",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/3g6GRAFNol",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 326,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
+      "salesCount": 170,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
+    },
+    {
+      "id": "29083433141",
+      "title": "Kit 4 Cuecas Boxer Lupo Microfibra Poliamida Sem Costura Confortável Cueca Masculina Pacote Original",
+      "price": 99.99,
+      "originalPrice": 185.17,
+      "discountPercent": 46,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mt83mi11quwyf7",
+      "url": "https://s.shopee.com.br/6fjsYbYP6j",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1925,
+      "official": true,
+      "seller": "Osure",
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "21978586884",
@@ -174,48 +203,6 @@
       "salesCount": 1360,
       "seller": "All top Viagem",
       "category": "Beleza"
-    },
-    {
-      "id": "20499092615",
-      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 27.44,
-      "originalPrice": 40.99,
-      "discountPercent": 33.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
-      "url": "https://s.shopee.com.br/2LasqnMqD8",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 432,
-      "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "27268287432",
-      "title": "Brocas Titânio Escalonada Amarela Aço e Broca Corte Lateral Marcador Punção C/Estojo Organizador",
-      "price": 32.99,
-      "originalPrice": 39.99,
-      "discountPercent": 17.5,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m2ktqumjj3kj66",
-      "url": "https://s.shopee.com.br/qm5aJTnY5",
-      "rating": 4.8,
-      "salesCount": 79,
-      "seller": "Zestify.br",
-      "category": "Ferramentas"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/2VuJ39P343",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2432,
-      "seller": "Bliss Femme",
-      "category": "Moda"
     }
   ]
 }
