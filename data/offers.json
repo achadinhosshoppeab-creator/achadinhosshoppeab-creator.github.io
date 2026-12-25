@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:41:09.078Z",
+  "updatedAt": "2026-12-25T04:11:58.686Z",
   "offers": [
     {
       "id": "29564832567",
@@ -74,20 +74,6 @@
       "category": "Beleza"
     },
     {
-      "id": "21678240017",
-      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
-      "price": 33.52,
-      "originalPrice": 39.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
-      "url": "https://s.shopee.com.br/W9EfIkO0P",
-      "rating": 4.9,
-      "salesCount": 9998,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
-    },
-    {
       "id": "50752609828",
       "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
       "price": 23.33,
@@ -102,36 +88,6 @@
       "category": "Beleza"
     },
     {
-      "id": "17224393523",
-      "title": "Máscara Meu Liso Matizador Preto Salon Line 300g",
-      "price": 28.98,
-      "originalPrice": 44,
-      "discountPercent": 34.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b3-muxm4lo66djea7",
-      "url": "https://s.shopee.com.br/80FFdS6mcb",
-      "rating": 4.9,
-      "salesCount": 2057,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 25.2,
-      "originalPrice": 37.5,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/9V43QCjXhj",
-      "rating": 4.9,
-      "salesCount": 2282,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 18.27,
@@ -143,34 +99,7 @@
       "salesCount": 1677,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
-    },
-    {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/9V43QCRwYM",
-      "rating": 4.9,
-      "salesCount": 1322,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
-    },
-    {
-      "id": "44284115757",
-      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
-      "price": 17.9,
-      "originalPrice": 29.9,
-      "discountPercent": 40.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
-      "url": "https://s.shopee.com.br/1CyYekh8F",
-      "rating": 4.8,
-      "salesCount": 1417,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -232,6 +161,20 @@
       "hot": true
     },
     {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/5VXvHjWit3",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 675,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização"
+    },
+    {
       "id": "23899699078",
       "title": "BML Relógio S20 PRO MAX Série 10 Smartwatch Tela AMOLED Monitor de Frequência Cardíaca com 7 pulseiras Esportivo",
       "price": 58.68,
@@ -261,6 +204,36 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 30.95,
+      "discountPercent": 45.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/BWOIsj2Cw",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2323,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 30.89,
+      "discountPercent": 37.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/3VmqH0WLRu",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1072,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "47363323966",
       "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
       "price": 20.99,
@@ -273,20 +246,6 @@
       "salesCount": 1035,
       "seller": "nsursugar.br",
       "category": "Beleza"
-    },
-    {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/4qIDtkN7IQ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 309,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
     },
     {
       "id": "20999381894",
@@ -344,35 +303,20 @@
       "rating": 4.8,
       "salesCount": 1349,
       "seller": "All top Viagem",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "20499092615",
-      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 27.44,
-      "originalPrice": 40.99,
-      "discountPercent": 33.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
-      "url": "https://s.shopee.com.br/2LasqnMqD8",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 426,
-      "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza"
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/7fcPEfytP0",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 622,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
+      "id": "27268287432",
+      "title": "Brocas Titânio Escalonada Amarela Aço e Broca Corte Lateral Marcador Punção C/Estojo Organizador",
+      "price": 32.99,
+      "originalPrice": 39.99,
+      "discountPercent": 17.5,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m2ktqumjj3kj66",
+      "url": "https://s.shopee.com.br/qm5aJTnY5",
+      "rating": 4.8,
+      "salesCount": 65,
+      "seller": "Zestify.br",
+      "category": "Ferramentas"
     },
     {
       "id": "22394455386",
