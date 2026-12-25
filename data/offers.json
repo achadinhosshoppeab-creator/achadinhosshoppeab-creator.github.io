@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:00:17.618Z",
+  "updatedAt": "2026-12-25T11:31:05.243Z",
   "offers": [
     {
       "id": "58264924288",
@@ -14,6 +14,20 @@
       "salesCount": 904,
       "seller": "Cat Company",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "22594639462",
+      "title": "Kit 4 Utensílios de Cozinha em Aço Inoxidável Colher De Arroz e Sopa,Espátula e Escumadeira",
+      "price": 20.99,
+      "originalPrice": 58.31,
+      "discountPercent": 64,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ax-mg807tzn3kzu47",
+      "url": "https://s.shopee.com.br/907nuDgt5t",
+      "rating": 4.9,
+      "salesCount": 1863,
+      "seller": "Lecmor store",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -57,7 +71,8 @@
       "salesCount": 9998,
       "official": true,
       "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "50752609828",
@@ -74,21 +89,6 @@
       "category": "Beleza"
     },
     {
-      "id": "44284115757",
-      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
-      "price": 17.9,
-      "originalPrice": 29.9,
-      "discountPercent": 40.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
-      "url": "https://s.shopee.com.br/1CyYekh8F",
-      "rating": 4.8,
-      "salesCount": 1417,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -100,7 +100,8 @@
       "salesCount": 2554,
       "official": true,
       "seller": "Primacial",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "23793592187",
@@ -115,21 +116,6 @@
       "official": true,
       "seller": "Pet Charm",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "22294343205",
-      "title": "Tênis Meia Masculino Casual Fashion | Super Leve e Confortável",
-      "price": 29.9,
-      "originalPrice": 69.53,
-      "discountPercent": 57,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk31v0o20w00dc",
-      "url": "https://s.shopee.com.br/2gDjFKwRh3",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1358,
-      "seller": "Platina Shoes",
-      "category": "Moda",
       "hot": true
     },
     {
@@ -161,20 +147,6 @@
       "seller": "Ulife.Loja.Oficial",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/9ARCzMrg6v",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1035,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
     },
     {
       "id": "22698935244",
@@ -219,33 +191,17 @@
       "category": "Beleza"
     },
     {
-      "id": "20499092615",
-      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 27.44,
-      "originalPrice": 40.99,
-      "discountPercent": 33.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
-      "url": "https://s.shopee.com.br/2LasqnMqD8",
-      "hasVariantPrices": true,
+      "id": "27268287432",
+      "title": "Brocas Titânio Escalonada Amarela Aço e Broca Corte Lateral Marcador Punção C/Estojo Organizador",
+      "price": 32.99,
+      "originalPrice": 39.99,
+      "discountPercent": 17.5,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m2ktqumjj3kj66",
+      "url": "https://s.shopee.com.br/qm5aJTnY5",
       "rating": 4.8,
-      "salesCount": 426,
-      "seller": "Shopping.de.maquiagem.barato",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/7fcPEfytP0",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 622,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
+      "salesCount": 65,
+      "seller": "Zestify.br",
+      "category": "Ferramentas"
     }
   ]
 }
