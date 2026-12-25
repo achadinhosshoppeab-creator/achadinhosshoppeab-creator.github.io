@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:58:10.655Z",
+  "updatedAt": "2026-12-25T13:20:22.084Z",
   "offers": [
     {
       "id": "29564832567",
@@ -48,16 +48,17 @@
       "hot": true
     },
     {
-      "id": "22594639462",
-      "title": "Kit 4 Utensílios de Cozinha em Aço Inoxidável Colher De Arroz e Sopa,Espátula e Escumadeira",
-      "price": 20.99,
-      "originalPrice": 58.31,
-      "discountPercent": 64,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ax-mg807tzn3kzu47",
-      "url": "https://s.shopee.com.br/907nuDgt5t",
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/4fyoGiJqls",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1863,
-      "seller": "Lecmor store",
+      "salesCount": 673,
+      "seller": "RRV Express",
       "category": "Cozinha",
       "hot": true
     },
@@ -104,6 +105,21 @@
       "category": "Beleza"
     },
     {
+      "id": "44284115757",
+      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
+      "price": 17.9,
+      "originalPrice": 29.9,
+      "discountPercent": 40.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
+      "url": "https://s.shopee.com.br/1CyYekh8F",
+      "rating": 4.8,
+      "salesCount": 1417,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -116,35 +132,6 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza"
-    },
-    {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/AUwae1w2rl",
-      "rating": 4.9,
-      "salesCount": 505,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22294343205",
-      "title": "Tênis Meia Masculino Casual Fashion | Super Leve e Confortável",
-      "price": 29.9,
-      "originalPrice": 69.53,
-      "discountPercent": 57,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk31v0o20w00dc",
-      "url": "https://s.shopee.com.br/2gDjFKwRh3",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1358,
-      "seller": "Platina Shoes",
-      "category": "Moda",
-      "hot": true
     },
     {
       "id": "21299367155",
@@ -192,6 +179,20 @@
       "hot": true
     },
     {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/9ARCzMrg6v",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 1035,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
+    },
+    {
       "id": "22698935244",
       "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
       "price": 43.82,
@@ -234,32 +235,18 @@
       "category": "Beleza"
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/7fcPEfytP0",
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 27.44,
+      "originalPrice": 40.99,
+      "discountPercent": 33.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
+      "url": "https://s.shopee.com.br/2LasqnMqD8",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 622,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/2VuJ39P343",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2405,
-      "seller": "Bliss Femme",
-      "category": "Moda"
+      "rating": 4.8,
+      "salesCount": 426,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza"
     }
   ]
 }
