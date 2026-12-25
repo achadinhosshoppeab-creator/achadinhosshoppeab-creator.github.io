@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:52:49.085Z",
+  "updatedAt": "2026-12-25T08:24:39.815Z",
   "offers": [
     {
       "id": "29564832567",
@@ -32,18 +32,18 @@
       "category": "Beleza"
     },
     {
-      "id": "22594639462",
-      "title": "Kit 4 Utensílios de Cozinha em Aço Inoxidável Colher De Arroz e Sopa,Espátula e Escumadeira",
-      "price": 20.99,
-      "originalPrice": 58.31,
-      "discountPercent": 64,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ax-mg807tzn3kzu47",
-      "url": "https://s.shopee.com.br/907nuDgt5t",
+      "id": "58264924288",
+      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
+      "price": 15.98,
+      "originalPrice": 22.98,
+      "discountPercent": 30.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
+      "url": "https://s.shopee.com.br/2BHSePL5rY",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1863,
-      "seller": "Lecmor store",
-      "category": "Cozinha",
-      "hot": true
+      "salesCount": 904,
+      "seller": "Cat Company",
+      "category": "Beleza"
     },
     {
       "id": "23194244914",
@@ -88,6 +88,20 @@
       "category": "Beleza"
     },
     {
+      "id": "50752609828",
+      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
+      "price": 23.33,
+      "originalPrice": 27.67,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
+      "url": "https://s.shopee.com.br/2gDjFKJBqT",
+      "rating": 4.8,
+      "salesCount": 1596,
+      "official": true,
+      "seller": "Brand Choice",
+      "category": "Beleza"
+    },
+    {
       "id": "17224393523",
       "title": "Máscara Meu Liso Matizador Preto Salon Line 300g",
       "price": 28.98,
@@ -103,20 +117,6 @@
       "hot": true
     },
     {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 25.2,
-      "originalPrice": 37.5,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/9V43QCjXhj",
-      "rating": 4.9,
-      "salesCount": 2282,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza"
-    },
-    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 18.27,
@@ -128,7 +128,8 @@
       "salesCount": 1677,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "23194335323",
@@ -142,6 +143,21 @@
       "salesCount": 1322,
       "seller": "Belezafemininacosmeticosoficial",
       "category": "Beleza"
+    },
+    {
+      "id": "44284115757",
+      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
+      "price": 17.9,
+      "originalPrice": 29.9,
+      "discountPercent": 40.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
+      "url": "https://s.shopee.com.br/1CyYekh8F",
+      "rating": 4.8,
+      "salesCount": 1417,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "21498313388",
@@ -185,21 +201,6 @@
       "official": true,
       "seller": "Pet Charm",
       "category": "Pet e bebê"
-    },
-    {
-      "id": "23899699078",
-      "title": "BML Relógio S20 PRO MAX Série 10 Smartwatch Tela AMOLED Monitor de Frequência Cardíaca com 7 pulseiras Esportivo",
-      "price": 58.68,
-      "originalPrice": 99.46,
-      "discountPercent": 41,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mtdibcnpz75u3e",
-      "url": "https://s.shopee.com.br/5qAl7bqTsW",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 1288,
-      "seller": "VIGO VARIEDADES",
-      "category": "Eletrônicos",
-      "hot": true
     },
     {
       "id": "21299367155",
@@ -260,6 +261,20 @@
       "category": "Beleza"
     },
     {
+      "id": "22698935244",
+      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
+      "price": 43.82,
+      "originalPrice": 58.09,
+      "discountPercent": 24.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
+      "url": "https://s.shopee.com.br/4qIDtkN7IQ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 309,
+      "seller": "EXEED SHOPPING",
+      "category": "Eletrônicos"
+    },
+    {
       "id": "20999381894",
       "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
       "price": 19.3,
@@ -272,6 +287,20 @@
       "salesCount": 3127,
       "seller": "Life Hack Homeware",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/3g6GRAFNol",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 178,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
     },
     {
       "id": "29083433141",
@@ -330,6 +359,19 @@
       "salesCount": 622,
       "seller": "caybax.br",
       "category": "Casa e organização"
+    },
+    {
+      "id": "27268287432",
+      "title": "Brocas Titânio Escalonada Amarela Aço e Broca Corte Lateral Marcador Punção C/Estojo Organizador",
+      "price": 32.99,
+      "originalPrice": 39.99,
+      "discountPercent": 17.5,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m2ktqumjj3kj66",
+      "url": "https://s.shopee.com.br/qm5aJTnY5",
+      "rating": 4.8,
+      "salesCount": 65,
+      "seller": "Zestify.br",
+      "category": "Ferramentas"
     },
     {
       "id": "22394455386",
