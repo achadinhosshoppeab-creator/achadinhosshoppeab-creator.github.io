@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:49:37.083Z",
+  "updatedAt": "2026-12-25T07:21:00.381Z",
   "offers": [
     {
       "id": "29564832567",
@@ -44,6 +44,20 @@
       "salesCount": 904,
       "seller": "Cat Company",
       "category": "Beleza"
+    },
+    {
+      "id": "22594639462",
+      "title": "Kit 4 Utensílios de Cozinha em Aço Inoxidável Colher De Arroz e Sopa,Espátula e Escumadeira",
+      "price": 20.99,
+      "originalPrice": 58.31,
+      "discountPercent": 64,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ax-mg807tzn3kzu47",
+      "url": "https://s.shopee.com.br/907nuDgt5t",
+      "rating": 4.9,
+      "salesCount": 1863,
+      "seller": "Lecmor store",
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "23194244914",
@@ -113,8 +127,7 @@
       "salesCount": 2057,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "26992173230",
@@ -158,6 +171,21 @@
       "category": "Beleza"
     },
     {
+      "id": "44284115757",
+      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
+      "price": 17.9,
+      "originalPrice": 29.9,
+      "discountPercent": 40.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
+      "url": "https://s.shopee.com.br/1CyYekh8F",
+      "rating": 4.8,
+      "salesCount": 1417,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "21498313388",
       "title": "Calça Jeans Baggy Balão Reta Masculina Preta Boca Larga 100% Jeans Bag Sk8 Streetwear Tecido Premium",
       "price": 74.21,
@@ -198,7 +226,7 @@
       "salesCount": 505,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Casa e organização"
     },
     {
       "id": "22294343205",
@@ -271,8 +299,7 @@
       "rating": 4.9,
       "salesCount": 1072,
       "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "47363323966",
@@ -287,20 +314,6 @@
       "salesCount": 1035,
       "seller": "nsursugar.br",
       "category": "Beleza"
-    },
-    {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/4qIDtkN7IQ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 309,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
     },
     {
       "id": "20999381894",
@@ -375,20 +388,6 @@
       "category": "Beleza"
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/7fcPEfytP0",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 622,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
-    },
-    {
       "id": "27268287432",
       "title": "Brocas Titânio Escalonada Amarela Aço e Broca Corte Lateral Marcador Punção C/Estojo Organizador",
       "price": 32.99,
@@ -400,20 +399,6 @@
       "salesCount": 65,
       "seller": "Zestify.br",
       "category": "Ferramentas"
-    },
-    {
-      "id": "22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "originalPrice": 39.97,
-      "discountPercent": 17.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "url": "https://s.shopee.com.br/2VuJ39P343",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2405,
-      "seller": "Bliss Femme",
-      "category": "Moda"
     }
   ]
 }
