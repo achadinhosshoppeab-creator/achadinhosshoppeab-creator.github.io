@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-26T12:36:10.070Z",
+  "updatedAt": "2026-12-26T12:57:48.810Z",
   "offers": [
     {
-      "id": "58264924288",
-      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
-      "price": 15.98,
-      "originalPrice": 22.98,
-      "discountPercent": 30.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
-      "url": "https://s.shopee.com.br/2BHSePL5rY",
-      "hasVariantPrices": true,
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/8Ks5zpdawQ",
       "rating": 4.9,
-      "salesCount": 846,
-      "seller": "Cat Company",
+      "salesCount": 793,
+      "official": true,
+      "seller": "Zencial",
       "category": "Beleza",
       "hot": true
     },
@@ -30,19 +30,6 @@
       "seller": "RRV Express",
       "category": "Cozinha",
       "hot": true
-    },
-    {
-      "id": "23898376172",
-      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
-      "price": 36.9,
-      "originalPrice": 46.9,
-      "discountPercent": 21.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
-      "url": "https://s.shopee.com.br/7Kzb93vJuj",
-      "rating": 4.9,
-      "salesCount": 598,
-      "seller": "yofiecommerce",
-      "category": "Pet e bebê"
     },
     {
       "id": "22298665204",
@@ -73,18 +60,32 @@
       "category": "Beleza"
     },
     {
-      "id": "50752609828",
-      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
-      "price": 23.33,
-      "originalPrice": 27.67,
-      "discountPercent": 15.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
-      "url": "https://s.shopee.com.br/2gDjFKJBqT",
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/9V43QCRwYM",
       "rating": 4.8,
-      "salesCount": 1590,
-      "official": true,
-      "seller": "Brand Choice",
+      "salesCount": 1312,
+      "seller": "Belezafemininacosmeticosoficial",
       "category": "Beleza"
+    },
+    {
+      "id": "44284115757",
+      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
+      "price": 17.9,
+      "originalPrice": 29.9,
+      "discountPercent": 40.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
+      "url": "https://s.shopee.com.br/1CyYekh8F",
+      "rating": 4.8,
+      "salesCount": 1301,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "21498313388",
@@ -113,8 +114,7 @@
       "salesCount": 2505,
       "official": true,
       "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "23793592187",
@@ -205,18 +205,46 @@
       "category": "Eletrônicos"
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/3g6GRAFNol",
+      "id": "21978586884",
+      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
+      "price": 19.41,
+      "originalPrice": 22.99,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
+      "url": "https://s.shopee.com.br/3qPgfeUkXO",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1371,
+      "seller": "All top Viagem",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 29.99,
+      "originalPrice": 40.99,
+      "discountPercent": 26.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
+      "url": "https://s.shopee.com.br/2LasqnMqD8",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 404,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/7fcPEfytP0",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 174,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
+      "salesCount": 619,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     }
   ]
 }
