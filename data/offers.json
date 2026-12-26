@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-26T11:53:58.263Z",
+  "updatedAt": "2026-12-26T12:14:55.409Z",
   "offers": [
+    {
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/8Ks5zpdawQ",
+      "rating": 4.9,
+      "salesCount": 793,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "23194244914",
       "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
@@ -27,8 +42,7 @@
       "rating": 4.9,
       "salesCount": 598,
       "seller": "yofiecommerce",
-      "category": "Pet e bebê",
-      "hot": true
+      "category": "Pet e bebê"
     },
     {
       "id": "22298665204",
@@ -45,47 +59,18 @@
       "category": "Beleza"
     },
     {
-      "id": "21678240017",
-      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
-      "price": 33.52,
-      "originalPrice": 39.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
-      "url": "https://s.shopee.com.br/W9EfIkO0P",
-      "rating": 4.9,
-      "salesCount": 9428,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/9V43QCRwYM",
+      "id": "21498313388",
+      "title": "Calça Jeans Baggy Balão Reta Masculina Preta Boca Larga 100% Jeans Bag Sk8 Streetwear Tecido Premium",
+      "price": 74.21,
+      "originalPrice": 195.29,
+      "discountPercent": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mnbkltfxga2o29",
+      "url": "https://s.shopee.com.br/1CyHY4B3y",
+      "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 1312,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "44284115757",
-      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
-      "price": 17.9,
-      "originalPrice": 29.9,
-      "discountPercent": 40.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
-      "url": "https://s.shopee.com.br/1CyYekh8F",
-      "rating": 4.8,
-      "salesCount": 1301,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização",
+      "salesCount": 2673,
+      "seller": "Alvemi",
+      "category": "Moda",
       "hot": true
     },
     {
@@ -119,6 +104,21 @@
       "hot": true
     },
     {
+      "id": "21299367155",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 19.3,
+      "originalPrice": 27.89,
+      "discountPercent": 30.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mucaft9u86bmd5",
+      "url": "https://s.shopee.com.br/AUwaZkbV5d",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1104,
+      "seller": "Larsul",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "22698935244",
       "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
       "price": 43.82,
@@ -134,6 +134,20 @@
       "hot": true
     },
     {
+      "id": "20999381894",
+      "title": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "price": 19.3,
+      "originalPrice": 22.95,
+      "discountPercent": 15.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
+      "url": "https://s.shopee.com.br/9fNTaDefmW",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3058,
+      "seller": "Life Hack Homeware",
+      "category": "Casa e organização"
+    },
+    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -145,7 +159,22 @@
       "rating": 4.8,
       "salesCount": 1371,
       "seller": "All top Viagem",
-      "category": "Beleza"
+      "category": "Casa e organização"
+    },
+    {
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 29.99,
+      "originalPrice": 40.99,
+      "discountPercent": 26.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
+      "url": "https://s.shopee.com.br/2LasqnMqD8",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 404,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza",
+      "hot": true
     }
   ]
 }
