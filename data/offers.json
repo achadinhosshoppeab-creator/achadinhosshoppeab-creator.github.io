@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-26T19:02:57.363Z",
+  "updatedAt": "2026-12-26T19:24:33.547Z",
   "offers": [
+    {
+      "id": "58261587690",
+      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "price": 137.9,
+      "originalPrice": 299,
+      "discountPercent": 53.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "url": "https://s.shopee.com.br/8Ks5zpdawQ",
+      "rating": 4.9,
+      "salesCount": 759,
+      "official": true,
+      "seller": "Zencial",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/4fyoGiJqls",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 665,
+      "seller": "RRV Express",
+      "category": "Cozinha",
+      "hot": true
+    },
     {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
@@ -11,7 +41,7 @@
       "url": "https://s.shopee.com.br/9V43SD3i8k",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 440,
+      "salesCount": 400,
       "seller": "MYSHOPSITE",
       "category": "Beleza"
     },
@@ -24,7 +54,7 @@
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
       "url": "https://s.shopee.com.br/W9EfIkO0P",
       "rating": 4.9,
-      "salesCount": 9428,
+      "salesCount": 8771,
       "official": true,
       "seller": "KOKESHI OFICIAL",
       "category": "Beleza",
@@ -43,21 +73,6 @@
       "official": true,
       "seller": "Brand Choice",
       "category": "Beleza"
-    },
-    {
-      "id": "44284115757",
-      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
-      "price": 17.9,
-      "originalPrice": 29.9,
-      "discountPercent": 40.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
-      "url": "https://s.shopee.com.br/1CyYekh8F",
-      "rating": 4.8,
-      "salesCount": 1301,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização",
-      "hot": true
     },
     {
       "id": "22894246754",
@@ -91,21 +106,6 @@
       "hot": true
     },
     {
-      "id": "23899699078",
-      "title": "BML Relógio S20 PRO MAX Série 10 Smartwatch Tela AMOLED Monitor de Frequência Cardíaca com 7 pulseiras Esportivo",
-      "price": 58.68,
-      "originalPrice": 99.46,
-      "discountPercent": 41,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mtdibcnpz75u3e",
-      "url": "https://s.shopee.com.br/5qAl7bqTsW",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 1309,
-      "seller": "VIGO VARIEDADES",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
       "id": "22098082869",
       "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
       "price": 16.95,
@@ -115,7 +115,7 @@
       "url": "https://s.shopee.com.br/BWOIsj2Cw",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 2407,
+      "salesCount": 2463,
       "seller": "Panda Max Brasil",
       "category": "Casa e organização",
       "hot": true
@@ -136,35 +136,6 @@
       "hot": true
     },
     {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/9ARCzMrg6v",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1002,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
-    },
-    {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/4qIDtkN7IQ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 301,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
       "id": "22398906461",
       "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
       "price": 15.3,
@@ -176,6 +147,21 @@
       "rating": 4.9,
       "salesCount": 174,
       "seller": "Loja do Abençoado F",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "21978586884",
+      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
+      "price": 19.41,
+      "originalPrice": 22.99,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
+      "url": "https://s.shopee.com.br/3qPgfeUkXO",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1371,
+      "seller": "All top Viagem",
       "category": "Beleza"
     }
   ]
