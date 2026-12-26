@@ -1,19 +1,18 @@
 {
-  "updatedAt": "2026-12-26T14:00:52.307Z",
+  "updatedAt": "2026-12-26T14:23:21.115Z",
   "offers": [
     {
-      "id": "22298665204",
-      "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
-      "price": 31.9,
-      "originalPrice": 38,
-      "discountPercent": 16.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb0530cqv855a5",
-      "url": "https://s.shopee.com.br/9V43SD3i8k",
-      "hasVariantPrices": true,
+      "id": "23898376172",
+      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
+      "price": 36.9,
+      "originalPrice": 46.9,
+      "discountPercent": 21.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
+      "url": "https://s.shopee.com.br/7Kzb93vJuj",
       "rating": 4.9,
-      "salesCount": 440,
-      "seller": "MYSHOPSITE",
-      "category": "Beleza",
+      "salesCount": 598,
+      "seller": "yofiecommerce",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -32,6 +31,21 @@
       "hot": true
     },
     {
+      "id": "21498313388",
+      "title": "Calça Jeans Baggy Balão Reta Masculina Preta Boca Larga 100% Jeans Bag Sk8 Streetwear Tecido Premium",
+      "price": 74.21,
+      "originalPrice": 195.29,
+      "discountPercent": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mnbkltfxga2o29",
+      "url": "https://s.shopee.com.br/1CyHY4B3y",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2673,
+      "seller": "Alvemi",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -44,6 +58,21 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23899699078",
+      "title": "BML Relógio S20 PRO MAX Série 10 Smartwatch Tela AMOLED Monitor de Frequência Cardíaca com 7 pulseiras Esportivo",
+      "price": 58.68,
+      "originalPrice": 99.46,
+      "discountPercent": 41,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mtdibcnpz75u3e",
+      "url": "https://s.shopee.com.br/5qAl7bqTsW",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 1309,
+      "seller": "VIGO VARIEDADES",
+      "category": "Eletrônicos",
       "hot": true
     },
     {
@@ -74,6 +103,35 @@
       "salesCount": 3058,
       "seller": "Life Hack Homeware",
       "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "21978586884",
+      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
+      "price": 19.41,
+      "originalPrice": 22.99,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
+      "url": "https://s.shopee.com.br/3qPgfeUkXO",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1371,
+      "seller": "All top Viagem",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 29.99,
+      "originalPrice": 40.99,
+      "discountPercent": 26.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
+      "url": "https://s.shopee.com.br/2LasqnMqD8",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 404,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza",
       "hot": true
     }
   ]
