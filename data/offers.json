@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:48:07.472Z",
+  "updatedAt": "2026-12-26T03:19:27.168Z",
   "offers": [
     {
       "id": "58261587690",
@@ -13,6 +13,20 @@
       "salesCount": 793,
       "official": true,
       "seller": "Zencial",
+      "category": "Beleza"
+    },
+    {
+      "id": "58264924288",
+      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
+      "price": 15.98,
+      "originalPrice": 22.98,
+      "discountPercent": 30.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
+      "url": "https://s.shopee.com.br/2BHSePL5rY",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 846,
+      "seller": "Cat Company",
       "category": "Beleza"
     },
     {
@@ -30,18 +44,17 @@
       "hot": true
     },
     {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/4fyoGiJqls",
-      "hasVariantPrices": true,
+      "id": "23898376172",
+      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
+      "price": 36.9,
+      "originalPrice": 46.9,
+      "discountPercent": 21.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
+      "url": "https://s.shopee.com.br/7Kzb93vJuj",
       "rating": 4.9,
-      "salesCount": 665,
-      "seller": "RRV Express",
-      "category": "Cozinha"
+      "salesCount": 598,
+      "seller": "yofiecommerce",
+      "category": "Pet e bebê"
     },
     {
       "id": "22298665204",
@@ -72,6 +85,20 @@
       "category": "Beleza"
     },
     {
+      "id": "50752609828",
+      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
+      "price": 23.33,
+      "originalPrice": 27.67,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
+      "url": "https://s.shopee.com.br/2gDjFKJBqT",
+      "rating": 4.8,
+      "salesCount": 1590,
+      "official": true,
+      "seller": "Brand Choice",
+      "category": "Beleza"
+    },
+    {
       "id": "17224393523",
       "title": "Máscara Meu Liso Matizador Preto Salon Line 300g",
       "price": 28.98,
@@ -81,21 +108,6 @@
       "url": "https://s.shopee.com.br/80FFdS6mcb",
       "rating": 4.9,
       "salesCount": 2081,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 25.2,
-      "originalPrice": 37.5,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/9V43QCjXhj",
-      "rating": 4.9,
-      "salesCount": 2270,
       "official": true,
       "seller": "Salon Line",
       "category": "Beleza",
@@ -113,7 +125,8 @@
       "salesCount": 1660,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "23194335323",
@@ -144,6 +157,21 @@
       "hot": true
     },
     {
+      "id": "21498313388",
+      "title": "Calça Jeans Baggy Balão Reta Masculina Preta Boca Larga 100% Jeans Bag Sk8 Streetwear Tecido Premium",
+      "price": 74.21,
+      "originalPrice": 195.29,
+      "discountPercent": 62,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mnbkltfxga2o29",
+      "url": "https://s.shopee.com.br/1CyHY4B3y",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 2673,
+      "seller": "Alvemi",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -169,7 +197,7 @@
       "salesCount": 468,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Casa e organização"
+      "category": "Pet e bebê"
     },
     {
       "id": "22294343205",
@@ -184,21 +212,6 @@
       "salesCount": 1376,
       "seller": "Platina Shoes",
       "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "23899699078",
-      "title": "BML Relógio S20 PRO MAX Série 10 Smartwatch Tela AMOLED Monitor de Frequência Cardíaca com 7 pulseiras Esportivo",
-      "price": 58.68,
-      "originalPrice": 99.46,
-      "discountPercent": 41,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mtdibcnpz75u3e",
-      "url": "https://s.shopee.com.br/5qAl7bqTsW",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 1309,
-      "seller": "VIGO VARIEDADES",
-      "category": "Eletrônicos",
       "hot": true
     },
     {
@@ -274,25 +287,25 @@
       "category": "Casa e organização"
     },
     {
-      "id": "21978586884",
-      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
-      "price": 19.41,
-      "originalPrice": 22.99,
-      "discountPercent": 15.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
-      "url": "https://s.shopee.com.br/3qPgfeUkXO",
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/3g6GRAFNol",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1371,
-      "seller": "All top Viagem",
-      "category": "Casa e organização"
+      "rating": 4.9,
+      "salesCount": 174,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
     },
     {
       "id": "20499092615",
       "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
-      "price": 27.44,
+      "price": 29.99,
       "originalPrice": 40.99,
-      "discountPercent": 33.1,
+      "discountPercent": 26.8,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
       "url": "https://s.shopee.com.br/2LasqnMqD8",
       "hasVariantPrices": true,
