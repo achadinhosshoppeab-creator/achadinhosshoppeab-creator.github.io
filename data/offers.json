@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:26:14.297Z",
+  "updatedAt": "2026-12-26T05:57:12.229Z",
   "offers": [
     {
       "id": "58261587690",
@@ -42,6 +42,20 @@
       "seller": "Lecmor store",
       "category": "Cozinha",
       "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/4fyoGiJqls",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 665,
+      "seller": "RRV Express",
+      "category": "Cozinha"
     },
     {
       "id": "23898376172",
@@ -156,21 +170,6 @@
       "category": "Beleza"
     },
     {
-      "id": "44284115757",
-      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
-      "price": 17.9,
-      "originalPrice": 29.9,
-      "discountPercent": 40.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
-      "url": "https://s.shopee.com.br/1CyYekh8F",
-      "rating": 4.8,
-      "salesCount": 1301,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "21498313388",
       "title": "Calça Jeans Baggy Balão Reta Masculina Preta Boca Larga 100% Jeans Bag Sk8 Streetwear Tecido Premium",
       "price": 74.21,
@@ -211,7 +210,22 @@
       "salesCount": 468,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Casa e organização"
+    },
+    {
+      "id": "22294343205",
+      "title": "Tênis Meia Masculino Casual Fashion | Super Leve e Confortável",
+      "price": 29.9,
+      "originalPrice": 69.53,
+      "discountPercent": 57,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk31v0o20w00dc",
+      "url": "https://s.shopee.com.br/2gDjFKwRh3",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1376,
+      "seller": "Platina Shoes",
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "23899699078",
