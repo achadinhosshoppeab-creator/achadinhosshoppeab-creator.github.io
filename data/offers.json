@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:54:39.005Z",
+  "updatedAt": "2026-12-26T05:26:14.297Z",
   "offers": [
     {
       "id": "58261587690",
@@ -44,20 +44,6 @@
       "hot": true
     },
     {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/4fyoGiJqls",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 665,
-      "seller": "RRV Express",
-      "category": "Cozinha"
-    },
-    {
       "id": "23898376172",
       "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
       "price": 36.9,
@@ -82,6 +68,20 @@
       "rating": 4.9,
       "salesCount": 440,
       "seller": "MYSHOPSITE",
+      "category": "Beleza"
+    },
+    {
+      "id": "21678240017",
+      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+      "price": 33.52,
+      "originalPrice": 39.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
+      "url": "https://s.shopee.com.br/W9EfIkO0P",
+      "rating": 4.9,
+      "salesCount": 9428,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
       "category": "Beleza"
     },
     {
@@ -125,7 +125,8 @@
       "salesCount": 2270,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "44169267861",
@@ -210,22 +211,7 @@
       "salesCount": 468,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22294343205",
-      "title": "Tênis Meia Masculino Casual Fashion | Super Leve e Confortável",
-      "price": 29.9,
-      "originalPrice": 69.53,
-      "discountPercent": 57,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk31v0o20w00dc",
-      "url": "https://s.shopee.com.br/2gDjFKwRh3",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1376,
-      "seller": "Platina Shoes",
-      "category": "Moda",
-      "hot": true
+      "category": "Pet e bebê"
     },
     {
       "id": "23899699078",
@@ -354,7 +340,7 @@
       "rating": 4.8,
       "salesCount": 1371,
       "seller": "All top Viagem",
-      "category": "Beleza"
+      "category": "Casa e organização"
     },
     {
       "id": "20499092615",
