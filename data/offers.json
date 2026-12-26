@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:16:02.197Z",
+  "updatedAt": "2026-12-26T02:48:07.472Z",
   "offers": [
     {
       "id": "58261587690",
@@ -44,19 +44,6 @@
       "category": "Cozinha"
     },
     {
-      "id": "23898376172",
-      "title": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
-      "price": 36.9,
-      "originalPrice": 46.9,
-      "discountPercent": 21.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
-      "url": "https://s.shopee.com.br/7Kzb93vJuj",
-      "rating": 4.9,
-      "salesCount": 598,
-      "seller": "yofiecommerce",
-      "category": "Pet e bebê"
-    },
-    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -82,20 +69,6 @@
       "salesCount": 9428,
       "official": true,
       "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
-    },
-    {
-      "id": "50752609828",
-      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
-      "price": 23.33,
-      "originalPrice": 27.67,
-      "discountPercent": 15.7,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
-      "url": "https://s.shopee.com.br/2gDjFKJBqT",
-      "rating": 4.8,
-      "salesCount": 1590,
-      "official": true,
-      "seller": "Brand Choice",
       "category": "Beleza"
     },
     {
@@ -127,6 +100,33 @@
       "seller": "Salon Line",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "44169267861",
+      "title": "Body Splash Xêrosa Baunilha Doce 200ml",
+      "price": 18.27,
+      "originalPrice": 27.1,
+      "discountPercent": 32.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ap-muxqe93e1qtf1a",
+      "url": "https://s.shopee.com.br/20y300YyWP",
+      "rating": 4.9,
+      "salesCount": 1660,
+      "official": true,
+      "seller": "Salon Line",
+      "category": "Beleza"
+    },
+    {
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/9V43QCRwYM",
+      "rating": 4.8,
+      "salesCount": 1312,
+      "seller": "Belezafemininacosmeticosoficial",
+      "category": "Beleza"
     },
     {
       "id": "44284115757",
@@ -169,7 +169,7 @@
       "salesCount": 468,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Casa e organização"
     },
     {
       "id": "22294343205",
@@ -246,18 +246,18 @@
       "hot": true
     },
     {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/9ARCzMrg6v",
+      "id": "22698935244",
+      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
+      "price": 43.82,
+      "originalPrice": 58.09,
+      "discountPercent": 24.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
+      "url": "https://s.shopee.com.br/4qIDtkN7IQ",
       "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1002,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
+      "rating": 4.9,
+      "salesCount": 301,
+      "seller": "EXEED SHOPPING",
+      "category": "Eletrônicos"
     },
     {
       "id": "20999381894",
@@ -274,20 +274,6 @@
       "category": "Casa e organização"
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/3g6GRAFNol",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 174,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
-    },
-    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -299,7 +285,7 @@
       "rating": 4.8,
       "salesCount": 1371,
       "seller": "All top Viagem",
-      "category": "Beleza"
+      "category": "Casa e organização"
     },
     {
       "id": "20499092615",
@@ -314,20 +300,6 @@
       "salesCount": 404,
       "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/7fcPEfytP0",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 619,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
     }
   ]
 }
