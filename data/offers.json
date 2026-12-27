@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-27T10:06:07.717Z",
+  "updatedAt": "2026-12-27T10:38:38.445Z",
   "offers": [
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/1qeh2hHgo5",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 660,
-      "seller": "RRV Express",
-      "category": "Cozinha",
-      "hot": true
-    },
     {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
@@ -31,20 +16,6 @@
       "category": "Beleza"
     },
     {
-      "id": "21678240017",
-      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
-      "price": 33.52,
-      "originalPrice": 39.9,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
-      "url": "https://s.shopee.com.br/8KsAmYLhJB",
-      "rating": 4.9,
-      "salesCount": 8771,
-      "official": true,
-      "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
-    },
-    {
       "id": "22495005255",
       "title": "Escorredor Organizador de Louças Preto Aço Inoxidável, Rack Suspensa para Cozinha, Estante Dupla [HWC]",
       "price": 79.8,
@@ -57,21 +28,6 @@
       "salesCount": 669,
       "seller": "HWC ELETRONICS LTDA",
       "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "22296700159",
-      "title": "Conjunto Infantil Masculino De Verão – Camiseta Algodão + Bermuda Confortável | 1 a 12 Anos",
-      "price": 29.9,
-      "originalPrice": 38.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mth24blb2qypf6",
-      "url": "https://s.shopee.com.br/2gDo2M6sxS",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 5123,
-      "seller": "Moda Kids Virtual",
-      "category": "Moda",
       "hot": true
     },
     {
@@ -91,33 +47,18 @@
       "hot": true
     },
     {
-      "id": "22393516179",
-      "title": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "price": 29.9,
-      "originalPrice": 39.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
-      "url": "https://s.shopee.com.br/3g6LEC34vY",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 20565,
-      "seller": "KJ Company",
-      "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "18897985217",
-      "title": "Conjunto Infantil Masculino De Verão - Bermuda + Camiseta Dry-Fit Veste 2 a 12 anos",
-      "price": 29.9,
-      "originalPrice": 39.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mpjknr5wh7ghd5",
-      "url": "https://s.shopee.com.br/AUwfMkd44G",
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 30.95,
+      "discountPercent": 45.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/9fNYN1P5Mz",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 6115,
-      "seller": "KJ Company",
-      "category": "Moda",
+      "salesCount": 2463,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -136,6 +77,20 @@
       "hot": true
     },
     {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/1qeh4xeKgk",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 965,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
+    },
+    {
       "id": "22698935244",
       "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
       "price": 43.82,
@@ -147,7 +102,8 @@
       "rating": 4.9,
       "salesCount": 287,
       "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
+      "category": "Eletrônicos",
+      "hot": true
     },
     {
       "id": "21978586884",
@@ -161,7 +117,23 @@
       "rating": 4.8,
       "salesCount": 1385,
       "seller": "All top Viagem",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 23.69,
+      "discountPercent": 19,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/3LTUpNnCE7",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1003,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "20499092615",
