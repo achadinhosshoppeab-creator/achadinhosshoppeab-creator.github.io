@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:06:28.383Z",
+  "updatedAt": "2026-12-27T20:28:44.939Z",
   "offers": [
     {
       "id": "58261587690",
@@ -14,21 +14,6 @@
       "official": true,
       "seller": "Zencial",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/1qeh2hHgo5",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 655,
-      "seller": "RRV Express",
-      "category": "Cozinha",
       "hot": true
     },
     {
@@ -57,7 +42,8 @@
       "salesCount": 8074,
       "official": true,
       "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "23194335323",
@@ -104,22 +90,6 @@
       "hot": true
     },
     {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/2BHXVbjQjF",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 392,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "25596980741",
       "title": "MEIDOO Suporte magnético para facas de aço inoxidável, suporte para espátula, sem perfuração",
       "price": 36,
@@ -135,17 +105,17 @@
       "hot": true
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/20y7H8GWxX",
+      "id": "21978586884",
+      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
+      "price": 19.41,
+      "originalPrice": 22.99,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
+      "url": "https://s.shopee.com.br/3LTUraT3Me",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 170,
-      "seller": "Loja do Abençoado F",
+      "rating": 4.8,
+      "salesCount": 1373,
+      "seller": "All top Viagem",
       "category": "Beleza"
     },
     {
@@ -161,6 +131,21 @@
       "salesCount": 111,
       "seller": "YELLOW LASER 3",
       "category": "Presentes e papelaria"
+    },
+    {
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 29.99,
+      "originalPrice": 40.99,
+      "discountPercent": 26.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
+      "url": "https://s.shopee.com.br/115a3FNAnr",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 367,
+      "seller": "Shopping.de.maquiagem.barato",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "25440182699",
