@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:20:09.360Z",
+  "updatedAt": "2026-12-27T04:51:29.470Z",
   "offers": [
     {
       "id": "58261587690",
@@ -13,6 +13,20 @@
       "salesCount": 759,
       "official": true,
       "seller": "Zencial",
+      "category": "Beleza"
+    },
+    {
+      "id": "58264924288",
+      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
+      "price": 15.98,
+      "originalPrice": 22.98,
+      "discountPercent": 30.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
+      "url": "https://s.shopee.com.br/3qPlSV9YEy",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 795,
+      "seller": "Cat Company",
       "category": "Beleza"
     },
     {
@@ -71,6 +85,20 @@
       "category": "Beleza"
     },
     {
+      "id": "50752609828",
+      "title": " Conjunto de 3 Batons de Longa Duração: Não Transfere, Brilho Labial Hidratante, Tons Nude",
+      "price": 23.33,
+      "originalPrice": 27.67,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
+      "url": "https://s.shopee.com.br/LptI4MsL7",
+      "rating": 4.8,
+      "salesCount": 1587,
+      "official": true,
+      "seller": "Brand Choice",
+      "category": "Beleza"
+    },
+    {
       "id": "17224393523",
       "title": "Máscara Meu Liso Matizador Preto Salon Line 300g",
       "price": 28.98,
@@ -126,6 +154,21 @@
       "salesCount": 1328,
       "seller": "Belezafemininacosmeticosoficial",
       "category": "Beleza"
+    },
+    {
+      "id": "44284115757",
+      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
+      "price": 17.9,
+      "originalPrice": 29.9,
+      "discountPercent": 40.1,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
+      "url": "https://s.shopee.com.br/7pvuBlBZRq",
+      "rating": 4.8,
+      "salesCount": 1146,
+      "official": true,
+      "seller": "Adora ",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "21498313388",
@@ -227,8 +270,7 @@
       "rating": 4.8,
       "salesCount": 20565,
       "seller": "KJ Company",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "18897985217",
@@ -303,6 +345,20 @@
       "category": "Eletrônicos"
     },
     {
+      "id": "22398906461",
+      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
+      "price": 15.3,
+      "originalPrice": 19.98,
+      "discountPercent": 23.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
+      "url": "https://s.shopee.com.br/20y7H8GWxX",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 173,
+      "seller": "Loja do Abençoado F",
+      "category": "Beleza"
+    },
+    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -314,7 +370,21 @@
       "rating": 4.8,
       "salesCount": 1385,
       "seller": "All top Viagem",
-      "category": "Beleza"
+      "category": "Casa e organização"
+    },
+    {
+      "id": "23493398563",
+      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
+      "price": 18.75,
+      "originalPrice": 22.16,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
+      "url": "https://s.shopee.com.br/115a35isdA",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 113,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "20499092615",
@@ -329,6 +399,20 @@
       "salesCount": 383,
       "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/2LaxdYZ4OP",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 599,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     }
   ]
 }
