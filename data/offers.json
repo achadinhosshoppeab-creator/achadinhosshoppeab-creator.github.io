@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:29:33.656Z",
+  "updatedAt": "2026-12-27T08:00:45.879Z",
   "offers": [
     {
       "id": "58261587690",
@@ -41,7 +41,8 @@
       "rating": 4.9,
       "salesCount": 660,
       "seller": "RRV Express",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "23898376172",
@@ -187,20 +188,6 @@
       "hot": true
     },
     {
-      "id": "22296700159",
-      "title": "Conjunto Infantil Masculino De Verão – Camiseta Algodão + Bermuda Confortável | 1 a 12 Anos",
-      "price": 29.9,
-      "originalPrice": 38.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mth24blb2qypf6",
-      "url": "https://s.shopee.com.br/2gDo2M6sxS",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 5123,
-      "seller": "Moda Kids Virtual",
-      "category": "Moda"
-    },
-    {
       "id": "23793592187",
       "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
       "price": 15.35,
@@ -213,7 +200,7 @@
       "salesCount": 427,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Pet e bebê"
+      "category": "Casa e organização"
     },
     {
       "id": "22098082869",
@@ -229,35 +216,6 @@
       "seller": "Panda Max Brasil",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "22393516179",
-      "title": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "price": 29.9,
-      "originalPrice": 39.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
-      "url": "https://s.shopee.com.br/3g6LEC34vY",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 20565,
-      "seller": "KJ Company",
-      "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "18897985217",
-      "title": "Conjunto Infantil Masculino De Verão - Bermuda + Camiseta Dry-Fit Veste 2 a 12 anos",
-      "price": 29.9,
-      "originalPrice": 39.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mpjknr5wh7ghd5",
-      "url": "https://s.shopee.com.br/AUwfMkd44G",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 6115,
-      "seller": "KJ Company",
-      "category": "Moda"
     },
     {
       "id": "25596980741",
@@ -317,18 +275,18 @@
       "category": "Beleza"
     },
     {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/115a35isdA",
+      "id": "21978586884",
+      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
+      "price": 19.41,
+      "originalPrice": 22.99,
+      "discountPercent": 15.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
+      "url": "https://s.shopee.com.br/3LTUraT3Me",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 113,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "rating": 4.8,
+      "salesCount": 1385,
+      "seller": "All top Viagem",
+      "category": "Beleza"
     },
     {
       "id": "18997982042",
