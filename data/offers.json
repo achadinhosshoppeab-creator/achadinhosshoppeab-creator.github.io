@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-27T04:51:29.470Z",
+  "updatedAt": "2026-12-27T05:23:05.508Z",
   "offers": [
-    {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/2LaxfrYMbY",
-      "rating": 4.9,
-      "salesCount": 759,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza"
-    },
     {
       "id": "58264924288",
       "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
@@ -41,7 +27,8 @@
       "rating": 4.9,
       "salesCount": 660,
       "seller": "RRV Express",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "23898376172",
@@ -99,36 +86,6 @@
       "category": "Beleza"
     },
     {
-      "id": "17224393523",
-      "title": "Máscara Meu Liso Matizador Preto Salon Line 300g",
-      "price": 28.98,
-      "originalPrice": 44,
-      "discountPercent": 34.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b3-muxm4lo66djea7",
-      "url": "https://s.shopee.com.br/4LM23Y4Pqx",
-      "rating": 4.9,
-      "salesCount": 2087,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 25.2,
-      "originalPrice": 37.5,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/7fcU1feWk3",
-      "rating": 4.9,
-      "salesCount": 2262,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 18.27,
@@ -140,7 +97,8 @@
       "salesCount": 1628,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "23194335323",
@@ -168,21 +126,6 @@
       "official": true,
       "seller": "Adora ",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "21498313388",
-      "title": "Calça Jeans Baggy Balão Reta Masculina Preta Boca Larga 100% Jeans Bag Sk8 Streetwear Tecido Premium",
-      "price": 74.21,
-      "originalPrice": 195.29,
-      "discountPercent": 62,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mnbkltfxga2o29",
-      "url": "https://s.shopee.com.br/5LEZFQPmrD",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 2603,
-      "seller": "Alvemi",
-      "category": "Moda",
       "hot": true
     },
     {
@@ -270,7 +213,8 @@
       "rating": 4.8,
       "salesCount": 20565,
       "seller": "KJ Company",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "18897985217",
@@ -284,7 +228,8 @@
       "rating": 4.9,
       "salesCount": 6115,
       "seller": "KJ Company",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "25596980741",
@@ -299,21 +244,6 @@
       "salesCount": 637,
       "seller": "MEIDOO Official Store",
       "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "18997982042",
-      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
-      "price": 19.2,
-      "originalPrice": 30.89,
-      "discountPercent": 37.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
-      "url": "https://s.shopee.com.br/3LTUpNnCE7",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1003,
-      "seller": "Ulife.Loja.Oficial",
-      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -345,6 +275,20 @@
       "category": "Eletrônicos"
     },
     {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 27.29,
+      "discountPercent": 29.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/3LTUpNnCE7",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1003,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização"
+    },
+    {
       "id": "22398906461",
       "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
       "price": 15.3,
@@ -370,21 +314,7 @@
       "rating": 4.8,
       "salesCount": 1385,
       "seller": "All top Viagem",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/115a35isdA",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 113,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "category": "Beleza"
     },
     {
       "id": "20499092615",
