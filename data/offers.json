@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:49:23.425Z",
+  "updatedAt": "2026-12-27T16:10:18.720Z",
   "offers": [
     {
       "id": "22298665204",
@@ -13,8 +13,7 @@
       "rating": 4.9,
       "salesCount": 400,
       "seller": "MYSHOPSITE",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "21678240017",
@@ -104,6 +103,21 @@
       "salesCount": 965,
       "seller": "nsursugar.br",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "22698935244",
+      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
+      "price": 43.82,
+      "originalPrice": 58.09,
+      "discountPercent": 24.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
+      "url": "https://s.shopee.com.br/9Kki0hm7YW",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 287,
+      "seller": "EXEED SHOPPING",
+      "category": "Eletrônicos",
       "hot": true
     },
     {
