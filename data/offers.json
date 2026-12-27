@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:10:18.720Z",
+  "updatedAt": "2026-12-27T16:31:14.406Z",
   "offers": [
     {
       "id": "22298665204",
@@ -13,7 +13,8 @@
       "rating": 4.9,
       "salesCount": 400,
       "seller": "MYSHOPSITE",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "21678240017",
@@ -27,6 +28,20 @@
       "salesCount": 8771,
       "official": true,
       "seller": "KOKESHI OFICIAL",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/AKdFCZ8JCs",
+      "rating": 4.8,
+      "salesCount": 1328,
+      "seller": "Belezafemininacosmeticosoficial",
       "category": "Beleza",
       "hot": true
     },
@@ -46,21 +61,6 @@
       "hot": true
     },
     {
-      "id": "22495005255",
-      "title": "Escorredor Organizador de Louças Preto Aço Inoxidável, Rack Suspensa para Cozinha, Estante Dupla [HWC]",
-      "price": 79.8,
-      "originalPrice": 199.5,
-      "discountPercent": 60,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-msnhqzjk50xz3d",
-      "url": "https://s.shopee.com.br/5VXzTn93cL",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 669,
-      "seller": "HWC ELETRONICS LTDA",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
       "id": "22296700159",
       "title": "Conjunto Infantil Masculino De Verão – Camiseta Algodão + Bermuda Confortável | 1 a 12 Anos",
       "price": 29.9,
@@ -76,51 +76,6 @@
       "hot": true
     },
     {
-      "id": "25596980741",
-      "title": "MEIDOO Suporte magnético para facas de aço inoxidável, suporte para espátula, sem perfuração",
-      "price": 36,
-      "originalPrice": 72,
-      "discountPercent": 50,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mephp8jn52puca",
-      "url": "https://s.shopee.com.br/5LEZHU9gxI",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 637,
-      "seller": "MEIDOO Official Store",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/1qeh4xeKgk",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 965,
-      "seller": "nsursugar.br",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/9Kki0hm7YW",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 287,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos",
-      "hot": true
-    },
-    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -132,6 +87,21 @@
       "rating": 4.8,
       "salesCount": 1385,
       "seller": "All top Viagem",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "20499092615",
+      "title": "BB Cream/Base/Corretivo com Esponja com Formato de Cogumelo / Base Clareador Maquiagem Creme Clareador Cor Marfim e Natu",
+      "price": 29.99,
+      "originalPrice": 40.99,
+      "discountPercent": 26.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
+      "url": "https://s.shopee.com.br/115a3FNAnr",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 383,
+      "seller": "Shopping.de.maquiagem.barato",
       "category": "Beleza",
       "hot": true
     }
