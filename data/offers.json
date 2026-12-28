@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-28T21:08:13.268Z",
+  "updatedAt": "2026-12-28T21:29:49.133Z",
   "offers": [
+    {
+      "id": "18866975811",
+      "title": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
+      "price": 29.68,
+      "originalPrice": 38.97,
+      "discountPercent": 23.8,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259u-mrqkxrp0z85if5",
+      "url": "https://s.shopee.com.br/7VJ3n1Os0E",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 5990,
+      "official": true,
+      "seller": "koksara.kbeauty",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/1qeh2hHgo5",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 649,
+      "seller": "RRV Express",
+      "category": "Cozinha",
+      "hot": true
+    },
     {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
@@ -31,20 +62,19 @@
       "hot": true
     },
     {
-      "id": "23131712327",
-      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
-      "price": 52.99,
-      "originalPrice": 64.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
-      "url": "https://s.shopee.com.br/AKdFEp91M4",
+      "id": "28867680104",
+      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
+      "price": 77.99,
+      "originalPrice": 92.68,
+      "discountPercent": 15.9,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
+      "url": "https://s.shopee.com.br/40jBevS1Di",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4749,
+      "rating": 5,
+      "salesCount": 2561,
       "official": true,
-      "seller": "UP UNDERWEAR",
-      "category": "Moda",
-      "hot": true
+      "seller": "GLORY OF SEOUL",
+      "category": "Beleza"
     },
     {
       "id": "22894246754",
@@ -77,6 +107,22 @@
       "hot": true
     },
     {
+      "id": "23793592187",
+      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
+      "price": 15.35,
+      "originalPrice": 21.06,
+      "discountPercent": 27.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
+      "url": "https://s.shopee.com.br/2BHXVbjQjF",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 357,
+      "official": true,
+      "seller": "Pet Charm",
+      "category": "Pet e bebê",
+      "hot": true
+    },
+    {
       "id": "18897985217",
       "title": "Conjunto Infantil Masculino De Verão - Bermuda + Camiseta Dry-Fit Veste 2 a 12 anos",
       "price": 29.9,
@@ -106,6 +152,21 @@
       "category": "Beleza"
     },
     {
+      "id": "58266070880",
+      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
+      "price": 161.42,
+      "originalPrice": 199.9,
+      "discountPercent": 19.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
+      "url": "https://s.shopee.com.br/5Av934NZqr",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1048,
+      "official": true,
+      "seller": "Hidrabene ",
+      "category": "Beleza"
+    },
+    {
       "id": "58264684239",
       "title": "Kit Hidrabene Clareador Skincare Clareador Facial: Sabonete, Protetor 70 FPS e Sérum Multicorretivo",
       "price": 64.9,
@@ -117,24 +178,7 @@
       "salesCount": 11907,
       "official": true,
       "seller": "Hidrabene ",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22198012044",
-      "title": "Tenis Infantil Menino Masculino Sapato Infantil Menino Tenis Infantil Masculino",
-      "price": 51.9,
-      "originalPrice": 63.9,
-      "discountPercent": 18.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-msy1v6auq5frc1",
-      "url": "https://s.shopee.com.br/6AngEnijaj",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 1557,
-      "official": true,
-      "seller": "Club_Happy",
-      "category": "Moda",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "58251055533",
@@ -150,6 +194,21 @@
       "seller": "Capiforte Tools.BR",
       "category": "Ferramentas",
       "hot": true
+    },
+    {
+      "id": "53206856617",
+      "title": "Lovito Nacional Vestido Casual Feminino Primavera/verão LK4LD398",
+      "price": 56.33,
+      "originalPrice": 70.05,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b5-mvfk0xy1su1092",
+      "url": "https://s.shopee.com.br/50bjL9FfEL",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1403,
+      "official": true,
+      "seller": "Lovito Loja Oficial",
+      "category": "Moda"
     }
   ]
 }
