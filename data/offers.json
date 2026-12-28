@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:50:42.799Z",
+  "updatedAt": "2026-12-28T05:21:40.712Z",
   "offers": [
     {
       "id": "58261587690",
@@ -43,21 +43,7 @@
       "salesCount": 6022,
       "official": true,
       "seller": "koksara.kbeauty",
-      "category": "Beleza"
-    },
-    {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/1qeh2hHgo5",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 655,
-      "seller": "RRV Express",
-      "category": "Cozinha",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -104,51 +90,6 @@
       "category": "Beleza"
     },
     {
-      "id": "17224393523",
-      "title": "Máscara Meu Liso Matizador Preto Salon Line 300g",
-      "price": 28.98,
-      "originalPrice": 44,
-      "discountPercent": 34.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b3-muxm4lo66djea7",
-      "url": "https://s.shopee.com.br/4LM23Y4Pqx",
-      "rating": 4.9,
-      "salesCount": 2106,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23131712327",
-      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
-      "price": 52.99,
-      "originalPrice": 64.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
-      "url": "https://s.shopee.com.br/AKdFEp91M4",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4912,
-      "official": true,
-      "seller": "UP UNDERWEAR",
-      "category": "Moda"
-    },
-    {
-      "id": "26992173230",
-      "title": "Creme para Pentear Xô Porosidade! Definição & Selagem Máxima 1kg",
-      "price": 25.2,
-      "originalPrice": 37.5,
-      "discountPercent": 32.8,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxr2230n5kw46",
-      "url": "https://s.shopee.com.br/7fcU1feWk3",
-      "rating": 4.9,
-      "salesCount": 2280,
-      "official": true,
-      "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 18.27,
@@ -164,19 +105,6 @@
       "hot": true
     },
     {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/AKdFCZ8JCs",
-      "rating": 4.9,
-      "salesCount": 1359,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
-    },
-    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -189,6 +117,21 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza"
+    },
+    {
+      "id": "22495005255",
+      "title": "Escorredor Organizador de Louças Preto Aço Inoxidável, Rack Suspensa para Cozinha, Estante Dupla [HWC]",
+      "price": 79.8,
+      "originalPrice": 199.5,
+      "discountPercent": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-msnhqzjk50xz3d",
+      "url": "https://s.shopee.com.br/5VXzTn93cL",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 633,
+      "seller": "HWC ELETRONICS LTDA",
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "22296700159",
@@ -265,6 +208,21 @@
       "hot": true
     },
     {
+      "id": "25596980741",
+      "title": "MEIDOO Suporte magnético para facas de aço inoxidável, suporte para espátula, sem perfuração",
+      "price": 36,
+      "originalPrice": 72,
+      "discountPercent": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mephp8jn52puca",
+      "url": "https://s.shopee.com.br/5LEZHU9gxI",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 622,
+      "seller": "MEIDOO Official Store",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
       "id": "47363323966",
       "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
       "price": 20.99,
@@ -277,34 +235,6 @@
       "salesCount": 929,
       "seller": "nsursugar.br",
       "category": "Beleza"
-    },
-    {
-      "id": "44284115757",
-      "title": "Varal Portatil Para Apartamento Secador De Roupas Pratico e Retratil Para Janela e Parede - Kaziva",
-      "price": 17.9,
-      "originalPrice": 23.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ba-mslb9pb96c5ee4",
-      "url": "https://s.shopee.com.br/7pvuBlBZRq",
-      "rating": 4.8,
-      "salesCount": 992,
-      "official": true,
-      "seller": "Adora ",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "22698935244",
-      "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
-      "price": 43.82,
-      "originalPrice": 58.09,
-      "discountPercent": 24.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvodv2c6klj611",
-      "url": "https://s.shopee.com.br/9Kki0hm7YW",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 266,
-      "seller": "EXEED SHOPPING",
-      "category": "Eletrônicos"
     },
     {
       "id": "58266070880",
@@ -419,20 +349,6 @@
       "official": true,
       "seller": "Club_Happy",
       "category": "Moda"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/2LaxdYZ4OP",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 589,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
     },
     {
       "id": "58251055533",
