@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-28T05:53:41.768Z",
+  "updatedAt": "2026-12-28T06:24:57.060Z",
   "offers": [
-    {
-      "id": "58261587690",
-      "title": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
-      "price": 137.9,
-      "originalPrice": 299,
-      "discountPercent": 53.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
-      "url": "https://s.shopee.com.br/2LaxfrYMbY",
-      "rating": 4.9,
-      "salesCount": 714,
-      "official": true,
-      "seller": "Zencial",
-      "category": "Beleza"
-    },
     {
       "id": "58264924288",
       "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
@@ -45,6 +31,20 @@
       "category": "Beleza"
     },
     {
+      "id": "23194244914",
+      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
+      "price": 15.9,
+      "originalPrice": 23.9,
+      "discountPercent": 33.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
+      "url": "https://s.shopee.com.br/1qeh2hHgo5",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 655,
+      "seller": "RRV Express",
+      "category": "Cozinha"
+    },
+    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -70,21 +70,6 @@
       "salesCount": 8074,
       "official": true,
       "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
-    },
-    {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 77.99,
-      "originalPrice": 92.68,
-      "discountPercent": 15.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/40jBevS1Di",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2561,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
       "category": "Beleza"
     },
     {
@@ -146,19 +131,6 @@
       "seller": "Salon Line",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/AKdFCZ8JCs",
-      "rating": 4.9,
-      "salesCount": 1359,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
     },
     {
       "id": "22894246754",
@@ -279,20 +251,6 @@
       "hot": true
     },
     {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/1qeh4xeKgk",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 929,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
-    },
-    {
       "id": "22698935244",
       "title": "Tripé Selfie Stick 4 Eixos 360° Rotação | Anti-tremor+Controle Bluetooth Sem Fio | Ideal para Vlog",
       "price": 43.82,
@@ -305,21 +263,6 @@
       "salesCount": 266,
       "seller": "EXEED SHOPPING",
       "category": "Eletrônicos"
-    },
-    {
-      "id": "58266070880",
-      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-      "price": 161.42,
-      "originalPrice": 199.9,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-      "url": "https://s.shopee.com.br/5Av934NZqr",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1076,
-      "official": true,
-      "seller": "Hidrabene ",
-      "category": "Beleza"
     },
     {
       "id": "58264684239",
@@ -361,7 +304,7 @@
       "rating": 4.8,
       "salesCount": 1373,
       "seller": "All top Viagem",
-      "category": "Casa e organização"
+      "category": "Beleza"
     },
     {
       "id": "23493398563",
