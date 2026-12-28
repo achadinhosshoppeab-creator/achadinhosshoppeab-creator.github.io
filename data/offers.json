@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:51:24.070Z",
+  "updatedAt": "2026-12-28T22:12:00.943Z",
   "offers": [
     {
       "id": "18866975811",
@@ -18,6 +18,20 @@
       "hot": true
     },
     {
+      "id": "22298665204",
+      "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
+      "price": 31.9,
+      "originalPrice": 38,
+      "discountPercent": 16.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb0530cqv855a5",
+      "url": "https://s.shopee.com.br/2BHXVcrkzC",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 382,
+      "seller": "MYSHOPSITE",
+      "category": "Beleza"
+    },
+    {
       "id": "21678240017",
       "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
       "price": 33.52,
@@ -29,22 +43,6 @@
       "salesCount": 7478,
       "official": true,
       "seller": "KOKESHI OFICIAL",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 77.99,
-      "originalPrice": 92.68,
-      "discountPercent": 15.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/40jBevS1Di",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2561,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
       "category": "Beleza"
     },
     {
@@ -62,6 +60,36 @@
       "hot": true
     },
     {
+      "id": "22894246754",
+      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
+      "price": 34.7,
+      "originalPrice": 43.54,
+      "discountPercent": 20.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
+      "url": "https://s.shopee.com.br/8fV1FZT0nL",
+      "rating": 4.7,
+      "salesCount": 2389,
+      "official": true,
+      "seller": "Primacial",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "22495005255",
+      "title": "Escorredor Organizador de Louças Preto Aço Inoxidável, Rack Suspensa para Cozinha, Estante Dupla [HWC]",
+      "price": 79.8,
+      "originalPrice": 199.5,
+      "discountPercent": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-msnhqzjk50xz3d",
+      "url": "https://s.shopee.com.br/5VXzTn93cL",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 597,
+      "seller": "HWC ELETRONICS LTDA",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
       "id": "22296700159",
       "title": "Conjunto Infantil Masculino De Verão – Camiseta Algodão + Bermuda Confortável | 1 a 12 Anos",
       "price": 29.9,
@@ -74,22 +102,6 @@
       "salesCount": 4705,
       "seller": "Moda Kids Virtual",
       "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "23793592187",
-      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "price": 15.35,
-      "originalPrice": 21.06,
-      "discountPercent": 27.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "url": "https://s.shopee.com.br/2BHXVbjQjF",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 357,
-      "official": true,
-      "seller": "Pet Charm",
-      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -123,19 +135,19 @@
       "hot": true
     },
     {
-      "id": "58266070880",
-      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-      "price": 161.42,
-      "originalPrice": 199.9,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-      "url": "https://s.shopee.com.br/5Av934NZqr",
+      "id": "25596980741",
+      "title": "MEIDOO Suporte magnético para facas de aço inoxidável, suporte para espátula, sem perfuração",
+      "price": 36,
+      "originalPrice": 72,
+      "discountPercent": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mephp8jn52puca",
+      "url": "https://s.shopee.com.br/5LEZHU9gxI",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1048,
-      "official": true,
-      "seller": "Hidrabene ",
-      "category": "Beleza"
+      "salesCount": 597,
+      "seller": "MEIDOO Official Store",
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "58264684239",
@@ -152,34 +164,6 @@
       "category": "Beleza"
     },
     {
-      "id": "21978586884",
-      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
-      "price": 19.41,
-      "originalPrice": 22.99,
-      "discountPercent": 15.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
-      "url": "https://s.shopee.com.br/3LTUraT3Me",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1354,
-      "seller": "All top Viagem",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/115a35isdA",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 107,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
-    },
-    {
       "id": "18997982042",
       "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
       "price": 19.2,
@@ -194,19 +178,47 @@
       "category": "Casa e organização"
     },
     {
-      "id": "19498787017",
-      "title": "Teclado Gamer Semi Mecânico Com Led Rgb Usb Português/BR Pc Ps4",
-      "price": 48.99,
-      "originalPrice": 69.99,
-      "discountPercent": 30,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mtqprcwx0d8j32",
-      "url": "https://s.shopee.com.br/80FN66qo7W",
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/2LaxdYZ4OP",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 234,
-      "seller": "@VILLOX ",
-      "category": "Eletrônicos",
-      "hot": true
+      "rating": 4.9,
+      "salesCount": 580,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "58251055533",
+      "title": "14pecas jogo de Bits soquete para parafusadeira 5 A 13mm kit de bits sextavado",
+      "price": 15.99,
+      "originalPrice": 19.99,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-ms2zdi1q2bd0c9",
+      "url": "https://s.shopee.com.br/3LTVNanxLD",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1583,
+      "seller": "Capiforte Tools.BR",
+      "category": "Ferramentas"
+    },
+    {
+      "id": "53206856617",
+      "title": "Lovito Nacional Vestido Casual Feminino Primavera/verão LK4LD398",
+      "price": 56.33,
+      "originalPrice": 70.05,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b5-mvfk0xy1su1092",
+      "url": "https://s.shopee.com.br/50bjL9FfEL",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1403,
+      "official": true,
+      "seller": "Lovito Loja Oficial",
+      "category": "Moda"
     }
   ]
 }
