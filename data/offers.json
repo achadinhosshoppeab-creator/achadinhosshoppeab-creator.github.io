@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:58:14.307Z",
+  "updatedAt": "2026-12-29T09:28:46.430Z",
   "offers": [
     {
       "id": "58264924288",
@@ -33,21 +33,6 @@
       "hot": true
     },
     {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/1qeh2hHgo5",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 649,
-      "seller": "RRV Express",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
@@ -73,7 +58,8 @@
       "salesCount": 7478,
       "official": true,
       "seller": "KOKESHI OFICIAL",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "28867680104",
@@ -91,21 +77,6 @@
       "category": "Beleza"
     },
     {
-      "id": "23131712327",
-      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
-      "price": 52.99,
-      "originalPrice": 64.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
-      "url": "https://s.shopee.com.br/AKdFEp91M4",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4749,
-      "official": true,
-      "seller": "UP UNDERWEAR",
-      "category": "Moda"
-    },
-    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -118,21 +89,6 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22495005255",
-      "title": "Escorredor Organizador de Louças Preto Aço Inoxidável, Rack Suspensa para Cozinha, Estante Dupla [HWC]",
-      "price": 79.9,
-      "originalPrice": 199.75,
-      "discountPercent": 60,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-msnhqzjk50xz3d",
-      "url": "https://s.shopee.com.br/5VXzTn93cL",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 597,
-      "seller": "HWC ELETRONICS LTDA",
-      "category": "Cozinha",
       "hot": true
     },
     {
@@ -167,18 +123,18 @@
       "hot": true
     },
     {
-      "id": "25596980741",
-      "title": "MEIDOO Suporte magnético para facas de aço inoxidável, suporte para espátula, sem perfuração",
-      "price": 36,
-      "originalPrice": 72,
-      "discountPercent": 50,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mephp8jn52puca",
-      "url": "https://s.shopee.com.br/5LEZHU9gxI",
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 30.95,
+      "discountPercent": 45.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/9fNYN1P5Mz",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 597,
-      "seller": "MEIDOO Official Store",
-      "category": "Cozinha",
+      "salesCount": 2580,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -211,35 +167,6 @@
       "category": "Beleza"
     },
     {
-      "id": "22398906461",
-      "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
-      "price": 15.3,
-      "originalPrice": 19.98,
-      "discountPercent": 23.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mshcold93shxfc",
-      "url": "https://s.shopee.com.br/20y7H8GWxX",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 167,
-      "seller": "Loja do Abençoado F",
-      "category": "Beleza"
-    },
-    {
-      "id": "52858085838",
-      "title": "Garrafa Térmica Cabo Madeira Para Café 1l",
-      "price": 37.99,
-      "originalPrice": 44.99,
-      "discountPercent": 15.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
-      "url": "https://s.shopee.com.br/8fV1BAcAHW",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 4558,
-      "official": true,
-      "seller": "SELLNEEDS",
-      "category": "Cozinha"
-    },
-    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -251,7 +178,7 @@
       "rating": 4.8,
       "salesCount": 1354,
       "seller": "All top Viagem",
-      "category": "Beleza"
+      "category": "Casa e organização"
     },
     {
       "id": "22892923302",
@@ -268,6 +195,20 @@
       "category": "Moda"
     },
     {
+      "id": "18997982042",
+      "title": "Kit 3/5/10 Saco a Vacuo + COM ou SEM Bomba Manual Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 19.2,
+      "originalPrice": 23.69,
+      "discountPercent": 19,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mlmyxoqhrz7pd5",
+      "url": "https://s.shopee.com.br/3LTUpNnCE7",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 890,
+      "seller": "Ulife.Loja.Oficial",
+      "category": "Casa e organização"
+    },
+    {
       "id": "40124804295",
       "title": "Secador Babyliss E Prancha Alisadora Nappo 3 Em 1 60hz 1500w",
       "price": 159.99,
@@ -282,34 +223,6 @@
       "category": "Beleza"
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/2LaxdYZ4OP",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 580,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "58251055533",
-      "title": "14pecas jogo de Bits soquete para parafusadeira 5 A 13mm kit de bits sextavado",
-      "price": 15.99,
-      "originalPrice": 19.66,
-      "discountPercent": 18.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-ms2zdi1q2bd0c9",
-      "url": "https://s.shopee.com.br/3LTVNanxLD",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1583,
-      "seller": "Capiforte Tools.BR",
-      "category": "Ferramentas"
-    },
-    {
       "id": "53206856617",
       "title": "Lovito Nacional Vestido Casual Feminino Primavera/verão LK4LD398",
       "price": 56.33,
@@ -322,7 +235,8 @@
       "salesCount": 1403,
       "official": true,
       "seller": "Lovito Loja Oficial",
-      "category": "Moda"
+      "category": "Moda",
+      "hot": true
     }
   ]
 }
