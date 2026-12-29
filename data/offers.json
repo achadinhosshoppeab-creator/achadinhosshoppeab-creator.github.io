@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:43:13.553Z",
+  "updatedAt": "2026-12-29T19:04:32.619Z",
   "offers": [
-    {
-      "id": "58205048925",
-      "title": "Tênis Masculino Esportivo Casual Solado Leve Palmilha Confortavel Respiravel Academia Trabalho Treino Passeio Dia a Dia",
-      "price": 39.89,
-      "originalPrice": 69.98,
-      "discountPercent": 43,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtznk6g9xb7n3c",
-      "url": "https://s.shopee.com.br/9KkliRrWVI",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 547,
-      "seller": "HJ Shoes",
-      "category": "Moda",
-      "hot": true
-    },
     {
       "id": "58266070880",
       "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
@@ -33,22 +18,6 @@
       "hot": true
     },
     {
-      "id": "52858085838",
-      "title": "Garrafa Térmica Cabo Madeira Para Café 1l",
-      "price": 37.99,
-      "originalPrice": 44.99,
-      "discountPercent": 15.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
-      "url": "https://s.shopee.com.br/8fV1BAcAHW",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 4558,
-      "official": true,
-      "seller": "SELLNEEDS",
-      "category": "Cozinha",
-      "hot": true
-    },
-    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -60,22 +29,37 @@
       "rating": 4.8,
       "salesCount": 1354,
       "seller": "All top Viagem",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "58267115430",
+      "title": "Desentupidor de Pia, Ralo, Vaso Sanitário e Caixa de Gordura Vulcão Poderoso 900g",
+      "price": 53.9,
+      "originalPrice": 65.09,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwix5qeaw54xa3",
+      "url": "https://s.shopee.com.br/70MqxgxEFq",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 903,
+      "seller": "Cazimi Material de Construção",
       "category": "Casa e organização",
       "hot": true
     },
     {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/115a35isdA",
+      "id": "58251055533",
+      "title": "14pecas jogo de Bits soquete para parafusadeira 5 A 13mm kit de bits sextavado",
+      "price": 15.99,
+      "originalPrice": 19.66,
+      "discountPercent": 18.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-ms2zdi1q2bd0c9",
+      "url": "https://s.shopee.com.br/3LTVNanxLD",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 107,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria",
+      "salesCount": 1583,
+      "seller": "Capiforte Tools.BR",
+      "category": "Ferramentas",
       "hot": true
     }
   ]
