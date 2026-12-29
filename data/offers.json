@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:22:50.717Z",
+  "updatedAt": "2026-12-29T07:54:41.604Z",
   "offers": [
     {
       "id": "58264924288",
@@ -76,21 +76,6 @@
       "category": "Beleza"
     },
     {
-      "id": "28867680104",
-      "title": "[NEW] NUMBUZIN No.9 NAD BIO Lifting Sil Essence 30ml, 50ml",
-      "price": 77.99,
-      "originalPrice": 92.68,
-      "discountPercent": 15.9,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8257x-mrgvlvtzbjt2da",
-      "url": "https://s.shopee.com.br/40jBevS1Di",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 2561,
-      "official": true,
-      "seller": "GLORY OF SEOUL",
-      "category": "Beleza"
-    },
-    {
       "id": "23131712327",
       "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
       "price": 52.99,
@@ -147,7 +132,7 @@
       "salesCount": 357,
       "official": true,
       "seller": "Pet Charm",
-      "category": "Casa e organização",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -210,21 +195,6 @@
       "category": "Beleza"
     },
     {
-      "id": "58266070880",
-      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-      "price": 161.42,
-      "originalPrice": 199.9,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-      "url": "https://s.shopee.com.br/5Av934NZqr",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1048,
-      "official": true,
-      "seller": "Hidrabene ",
-      "category": "Beleza"
-    },
-    {
       "id": "22398906461",
       "title": "Kit Pancake Branco + Batom  Preto Halloween Maquiagem Artística Bruxa Festa Fantasia Colormake",
       "price": 15.3,
@@ -265,7 +235,7 @@
       "rating": 4.8,
       "salesCount": 1354,
       "seller": "All top Viagem",
-      "category": "Casa e organização"
+      "category": "Beleza"
     },
     {
       "id": "23493398563",
@@ -350,6 +320,21 @@
       "salesCount": 1583,
       "seller": "Capiforte Tools.BR",
       "category": "Ferramentas"
+    },
+    {
+      "id": "53206856617",
+      "title": "Lovito Nacional Vestido Casual Feminino Primavera/verão LK4LD398",
+      "price": 56.33,
+      "originalPrice": 70.05,
+      "discountPercent": 19.6,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b5-mvfk0xy1su1092",
+      "url": "https://s.shopee.com.br/50bjL9FfEL",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1403,
+      "official": true,
+      "seller": "Lovito Loja Oficial",
+      "category": "Moda"
     }
   ]
 }
