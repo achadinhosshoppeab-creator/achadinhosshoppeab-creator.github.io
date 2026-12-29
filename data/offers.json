@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:43:32.730Z",
+  "updatedAt": "2026-12-29T14:05:12.634Z",
   "offers": [
     {
       "id": "22999371257",
@@ -18,18 +18,17 @@
       "hot": true
     },
     {
-      "id": "23194244914",
-      "title": "Molde Silicone Gummy Bear Mini Forma Para Goma Gelatina Decoração Bala Candy + Conta Gotas",
-      "price": 15.9,
-      "originalPrice": 23.9,
-      "discountPercent": 33.5,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mnhkm1zd9mo031",
-      "url": "https://s.shopee.com.br/1qeh2hHgo5",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 649,
-      "seller": "RRV Express",
-      "category": "Cozinha",
+      "id": "22799040705",
+      "title": "Sandália Papete Feminina Ortopédica com Elástico Confortável Moderna com Palmilha Massageadora",
+      "price": 39.9,
+      "originalPrice": 90.68,
+      "discountPercent": 56,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mw1hz48s0e8190",
+      "url": "https://s.shopee.com.br/AUwjB23elN",
+      "rating": 4.8,
+      "salesCount": 3069,
+      "seller": "Ploomer Premium",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -47,6 +46,35 @@
       "category": "Beleza"
     },
     {
+      "id": "21678240017",
+      "title": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+      "price": 33.52,
+      "originalPrice": 39.9,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
+      "url": "https://s.shopee.com.br/8KsAmYLhJB",
+      "rating": 4.9,
+      "salesCount": 7478,
+      "official": true,
+      "seller": "KOKESHI OFICIAL",
+      "category": "Beleza"
+    },
+    {
+      "id": "23698957179",
+      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
+      "price": 76.9,
+      "originalPrice": 137.32,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
+      "url": "https://s.shopee.com.br/5AvCmH9xOa",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 424,
+      "seller": "FBFS COMERCIAL",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
       "price": 34.7,
@@ -58,7 +86,52 @@
       "salesCount": 2389,
       "official": true,
       "seller": "Primacial",
-      "category": "Beleza",
+      "category": "Beleza"
+    },
+    {
+      "id": "22495005255",
+      "title": "Escorredor Organizador de Louças Preto Aço Inoxidável, Rack Suspensa para Cozinha, Estante Dupla [HWC]",
+      "price": 79.9,
+      "originalPrice": 199.75,
+      "discountPercent": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-msnhqzjk50xz3d",
+      "url": "https://s.shopee.com.br/4LM5mkD85V",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 597,
+      "seller": "HWC ELETRONICS LTDA",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "23793592187",
+      "title": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
+      "price": 15.35,
+      "originalPrice": 21.06,
+      "discountPercent": 27.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
+      "url": "https://s.shopee.com.br/2BHXVbjQjF",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 357,
+      "official": true,
+      "seller": "Pet Charm",
+      "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "25596980741",
+      "title": "MEIDOO Suporte magnético para facas de aço inoxidável, suporte para espátula, sem perfuração",
+      "price": 36,
+      "originalPrice": 72,
+      "discountPercent": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mephp8jn52puca",
+      "url": "https://s.shopee.com.br/4VfVz3CUkW",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 597,
+      "seller": "MEIDOO Official Store",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -78,20 +151,6 @@
       "hot": true
     },
     {
-      "id": "47363323966",
-      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
-      "price": 20.99,
-      "originalPrice": 24.99,
-      "discountPercent": 16,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
-      "url": "https://s.shopee.com.br/1qeh4xeKgk",
-      "hasVariantPrices": true,
-      "rating": 5,
-      "salesCount": 890,
-      "seller": "nsursugar.br",
-      "category": "Beleza"
-    },
-    {
       "id": "23498300221",
       "title": "Bota Feminina GiGiL Cano Médio Enrugado Slouch Western Salto Alto Bico Fino Texana Country Elegante",
       "price": 49.99,
@@ -108,19 +167,18 @@
       "hot": true
     },
     {
-      "id": "21978586884",
-      "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
-      "price": 19.41,
-      "originalPrice": 22.99,
-      "discountPercent": 15.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-7r98p-llapzzxcekp7e0",
-      "url": "https://s.shopee.com.br/3LTUraT3Me",
+      "id": "23493398563",
+      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
+      "price": 18.75,
+      "originalPrice": 22.16,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
+      "url": "https://s.shopee.com.br/115a35isdA",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1354,
-      "seller": "All top Viagem",
-      "category": "Casa e organização",
-      "hot": true
+      "rating": 4.9,
+      "salesCount": 107,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "22892923302",
@@ -137,48 +195,18 @@
       "category": "Moda"
     },
     {
-      "id": "40124804295",
-      "title": "Secador Babyliss E Prancha Alisadora Nappo 3 Em 1 60hz 1500w",
-      "price": 159.99,
-      "originalPrice": 199.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfy73psegsud16",
-      "url": "https://s.shopee.com.br/1BP0qWgd9N",
-      "rating": 4.9,
-      "salesCount": 56,
-      "official": true,
-      "seller": "LOI BRASIL",
-      "category": "Beleza"
-    },
-    {
-      "id": "58267115430",
-      "title": "Desentupidor de Pia, Ralo, Vaso Sanitário e Caixa de Gordura Vulcão Poderoso 900g",
-      "price": 53.9,
-      "originalPrice": 65.09,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwix5qeaw54xa3",
-      "url": "https://s.shopee.com.br/70MqxgxEFq",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 903,
-      "seller": "Cazimi Material de Construção",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/2LaxdYZ4OP",
+      "id": "58251055533",
+      "title": "14pecas jogo de Bits soquete para parafusadeira 5 A 13mm kit de bits sextavado",
+      "price": 15.99,
+      "originalPrice": 19.66,
+      "discountPercent": 18.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-ms2zdi1q2bd0c9",
+      "url": "https://s.shopee.com.br/3LTVNanxLD",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 580,
-      "seller": "caybax.br",
-      "category": "Casa e organização",
-      "hot": true
+      "salesCount": 1583,
+      "seller": "Capiforte Tools.BR",
+      "category": "Ferramentas"
     }
   ]
 }
