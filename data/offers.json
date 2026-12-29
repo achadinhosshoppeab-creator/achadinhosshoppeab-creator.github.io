@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:19:12.004Z",
+  "updatedAt": "2026-12-29T06:50:59.306Z",
   "offers": [
     {
       "id": "18866975811",
@@ -88,8 +88,7 @@
       "salesCount": 4749,
       "official": true,
       "seller": "UP UNDERWEAR",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "22894246754",
@@ -135,6 +134,21 @@
       "official": true,
       "seller": "Pet Charm",
       "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/2qXEEYdo9g",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 726,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -197,21 +211,6 @@
       "category": "Beleza"
     },
     {
-      "id": "52858085838",
-      "title": "Garrafa Térmica Cabo Madeira Para Café 1l",
-      "price": 37.99,
-      "originalPrice": 44.99,
-      "discountPercent": 15.6,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
-      "url": "https://s.shopee.com.br/8fV1BAcAHW",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 4558,
-      "official": true,
-      "seller": "SELLNEEDS",
-      "category": "Cozinha"
-    },
-    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -223,7 +222,7 @@
       "rating": 4.8,
       "salesCount": 1354,
       "seller": "All top Viagem",
-      "category": "Casa e organização"
+      "category": "Beleza"
     },
     {
       "id": "23493398563",
@@ -266,20 +265,6 @@
       "salesCount": 890,
       "seller": "Ulife.Loja.Oficial",
       "category": "Casa e organização"
-    },
-    {
-      "id": "40124804295",
-      "title": "Secador Babyliss E Prancha Alisadora Nappo 3 Em 1 60hz 1500w",
-      "price": 159.99,
-      "originalPrice": 199.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfy73psegsud16",
-      "url": "https://s.shopee.com.br/1BP0qWgd9N",
-      "rating": 4.9,
-      "salesCount": 56,
-      "official": true,
-      "seller": "LOI BRASIL",
-      "category": "Beleza"
     },
     {
       "id": "25440182699",
