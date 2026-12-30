@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:30:29.681Z",
+  "updatedAt": "2026-12-30T15:52:05.626Z",
   "offers": [
     {
       "id": "58205048925",
@@ -17,6 +17,22 @@
       "hot": true
     },
     {
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/2gDstZqbwx",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4716,
+      "official": true,
+      "seller": "UP UNDERWEAR",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "58252737415",
       "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
       "price": 17.99,
@@ -29,6 +45,36 @@
       "salesCount": 208,
       "seller": "huanglw738",
       "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "23698957179",
+      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
+      "price": 76.8,
+      "originalPrice": 137.14,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
+      "url": "https://s.shopee.com.br/115fNxPIom",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 389,
+      "seller": "FBFS COMERCIAL",
+      "category": "Cozinha",
+      "hot": true
+    },
+    {
+      "id": "22894246754",
+      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
+      "price": 34.7,
+      "originalPrice": 43.54,
+      "discountPercent": 20.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
+      "url": "https://s.shopee.com.br/gSoVjkjcc",
+      "rating": 4.7,
+      "salesCount": 2407,
+      "official": true,
+      "seller": "Primacial",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -58,21 +104,6 @@
       "rating": 4.8,
       "salesCount": 1643,
       "seller": "Yoozi 3D",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "22098082869",
-      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
-      "price": 16.95,
-      "originalPrice": 23.65,
-      "discountPercent": 28.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
-      "url": "https://s.shopee.com.br/3qPqFMRx03",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 2722,
-      "seller": "Panda Max Brasil",
       "category": "Casa e organização",
       "hot": true
     }
