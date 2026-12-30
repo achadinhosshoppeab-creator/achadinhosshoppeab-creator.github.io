@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:37:18.407Z",
+  "updatedAt": "2026-12-30T13:00:11.092Z",
   "offers": [
     {
       "id": "58205048925",
@@ -56,21 +56,34 @@
       "rating": 4.9,
       "salesCount": 208,
       "seller": "huanglw738",
-      "category": "Pet e bebê",
+      "category": "Pet e bebê"
+    },
+    {
+      "id": "23698957179",
+      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
+      "price": 76.8,
+      "originalPrice": 137.14,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
+      "url": "https://s.shopee.com.br/115fNxPIom",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 389,
+      "seller": "FBFS COMERCIAL",
+      "category": "Cozinha",
       "hot": true
     },
     {
-      "id": "22894246754",
-      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
-      "price": 34.7,
-      "originalPrice": 43.54,
-      "discountPercent": 20.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
-      "url": "https://s.shopee.com.br/gSoVjkjcc",
-      "rating": 4.7,
-      "salesCount": 2407,
-      "official": true,
-      "seller": "Primacial",
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/1W1vTESOYn",
+      "rating": 4.8,
+      "salesCount": 1419,
+      "seller": "Belezafemininacosmeticosoficial",
       "category": "Beleza",
       "hot": true
     },
@@ -90,6 +103,21 @@
       "hot": true
     },
     {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/AUwkhQXGsf",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 759,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "22393516179",
       "title": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
       "price": 29.9,
@@ -105,6 +133,20 @@
       "hot": true
     },
     {
+      "id": "47363323966",
+      "title": "UR SUGAR Gel Paint 9 Em 1 Conjunto De Paleta De Pigmentos De Esmalte Sólido Para Unhas Design Gradiente Manicure Decoraç",
+      "price": 20.99,
+      "originalPrice": 24.99,
+      "discountPercent": 16,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-majiwgnk58p1e2",
+      "url": "https://s.shopee.com.br/7AgIkqgNbm",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 860,
+      "seller": "nsursugar.br",
+      "category": "Beleza"
+    },
+    {
       "id": "21978586884",
       "title": "Necessaire Organizador Feminino Para Viagem Em Alto Qualidade ATP01",
       "price": 19.41,
@@ -116,8 +158,35 @@
       "rating": 4.8,
       "salesCount": 1399,
       "seller": "All top Viagem",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
+    },
+    {
+      "id": "22594192134",
+      "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
+      "price": 21.9,
+      "originalPrice": 25.9,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mmusfovnohz62e",
+      "url": "https://s.shopee.com.br/9fNdCAd3lH",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1643,
+      "seller": "Yoozi 3D",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "58267115430",
+      "title": "Desentupidor de Pia, Ralo, Vaso Sanitário e Caixa de Gordura Vulcão Poderoso 900g",
+      "price": 53.9,
+      "originalPrice": 65.09,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwix5qeaw54xa3",
+      "url": "https://s.shopee.com.br/qmEfy0bAv",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 912,
+      "seller": "Cazimi Material de Construção",
+      "category": "Casa e organização"
     },
     {
       "id": "25440182699",
