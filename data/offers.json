@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:59:58.476Z",
+  "updatedAt": "2026-12-31T13:20:48.473Z",
   "offers": [
     {
       "id": "58205048925",
@@ -28,7 +28,22 @@
       "rating": 4.9,
       "salesCount": 381,
       "seller": "MYSHOPSITE",
-      "category": "Beleza",
+      "category": "Beleza"
+    },
+    {
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/5LEfb6zcAM",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4747,
+      "official": true,
+      "seller": "UP UNDERWEAR",
+      "category": "Moda",
       "hot": true
     },
     {
@@ -47,32 +62,17 @@
       "hot": true
     },
     {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/3g6RbzghrY",
-      "rating": 4.9,
-      "salesCount": 1446,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22894246754",
-      "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
-      "price": 34.7,
-      "originalPrice": 43.54,
-      "discountPercent": 20.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
-      "url": "https://s.shopee.com.br/907xzoOqIP",
-      "rating": 4.7,
-      "salesCount": 2450,
-      "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
+      "id": "23698957179",
+      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
+      "price": 115.8,
+      "originalPrice": 178.15,
+      "discountPercent": 35,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
+      "url": "https://s.shopee.com.br/qmGpZY66I",
+      "rating": 4.8,
+      "salesCount": 358,
+      "seller": "FBFS COMERCIAL",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -121,33 +121,33 @@
       "hot": true
     },
     {
-      "id": "58266070880",
-      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-      "price": 161.42,
-      "originalPrice": 199.9,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-      "url": "https://s.shopee.com.br/3qProIkXWc",
+      "id": "22594192134",
+      "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
+      "price": 21.9,
+      "originalPrice": 25.9,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mmusfovnohz62e",
+      "url": "https://s.shopee.com.br/60UMQMKxwV",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1016,
-      "official": true,
-      "seller": "Hidrabene ",
-      "category": "Beleza"
+      "rating": 4.8,
+      "salesCount": 1635,
+      "seller": "Yoozi 3D",
+      "category": "Casa e organização"
     },
     {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/3Vn1PVYEwI",
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/40jI0RNTkb",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 107,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "salesCount": 585,
+      "seller": "caybax.br",
+      "category": "Casa e organização",
+      "hot": true
     }
   ]
 }
