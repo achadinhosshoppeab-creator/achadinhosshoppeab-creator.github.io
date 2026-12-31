@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:07:51.131Z",
+  "updatedAt": "2026-12-31T15:30:08.766Z",
   "offers": [
     {
       "id": "22298665204",
@@ -17,18 +17,19 @@
       "hot": true
     },
     {
-      "id": "23698957179",
-      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
-      "price": 76.9,
-      "originalPrice": 137.32,
-      "discountPercent": 44,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
-      "url": "https://s.shopee.com.br/qmGpZY66I",
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/5LEfb6zcAM",
       "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 358,
-      "seller": "FBFS COMERCIAL",
-      "category": "Cozinha",
+      "rating": 4.9,
+      "salesCount": 4747,
+      "official": true,
+      "seller": "UP UNDERWEAR",
+      "category": "Moda",
       "hot": true
     },
     {
@@ -105,6 +106,21 @@
       "seller": "KJ Company",
       "category": "Moda",
       "hot": true
+    },
+    {
+      "id": "58266070880",
+      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
+      "price": 161.42,
+      "originalPrice": 199.9,
+      "discountPercent": 19.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
+      "url": "https://s.shopee.com.br/3qProIkXWc",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1016,
+      "official": true,
+      "seller": "Hidrabene ",
+      "category": "Beleza"
     },
     {
       "id": "23493398563",
