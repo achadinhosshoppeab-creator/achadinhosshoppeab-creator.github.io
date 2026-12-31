@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:23:25.386Z",
+  "updatedAt": "2026-12-31T04:54:49.409Z",
   "offers": [
     {
       "id": "58205048925",
@@ -60,20 +60,6 @@
       "category": "Pet e bebê"
     },
     {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/3g6RbzghrY",
-      "rating": 4.9,
-      "salesCount": 1446,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 21.32,
@@ -85,7 +71,8 @@
       "salesCount": 1928,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "22894246754",
@@ -245,20 +232,6 @@
       "rating": 4.8,
       "salesCount": 928,
       "seller": "Cazimi Material de Construção",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/40jI0RNTkb",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 585,
-      "seller": "caybax.br",
       "category": "Casa e organização"
     }
   ]
