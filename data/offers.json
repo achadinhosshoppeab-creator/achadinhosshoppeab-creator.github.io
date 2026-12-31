@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-31T14:25:44.731Z",
+  "updatedAt": "2026-12-31T14:46:22.366Z",
   "offers": [
+    {
+      "id": "58205048925",
+      "title": "Tênis Masculino Esportivo Casual Solado Leve Palmilha Confortavel Respiravel Academia Trabalho Treino Passeio Dia a Dia",
+      "price": 39.89,
+      "originalPrice": 69.98,
+      "discountPercent": 43,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtznk6g9xb7n3c",
+      "url": "https://s.shopee.com.br/7fcaNDqqYA",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 503,
+      "seller": "HJ Shoes",
+      "category": "Moda",
+      "hot": true
+    },
     {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
@@ -14,22 +29,6 @@
       "salesCount": 381,
       "seller": "MYSHOPSITE",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23131712327",
-      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
-      "price": 52.99,
-      "originalPrice": 64.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
-      "url": "https://s.shopee.com.br/5LEfb6zcAM",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4747,
-      "official": true,
-      "seller": "UP UNDERWEAR",
-      "category": "Moda",
       "hot": true
     },
     {
@@ -48,17 +47,17 @@
       "hot": true
     },
     {
-      "id": "22594192134",
-      "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
-      "price": 21.9,
-      "originalPrice": 25.9,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mmusfovnohz62e",
-      "url": "https://s.shopee.com.br/60UMQMKxwV",
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/6VQd1Haf6V",
       "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 1635,
-      "seller": "Yoozi 3D",
+      "salesCount": 792,
+      "seller": "MAGIR MEGA Mix",
       "category": "Casa e organização",
       "hot": true
     },
