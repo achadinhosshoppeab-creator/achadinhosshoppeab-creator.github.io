@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-31T00:49:27.482Z",
+  "updatedAt": "2026-12-31T01:11:12.773Z",
   "offers": [
+    {
+      "id": "58205048925",
+      "title": "Tênis Masculino Esportivo Casual Solado Leve Palmilha Confortavel Respiravel Academia Trabalho Treino Passeio Dia a Dia",
+      "price": 39.89,
+      "originalPrice": 69.98,
+      "discountPercent": 43,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtznk6g9xb7n3c",
+      "url": "https://s.shopee.com.br/80FPD3svzc",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 503,
+      "seller": "HJ Shoes",
+      "category": "Moda",
+      "hot": true
+    },
     {
       "id": "22799040705",
       "title": "Sandália Papete Feminina Ortopédica com Elástico Confortável Moderna com Palmilha Massageadora",
@@ -75,6 +90,21 @@
       "hot": true
     },
     {
+      "id": "58266070880",
+      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
+      "price": 161.42,
+      "originalPrice": 199.9,
+      "discountPercent": 19.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
+      "url": "https://s.shopee.com.br/6q3Rp2GXxo",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1016,
+      "official": true,
+      "seller": "Hidrabene ",
+      "category": "Beleza"
+    },
+    {
       "id": "22594192134",
       "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
       "price": 21.9,
@@ -86,8 +116,7 @@
       "rating": 4.8,
       "salesCount": 1635,
       "seller": "Yoozi 3D",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "22098082869",
@@ -105,32 +134,32 @@
       "hot": true
     },
     {
-      "id": "40124804295",
-      "title": "Secador Babyliss E Prancha Alisadora Nappo 3 Em 1 60hz 1500w",
-      "price": 159.99,
-      "originalPrice": 199.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfy73psegsud16",
-      "url": "https://s.shopee.com.br/9ARMbKynwB",
-      "rating": 4.9,
-      "salesCount": 65,
-      "official": true,
-      "seller": "LOI BRASIL",
-      "category": "Beleza"
+      "id": "58267115430",
+      "title": "Desentupidor de Pia, Ralo, Vaso Sanitário e Caixa de Gordura Vulcão Poderoso 900g",
+      "price": 53.9,
+      "originalPrice": 65.09,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwix5qeaw54xa3",
+      "url": "https://s.shopee.com.br/qmEfy0bAv",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 928,
+      "seller": "Cazimi Material de Construção",
+      "category": "Casa e organização"
     },
     {
-      "id": "49912454334",
-      "title": "Maria 5D Wm Curl Cílios Fácil Ventilador Extensões De Atacado Volume Pré-Fabricado Estilo W Natural Macio",
-      "price": 19,
-      "originalPrice": 23.97,
-      "discountPercent": 20.7,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpj7tsq5r0gb60",
-      "url": "https://s.shopee.com.br/4LM6uYX3CP",
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/8KsFZUtsme",
       "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 11823,
-      "seller": "Maria sasha eyelashes",
-      "category": "Beleza",
+      "rating": 4.9,
+      "salesCount": 585,
+      "seller": "caybax.br",
+      "category": "Casa e organização",
       "hot": true
     },
     {
