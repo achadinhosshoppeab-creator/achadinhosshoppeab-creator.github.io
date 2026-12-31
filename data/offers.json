@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:00:11.779Z",
+  "updatedAt": "2026-12-31T18:21:25.902Z",
   "offers": [
     {
       "id": "58205048925",
@@ -28,20 +28,6 @@
       "rating": 4.9,
       "salesCount": 381,
       "seller": "MYSHOPSITE",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/3g6RbzghrY",
-      "rating": 4.9,
-      "salesCount": 1446,
-      "seller": "Belezafemininacosmeticosoficial",
       "category": "Beleza",
       "hot": true
     },
@@ -76,32 +62,17 @@
       "hot": true
     },
     {
-      "id": "58261008017",
-      "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
-      "price": 15.79,
-      "originalPrice": 34.33,
-      "discountPercent": 54,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mog9pljnkt8gcf",
-      "url": "https://s.shopee.com.br/3LTc5ttk85",
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/40jI0RNTkb",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 552,
-      "seller": "Amigão do Lar",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22594192134",
-      "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
-      "price": 21.9,
-      "originalPrice": 25.9,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mmusfovnohz62e",
-      "url": "https://s.shopee.com.br/60UMQMKxwV",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1635,
-      "seller": "Yoozi 3D",
+      "salesCount": 585,
+      "seller": "caybax.br",
       "category": "Casa e organização",
       "hot": true
     }
