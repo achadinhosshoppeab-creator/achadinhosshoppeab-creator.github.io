@@ -1,77 +1,6 @@
 {
-  "updatedAt": "2026-12-31T10:40:39.867Z",
+  "updatedAt": "2026-12-31T11:11:02.196Z",
   "offers": [
-    {
-      "id": "58205048925",
-      "title": "Tênis Masculino Esportivo Casual Solado Leve Palmilha Confortavel Respiravel Academia Trabalho Treino Passeio Dia a Dia",
-      "price": 39.89,
-      "originalPrice": 69.98,
-      "discountPercent": 43,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtznk6g9xb7n3c",
-      "url": "https://s.shopee.com.br/7fcaNDqqYA",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 503,
-      "seller": "HJ Shoes",
-      "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "22799040705",
-      "title": "Sandália Papete Feminina Ortopédica com Elástico Confortável Moderna com Palmilha Massageadora",
-      "price": 39.9,
-      "originalPrice": 90.68,
-      "discountPercent": 56,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mw1hz48s0e8190",
-      "url": "https://s.shopee.com.br/8fV7Z4LknQ",
-      "rating": 4.8,
-      "salesCount": 3002,
-      "seller": "Ploomer Premium",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "22298665204",
-      "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
-      "price": 31.9,
-      "originalPrice": 38,
-      "discountPercent": 16.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb0530cqv855a5",
-      "url": "https://s.shopee.com.br/9KkoOQNZcZ",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 381,
-      "seller": "MYSHOPSITE",
-      "category": "Beleza"
-    },
-    {
-      "id": "58252737415",
-      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
-      "price": 17.99,
-      "originalPrice": 22.99,
-      "discountPercent": 21.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
-      "url": "https://s.shopee.com.br/3qProMwBrV",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 204,
-      "seller": "huanglw738",
-      "category": "Pet e bebê"
-    },
-    {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/3g6RbzghrY",
-      "rating": 4.9,
-      "salesCount": 1446,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza",
-      "hot": true
-    },
     {
       "id": "22894246754",
       "title": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
@@ -100,21 +29,6 @@
       "salesCount": 4384,
       "seller": "Moda Kids Virtual",
       "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/6VQd1Haf6V",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 792,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -148,21 +62,6 @@
       "hot": true
     },
     {
-      "id": "58266070880",
-      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-      "price": 161.42,
-      "originalPrice": 199.9,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-      "url": "https://s.shopee.com.br/3qProIkXWc",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1016,
-      "official": true,
-      "seller": "Hidrabene ",
-      "category": "Beleza"
-    },
-    {
       "id": "23493398563",
       "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
       "price": 18.75,
@@ -174,7 +73,8 @@
       "rating": 4.9,
       "salesCount": 107,
       "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "category": "Presentes e papelaria",
+      "hot": true
     },
     {
       "id": "22594192134",
@@ -188,35 +88,23 @@
       "rating": 4.8,
       "salesCount": 1635,
       "seller": "Yoozi 3D",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
-      "id": "58267115430",
-      "title": "Desentupidor de Pia, Ralo, Vaso Sanitário e Caixa de Gordura Vulcão Poderoso 900g",
-      "price": 53.9,
-      "originalPrice": 65.09,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwix5qeaw54xa3",
-      "url": "https://s.shopee.com.br/AUwlkVZZQW",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 928,
-      "seller": "Cazimi Material de Construção",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/40jI0RNTkb",
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 23.65,
+      "discountPercent": 28.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/3LTbDCvHjN",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 585,
-      "seller": "caybax.br",
-      "category": "Casa e organização"
+      "salesCount": 2882,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
     }
   ]
 }
