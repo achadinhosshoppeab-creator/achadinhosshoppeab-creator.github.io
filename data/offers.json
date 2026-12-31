@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:13:38.594Z",
+  "updatedAt": "2026-12-31T21:34:27.668Z",
   "offers": [
     {
       "id": "58205048925",
@@ -32,21 +32,6 @@
       "hot": true
     },
     {
-      "id": "58252737415",
-      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
-      "price": 17.99,
-      "originalPrice": 22.99,
-      "discountPercent": 21.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
-      "url": "https://s.shopee.com.br/3qProMwBrV",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 195,
-      "seller": "huanglw738",
-      "category": "Pet e bebê",
-      "hot": true
-    },
-    {
       "id": "22594192134",
       "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
       "price": 21.9,
@@ -58,6 +43,36 @@
       "rating": 4.8,
       "salesCount": 1607,
       "seller": "Yoozi 3D",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 23.65,
+      "discountPercent": 28.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/3LTbDCvHjN",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3094,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/40jI0RNTkb",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 579,
+      "seller": "caybax.br",
       "category": "Casa e organização",
       "hot": true
     }
