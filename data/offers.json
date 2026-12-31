@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-31T07:00:53.573Z",
+  "updatedAt": "2026-12-31T07:32:35.762Z",
   "offers": [
-    {
-      "id": "58205048925",
-      "title": "Tênis Masculino Esportivo Casual Solado Leve Palmilha Confortavel Respiravel Academia Trabalho Treino Passeio Dia a Dia",
-      "price": 39.89,
-      "originalPrice": 69.98,
-      "discountPercent": 43,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtznk6g9xb7n3c",
-      "url": "https://s.shopee.com.br/7fcaNDqqYA",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 503,
-      "seller": "HJ Shoes",
-      "category": "Moda",
-      "hot": true
-    },
     {
       "id": "22799040705",
       "title": "Sandália Papete Feminina Ortopédica com Elástico Confortável Moderna com Palmilha Massageadora",
@@ -45,18 +30,19 @@
       "category": "Beleza"
     },
     {
-      "id": "58252737415",
-      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
-      "price": 17.99,
-      "originalPrice": 22.99,
-      "discountPercent": 21.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
-      "url": "https://s.shopee.com.br/3qProMwBrV",
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/5LEfb6zcAM",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 204,
-      "seller": "huanglw738",
-      "category": "Pet e bebê"
+      "salesCount": 4747,
+      "official": true,
+      "seller": "UP UNDERWEAR",
+      "category": "Moda"
     },
     {
       "id": "23194335323",
@@ -84,7 +70,8 @@
       "salesCount": 1928,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "22894246754",
@@ -98,20 +85,8 @@
       "salesCount": 2450,
       "official": true,
       "seller": "Primacial",
-      "category": "Beleza"
-    },
-    {
-      "id": "23698957179",
-      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
-      "price": 115.8,
-      "originalPrice": 178.15,
-      "discountPercent": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
-      "url": "https://s.shopee.com.br/8VBhMmQrl6",
-      "rating": 4.8,
-      "salesCount": 358,
-      "seller": "FBFS COMERCIAL",
-      "category": "Cozinha"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "22296700159",
@@ -126,21 +101,6 @@
       "salesCount": 4384,
       "seller": "Moda Kids Virtual",
       "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/6VQd1Haf6V",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 792,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -172,6 +132,21 @@
       "seller": "KJ Company",
       "category": "Moda",
       "hot": true
+    },
+    {
+      "id": "58266070880",
+      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
+      "price": 161.42,
+      "originalPrice": 199.9,
+      "discountPercent": 19.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
+      "url": "https://s.shopee.com.br/3qProIkXWc",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1016,
+      "official": true,
+      "seller": "Hidrabene ",
+      "category": "Beleza"
     },
     {
       "id": "23493398563",
