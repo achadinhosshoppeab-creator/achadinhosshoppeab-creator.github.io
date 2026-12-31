@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:20:43.485Z",
+  "updatedAt": "2026-12-31T03:52:13.055Z",
   "offers": [
     {
       "id": "58205048925",
@@ -46,6 +46,20 @@
       "hot": true
     },
     {
+      "id": "22298665204",
+      "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
+      "price": 31.9,
+      "originalPrice": 38,
+      "discountPercent": 16.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb0530cqv855a5",
+      "url": "https://s.shopee.com.br/9KkoOQNZcZ",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 381,
+      "seller": "MYSHOPSITE",
+      "category": "Beleza"
+    },
+    {
       "id": "23131712327",
       "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
       "price": 52.99,
@@ -82,11 +96,10 @@
       "discountPercent": 23.1,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
       "url": "https://s.shopee.com.br/3g6RbzghrY",
-      "rating": 4.8,
+      "rating": 4.9,
       "salesCount": 1446,
       "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "44169267861",
@@ -95,7 +108,7 @@
       "originalPrice": 27.1,
       "discountPercent": 21.3,
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ap-muxqe93e1qtf1a",
-      "url": "https://s.shopee.com.br/1BP6dQ35Mw",
+      "url": "https://s.shopee.com.br/5qAwBzlO9b",
       "rating": 4.9,
       "salesCount": 1928,
       "official": true,
@@ -109,25 +122,12 @@
       "originalPrice": 43.54,
       "discountPercent": 20.3,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
-      "url": "https://s.shopee.com.br/qmGEo4M2q",
+      "url": "https://s.shopee.com.br/907xzoOqIP",
       "rating": 4.7,
       "salesCount": 2450,
       "official": true,
       "seller": "Primacial",
       "category": "Beleza"
-    },
-    {
-      "id": "23698957179",
-      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
-      "price": 115.8,
-      "originalPrice": 178.15,
-      "discountPercent": 35,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
-      "url": "https://s.shopee.com.br/8VBhMmQrl6",
-      "rating": 4.8,
-      "salesCount": 358,
-      "seller": "FBFS COMERCIAL",
-      "category": "Cozinha"
     },
     {
       "id": "22296700159",
@@ -136,12 +136,27 @@
       "originalPrice": 38.9,
       "discountPercent": 23.1,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mth24blb2qypf6",
-      "url": "https://s.shopee.com.br/6L7Cmwmb4L",
+      "url": "https://s.shopee.com.br/7Kzk0wUbPV",
       "hasVariantPrices": true,
       "rating": 4.8,
       "salesCount": 4384,
       "seller": "Moda Kids Virtual",
       "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/6VQd1Haf6V",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 792,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -166,7 +181,7 @@
       "originalPrice": 39.9,
       "discountPercent": 25.1,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mpjknr5wh7ghd5",
-      "url": "https://s.shopee.com.br/8fV7ZEdiL5",
+      "url": "https://s.shopee.com.br/7AgJodVEkY",
       "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 5636,
@@ -210,7 +225,7 @@
       "originalPrice": 25.9,
       "discountPercent": 15.4,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mmusfovnohz62e",
-      "url": "https://s.shopee.com.br/6AnmaVmTXb",
+      "url": "https://s.shopee.com.br/60UMQMKxwV",
       "hasVariantPrices": true,
       "rating": 4.8,
       "salesCount": 1635,
@@ -244,20 +259,6 @@
       "rating": 4.8,
       "salesCount": 928,
       "seller": "Cazimi Material de Construção",
-      "category": "Casa e organização"
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/40jI0RNTkb",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 585,
-      "seller": "caybax.br",
       "category": "Casa e organização"
     }
   ]
