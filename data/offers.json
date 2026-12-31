@@ -1,18 +1,19 @@
 {
-  "updatedAt": "2026-12-31T02:16:32.899Z",
+  "updatedAt": "2026-12-31T02:48:39.195Z",
   "offers": [
     {
-      "id": "22799040705",
-      "title": "Sandália Papete Feminina Ortopédica com Elástico Confortável Moderna com Palmilha Massageadora",
-      "price": 39.9,
-      "originalPrice": 90.68,
-      "discountPercent": 56,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mw1hz48s0e8190",
-      "url": "https://s.shopee.com.br/AUwjB23elN",
+      "id": "58205048925",
+      "title": "Tênis Masculino Esportivo Casual Solado Leve Palmilha Confortavel Respiravel Academia Trabalho Treino Passeio Dia a Dia",
+      "price": 39.89,
+      "originalPrice": 69.98,
+      "discountPercent": 43,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtznk6g9xb7n3c",
+      "url": "https://s.shopee.com.br/80FPD3svzc",
+      "hasVariantPrices": true,
       "rating": 4.8,
-      "salesCount": 3002,
-      "seller": "Ploomer Premium",
-      "category": "Beleza",
+      "salesCount": 503,
+      "seller": "HJ Shoes",
+      "category": "Moda",
       "hot": true
     },
     {
@@ -28,6 +29,36 @@
       "salesCount": 381,
       "seller": "MYSHOPSITE",
       "category": "Beleza"
+    },
+    {
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/2gDstZqbwx",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4747,
+      "official": true,
+      "seller": "UP UNDERWEAR",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "58252737415",
+      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
+      "price": 17.99,
+      "originalPrice": 22.99,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
+      "url": "https://s.shopee.com.br/1W1vTIUpo2",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 204,
+      "seller": "huanglw738",
+      "category": "Pet e bebê"
     },
     {
       "id": "23698957179",
@@ -89,21 +120,6 @@
       "hot": true
     },
     {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/AUwkhQXGsf",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 792,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58266070880",
       "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
       "price": 161.42,
@@ -147,6 +163,21 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 23.65,
+      "discountPercent": 28.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/3qPqFMRx03",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 2882,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "40124804295",
       "title": "Secador Babyliss E Prancha Alisadora Nappo 3 Em 1 60hz 1500w",
       "price": 159.99,
@@ -172,8 +203,21 @@
       "rating": 4.8,
       "salesCount": 928,
       "seller": "Cazimi Material de Construção",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/8KsFZUtsme",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 585,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
     },
     {
       "id": "49912454334",
@@ -189,6 +233,20 @@
       "seller": "Maria sasha eyelashes",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "23898778140",
+      "title": "Revestimento Ripado Autocolante de EVA Flexivel Rolo",
+      "price": 29.8,
+      "originalPrice": 35.8,
+      "discountPercent": 16.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mseq3ay4iqrrf4",
+      "url": "https://s.shopee.com.br/1BP54i9dmf",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 4785,
+      "seller": "Store Sasaki",
+      "category": "Presentes e papelaria"
     }
   ]
 }
