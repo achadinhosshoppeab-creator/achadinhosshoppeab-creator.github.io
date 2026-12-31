@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:58:24.634Z",
+  "updatedAt": "2026-12-31T06:29:45.534Z",
   "offers": [
     {
       "id": "58205048925",
@@ -14,6 +14,20 @@
       "salesCount": 503,
       "seller": "HJ Shoes",
       "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "22799040705",
+      "title": "Sandália Papete Feminina Ortopédica com Elástico Confortável Moderna com Palmilha Massageadora",
+      "price": 39.9,
+      "originalPrice": 90.68,
+      "discountPercent": 56,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mw1hz48s0e8190",
+      "url": "https://s.shopee.com.br/8fV7Z4LknQ",
+      "rating": 4.8,
+      "salesCount": 3002,
+      "seller": "Ploomer Premium",
+      "category": "Beleza",
       "hot": true
     },
     {
@@ -131,21 +145,6 @@
       "hot": true
     },
     {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/6VQd1Haf6V",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 792,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "22393516179",
       "title": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
       "price": 29.9,
@@ -234,17 +233,17 @@
       "hot": true
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/40jI0RNTkb",
+      "id": "58267115430",
+      "title": "Desentupidor de Pia, Ralo, Vaso Sanitário e Caixa de Gordura Vulcão Poderoso 900g",
+      "price": 53.9,
+      "originalPrice": 65.09,
+      "discountPercent": 17.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwix5qeaw54xa3",
+      "url": "https://s.shopee.com.br/AUwlkVZZQW",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 585,
-      "seller": "caybax.br",
+      "rating": 4.8,
+      "salesCount": 928,
+      "seller": "Cazimi Material de Construção",
       "category": "Casa e organização"
     }
   ]
