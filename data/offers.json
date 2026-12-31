@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-31T14:46:22.366Z",
+  "updatedAt": "2026-12-31T15:07:51.131Z",
   "offers": [
-    {
-      "id": "58205048925",
-      "title": "Tênis Masculino Esportivo Casual Solado Leve Palmilha Confortavel Respiravel Academia Trabalho Treino Passeio Dia a Dia",
-      "price": 39.89,
-      "originalPrice": 69.98,
-      "discountPercent": 43,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtznk6g9xb7n3c",
-      "url": "https://s.shopee.com.br/7fcaNDqqYA",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 503,
-      "seller": "HJ Shoes",
-      "category": "Moda",
-      "hot": true
-    },
     {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
@@ -29,6 +14,21 @@
       "salesCount": 381,
       "seller": "MYSHOPSITE",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "23698957179",
+      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
+      "price": 76.9,
+      "originalPrice": 137.32,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
+      "url": "https://s.shopee.com.br/qmGpZY66I",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 358,
+      "seller": "FBFS COMERCIAL",
+      "category": "Cozinha",
       "hot": true
     },
     {
@@ -47,6 +47,21 @@
       "hot": true
     },
     {
+      "id": "22296700159",
+      "title": "Conjunto Infantil Masculino De Verão – Camiseta Algodão + Bermuda Confortável | 1 a 12 Anos",
+      "price": 29.9,
+      "originalPrice": 38.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mth24blb2qypf6",
+      "url": "https://s.shopee.com.br/7Kzk0wUbPV",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 4384,
+      "seller": "Moda Kids Virtual",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "20998201587",
       "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
       "price": 54.52,
@@ -62,17 +77,61 @@
       "hot": true
     },
     {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/40jI0RNTkb",
+      "id": "22393516179",
+      "title": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
+      "price": 29.9,
+      "originalPrice": 39.9,
+      "discountPercent": 25.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
+      "url": "https://s.shopee.com.br/4qIP0BsJ6x",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 20570,
+      "seller": "KJ Company",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "18897985217",
+      "title": "Conjunto Infantil Masculino De Verão - Bermuda + Camiseta Dry-Fit Veste 2 a 12 anos",
+      "price": 29.9,
+      "originalPrice": 39.9,
+      "discountPercent": 25.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mpjknr5wh7ghd5",
+      "url": "https://s.shopee.com.br/7AgJodVEkY",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 585,
-      "seller": "caybax.br",
+      "salesCount": 5636,
+      "seller": "KJ Company",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "23493398563",
+      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
+      "price": 18.75,
+      "originalPrice": 22.16,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
+      "url": "https://s.shopee.com.br/3Vn1PVYEwI",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 107,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
+    },
+    {
+      "id": "22594192134",
+      "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
+      "price": 21.9,
+      "originalPrice": 25.9,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mmusfovnohz62e",
+      "url": "https://s.shopee.com.br/60UMQMKxwV",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 1635,
+      "seller": "Yoozi 3D",
       "category": "Casa e organização",
       "hot": true
     }
