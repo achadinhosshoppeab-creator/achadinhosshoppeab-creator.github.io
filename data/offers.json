@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:26:50.767Z",
+  "updatedAt": "2026-12-31T05:58:24.634Z",
   "offers": [
     {
       "id": "58205048925",
@@ -14,20 +14,6 @@
       "salesCount": 503,
       "seller": "HJ Shoes",
       "category": "Moda",
-      "hot": true
-    },
-    {
-      "id": "22799040705",
-      "title": "Sandália Papete Feminina Ortopédica com Elástico Confortável Moderna com Palmilha Massageadora",
-      "price": 39.9,
-      "originalPrice": 90.68,
-      "discountPercent": 56,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mw1hz48s0e8190",
-      "url": "https://s.shopee.com.br/8fV7Z4LknQ",
-      "rating": 4.8,
-      "salesCount": 3002,
-      "seller": "Ploomer Premium",
-      "category": "Beleza",
       "hot": true
     },
     {
@@ -126,7 +112,8 @@
       "rating": 4.8,
       "salesCount": 358,
       "seller": "FBFS COMERCIAL",
-      "category": "Cozinha"
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "22296700159",
@@ -204,6 +191,20 @@
       "category": "Beleza"
     },
     {
+      "id": "23493398563",
+      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
+      "price": 18.75,
+      "originalPrice": 22.16,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
+      "url": "https://s.shopee.com.br/3Vn1PVYEwI",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 107,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
+    },
+    {
       "id": "22594192134",
       "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
       "price": 21.9,
@@ -231,20 +232,6 @@
       "seller": "Panda Max Brasil",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "58267115430",
-      "title": "Desentupidor de Pia, Ralo, Vaso Sanitário e Caixa de Gordura Vulcão Poderoso 900g",
-      "price": 53.9,
-      "originalPrice": 65.09,
-      "discountPercent": 17.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mwix5qeaw54xa3",
-      "url": "https://s.shopee.com.br/AUwlkVZZQW",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 928,
-      "seller": "Cazimi Material de Construção",
-      "category": "Casa e organização"
     },
     {
       "id": "25440182699",
