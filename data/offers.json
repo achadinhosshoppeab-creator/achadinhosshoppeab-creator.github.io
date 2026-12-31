@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:29:45.534Z",
+  "updatedAt": "2026-12-31T07:00:53.573Z",
   "offers": [
     {
       "id": "58205048925",
@@ -43,21 +43,6 @@
       "salesCount": 381,
       "seller": "MYSHOPSITE",
       "category": "Beleza"
-    },
-    {
-      "id": "23131712327",
-      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
-      "price": 52.99,
-      "originalPrice": 64.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
-      "url": "https://s.shopee.com.br/5LEfb6zcAM",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4747,
-      "official": true,
-      "seller": "UP UNDERWEAR",
-      "category": "Moda"
     },
     {
       "id": "58252737415",
@@ -126,8 +111,7 @@
       "rating": 4.8,
       "salesCount": 358,
       "seller": "FBFS COMERCIAL",
-      "category": "Cozinha",
-      "hot": true
+      "category": "Cozinha"
     },
     {
       "id": "22296700159",
@@ -142,6 +126,21 @@
       "salesCount": 4384,
       "seller": "Moda Kids Virtual",
       "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 54.52,
+      "originalPrice": 79.45,
+      "discountPercent": 31.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/6VQd1Haf6V",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 792,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -173,21 +172,6 @@
       "seller": "KJ Company",
       "category": "Moda",
       "hot": true
-    },
-    {
-      "id": "58266070880",
-      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-      "price": 161.42,
-      "originalPrice": 199.9,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-      "url": "https://s.shopee.com.br/3qProIkXWc",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 1016,
-      "official": true,
-      "seller": "Hidrabene ",
-      "category": "Beleza"
     },
     {
       "id": "23493398563",
@@ -244,6 +228,20 @@
       "rating": 4.8,
       "salesCount": 928,
       "seller": "Cazimi Material de Construção",
+      "category": "Casa e organização"
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/40jI0RNTkb",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 585,
+      "seller": "caybax.br",
       "category": "Casa e organização"
     }
   ]
