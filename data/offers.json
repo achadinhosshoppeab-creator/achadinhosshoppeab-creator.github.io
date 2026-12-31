@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:43:06.393Z",
+  "updatedAt": "2026-12-31T19:04:30.810Z",
   "offers": [
     {
       "id": "22298665204",
@@ -29,6 +29,36 @@
       "salesCount": 4747,
       "official": true,
       "seller": "UP UNDERWEAR",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "22296700159",
+      "title": "Conjunto Infantil Masculino De Verão – Camiseta Algodão + Bermuda Confortável | 1 a 12 Anos",
+      "price": 29.9,
+      "originalPrice": 38.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mth24blb2qypf6",
+      "url": "https://s.shopee.com.br/7Kzk0wUbPV",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 4384,
+      "seller": "Moda Kids Virtual",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "18897985217",
+      "title": "Conjunto Infantil Masculino De Verão - Bermuda + Camiseta Dry-Fit Veste 2 a 12 anos",
+      "price": 29.9,
+      "originalPrice": 39.9,
+      "discountPercent": 25.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mpjknr5wh7ghd5",
+      "url": "https://s.shopee.com.br/7AgJodVEkY",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 5636,
+      "seller": "KJ Company",
       "category": "Moda",
       "hot": true
     },
