@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2027-01-01T04:22:54.379Z",
+  "updatedAt": "2027-01-01T04:54:32.934Z",
   "offers": [
+    {
+      "id": "57951023705",
+      "title": "Eelhoe Repair Cream B5 40ml Hidratar Nutrir Melhorar A Barreira Da Pele Reparação Cuidados Faciais",
+      "price": 25.14,
+      "originalPrice": 67.95,
+      "discountPercent": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134301-824go-mf3kovy2z6ywbb",
+      "url": "https://s.shopee.com.br/1W1yjKmfy4",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 686,
+      "seller": "Choice Oficial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "22094238842",
       "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
@@ -32,18 +47,46 @@
       "hot": true
     },
     {
+      "id": "23598365903",
+      "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
+      "price": 88.13,
+      "originalPrice": 119.9,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
+      "url": "https://s.shopee.com.br/BWb2QyveL",
+      "rating": 4.9,
+      "salesCount": 64,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
       "price": 31.9,
       "originalPrice": 38,
       "discountPercent": 16.1,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb0530cqv855a5",
-      "url": "https://s.shopee.com.br/7pw2AUflJd",
+      "url": "https://s.shopee.com.br/9fNgSD7Y9a",
       "hasVariantPrices": true,
       "rating": 4.9,
       "salesCount": 371,
       "seller": "MYSHOPSITE",
       "category": "Beleza"
+    },
+    {
+      "id": "19071764317",
+      "title": "Bota Feminina Lumiss Salto Alto Grosso Cano Curto Bico Quadrado Calce Fácil Zíper Confortável",
+      "price": 84.12,
+      "originalPrice": 99.9,
+      "discountPercent": 15.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn737ld7b5812",
+      "url": "https://s.shopee.com.br/30qmPdo8uA",
+      "rating": 4.9,
+      "salesCount": 224,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
     },
     {
       "id": "13432704835",
@@ -61,6 +104,20 @@
       "hot": true
     },
     {
+      "id": "4158008477",
+      "title": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
+      "price": 74,
+      "originalPrice": 94.89,
+      "discountPercent": 22,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
+      "url": "https://s.shopee.com.br/4LMA05j4CI",
+      "rating": 4.9,
+      "salesCount": 213,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
       "id": "58252737415",
       "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
       "price": 17.99,
@@ -73,6 +130,21 @@
       "salesCount": 195,
       "seller": "huanglw738",
       "category": "Pet e bebê"
+    },
+    {
+      "id": "23698957179",
+      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
+      "price": 76.9,
+      "originalPrice": 137.32,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
+      "url": "https://s.shopee.com.br/4qIQd3efdh",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 323,
+      "seller": "FBFS COMERCIAL",
+      "category": "Cozinha",
+      "hot": true
     },
     {
       "id": "23194335323",
@@ -134,19 +206,47 @@
       "hot": true
     },
     {
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/1BP8EHHSrc",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4732,
+      "official": true,
+      "seller": "UP UNDERWEAR",
+      "category": "Moda"
+    },
+    {
       "id": "55050251437",
       "title": "KIT BODY SPLASH MASCULINO BARBARIUS E MIDTOWN 200ML - PRIMACIAL PERFUME FRESCO AMADEIRADO",
       "price": 60.7,
       "originalPrice": 84.9,
       "discountPercent": 28.5,
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-mukoqlfbynszf3",
-      "url": "https://s.shopee.com.br/W9RR1C9BN",
+      "url": "https://s.shopee.com.br/5LEhIFO2wa",
       "rating": 4.8,
       "salesCount": 1657,
       "official": true,
       "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
+    },
+    {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 58,
+      "originalPrice": 79.45,
+      "discountPercent": 27,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/1qep3ZTHg1",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 811,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização"
     },
     {
       "id": "58261008017",
@@ -203,21 +303,21 @@
       "salesCount": 1418,
       "official": true,
       "seller": "LOJA PLASÚTIL",
-      "category": "Casa e organização"
+      "category": "Presentes e papelaria"
     },
     {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/AUwnLErFVO",
-      "hasVariantPrices": true,
+      "id": "23201378718",
+      "title": "Máscara de Hidratação Matizadora Vermelha #todecacho Salon Line 500g",
+      "price": 29.4,
+      "originalPrice": 34.86,
+      "discountPercent": 15.7,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259j-muxlzi424n441e",
+      "url": "https://s.shopee.com.br/1W1ycqUfp8",
       "rating": 4.9,
-      "salesCount": 102,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "salesCount": 2173,
+      "official": true,
+      "seller": "Salon Line",
+      "category": "Beleza"
     },
     {
       "id": "22594192134",
@@ -232,21 +332,6 @@
       "salesCount": 1607,
       "seller": "Yoozi 3D",
       "category": "Casa e organização"
-    },
-    {
-      "id": "22098082869",
-      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
-      "price": 16.95,
-      "originalPrice": 23.65,
-      "discountPercent": 28.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
-      "url": "https://s.shopee.com.br/3BACblWMew",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3094,
-      "seller": "Panda Max Brasil",
-      "category": "Casa e organização",
-      "hot": true
     },
     {
       "id": "58268233715",
@@ -278,6 +363,20 @@
       "category": "Beleza"
     },
     {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/3g6TCh83iE",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 579,
+      "seller": "caybax.br",
+      "category": "Casa e organização"
+    },
+    {
       "id": "58213009667",
       "title": "MAIMEITE Prancha Cabelo Profissional 230º Chapinha Nano Titanium bivolt",
       "price": 79.9,
@@ -290,20 +389,6 @@
       "salesCount": 493,
       "seller": "MAIMEITE.vida",
       "category": "Beleza"
-    },
-    {
-      "id": "23898778140",
-      "title": "Revestimento Ripado Autocolante de EVA Flexivel Rolo",
-      "price": 29.8,
-      "originalPrice": 35.8,
-      "discountPercent": 16.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mseq3ay4iqrrf4",
-      "url": "https://s.shopee.com.br/50bqnMfjHc",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 4626,
-      "seller": "Store Sasaki",
-      "category": "Presentes e papelaria"
     }
   ]
 }
