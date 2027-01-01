@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2027-01-01T00:49:23.626Z",
+  "updatedAt": "2027-01-01T01:10:38.198Z",
   "offers": [
+    {
+      "id": "58205048925",
+      "title": "Tênis Masculino Esportivo Casual Solado Leve Palmilha Confortavel Respiravel Academia Trabalho Treino Passeio Dia a Dia",
+      "price": 39.89,
+      "originalPrice": 69.98,
+      "discountPercent": 43,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mtznk6g9xb7n3c",
+      "url": "https://s.shopee.com.br/7fcaNDqqYA",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 468,
+      "seller": "HJ Shoes",
+      "category": "Moda",
+      "hot": true
+    },
     {
       "id": "22298665204",
       "title": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
@@ -13,37 +28,8 @@
       "rating": 4.9,
       "salesCount": 371,
       "seller": "MYSHOPSITE",
-      "category": "Beleza"
-    },
-    {
-      "id": "23131712327",
-      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
-      "price": 52.99,
-      "originalPrice": 64.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
-      "url": "https://s.shopee.com.br/5LEfb6zcAM",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 4732,
-      "official": true,
-      "seller": "UP UNDERWEAR",
-      "category": "Moda",
+      "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "58252737415",
-      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
-      "price": 17.99,
-      "originalPrice": 22.99,
-      "discountPercent": 21.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
-      "url": "https://s.shopee.com.br/3qProMwBrV",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 195,
-      "seller": "huanglw738",
-      "category": "Pet e bebê"
     },
     {
       "id": "23194335323",
@@ -90,21 +76,6 @@
       "hot": true
     },
     {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 54.52,
-      "originalPrice": 79.45,
-      "discountPercent": 31.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/6VQd1Haf6V",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 811,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
       "id": "58261008017",
       "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
       "price": 15.79,
@@ -120,18 +91,19 @@
       "hot": true
     },
     {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/3Vn1PVYEwI",
+      "id": "58266070880",
+      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
+      "price": 161.42,
+      "originalPrice": 199.9,
+      "discountPercent": 19.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
+      "url": "https://s.shopee.com.br/3qProIkXWc",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 102,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
+      "salesCount": 1012,
+      "official": true,
+      "seller": "Hidrabene ",
+      "category": "Beleza"
     },
     {
       "id": "22594192134",
@@ -145,7 +117,8 @@
       "rating": 4.8,
       "salesCount": 1607,
       "seller": "Yoozi 3D",
-      "category": "Casa e organização"
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "22098082869",
@@ -159,21 +132,6 @@
       "rating": 4.9,
       "salesCount": 3094,
       "seller": "Panda Max Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "25440182699",
-      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
-      "price": 41.99,
-      "originalPrice": 54.99,
-      "discountPercent": 23.6,
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
-      "url": "https://s.shopee.com.br/40jI0RNTkb",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 579,
-      "seller": "caybax.br",
       "category": "Casa e organização",
       "hot": true
     }
