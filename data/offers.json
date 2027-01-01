@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:25:57.368Z",
+  "updatedAt": "2027-01-01T20:47:01.581Z",
   "offers": [
     {
       "id": "22094238842",
@@ -47,18 +47,34 @@
       "hot": true
     },
     {
-      "id": "58203832002",
-      "title": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
-      "price": 239.04,
-      "originalPrice": 287.82,
-      "discountPercent": 16.9,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mt9ls90xgete65",
-      "url": "https://s.shopee.com.br/2BHfSFdWwy",
+      "id": "58252737415",
+      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
+      "price": 17.99,
+      "originalPrice": 22.99,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
+      "url": "https://s.shopee.com.br/BWb2SCCmO",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1289,
+      "salesCount": 187,
+      "seller": "huanglw738",
+      "category": "Pet e bebê",
+      "hot": true
+    },
+    {
+      "id": "58257250172",
+      "title": "Principia Kit Hidratação Corporal Dupla c/ Loção Hidratante LH-02 500ml + Creme Hidratante CH-02 454g",
+      "price": 69.99,
+      "originalPrice": 86.39,
+      "discountPercent": 19,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mm0tuogwuebq30",
+      "url": "https://s.shopee.com.br/BWb6k9rlC",
+      "rating": 4.9,
+      "salesCount": 1517,
       "official": true,
-      "seller": "Cicatribem oficial",
-      "category": "Beleza"
+      "seller": "Principia Skincare",
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "55050251437",
@@ -76,36 +92,6 @@
       "hot": true
     },
     {
-      "id": "58261008017",
-      "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
-      "price": 15.79,
-      "originalPrice": 34.33,
-      "discountPercent": 54,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mog9pljnkt8gcf",
-      "url": "https://s.shopee.com.br/3Vn32hGvQ3",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 541,
-      "seller": "Amigão do Lar",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58266070880",
-      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-      "price": 161.42,
-      "originalPrice": 199.9,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-      "url": "https://s.shopee.com.br/6VQecDN29T",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 982,
-      "official": true,
-      "seller": "Hidrabene ",
-      "category": "Beleza"
-    },
-    {
       "id": "22594192134",
       "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
       "price": 21.9,
@@ -119,35 +105,6 @@
       "seller": "Yoozi 3D",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "22098082869",
-      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
-      "price": 16.95,
-      "originalPrice": 23.65,
-      "discountPercent": 28.3,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
-      "url": "https://s.shopee.com.br/3BACblWMew",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3150,
-      "seller": "Panda Max Brasil",
-      "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "40124804295",
-      "title": "Secador Babyliss E Prancha Alisadora Nappo 3 Em 1 60hz 1500w",
-      "price": 159.99,
-      "originalPrice": 199.99,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfy73psegsud16",
-      "url": "https://s.shopee.com.br/3Vn32iPFd3",
-      "rating": 4.9,
-      "salesCount": 66,
-      "official": true,
-      "seller": "LOI BRASIL",
-      "category": "Beleza"
     },
     {
       "id": "56867593189",
