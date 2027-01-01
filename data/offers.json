@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:27:22.938Z",
+  "updatedAt": "2027-01-01T00:49:23.626Z",
   "offers": [
     {
       "id": "22298665204",
@@ -13,8 +13,7 @@
       "rating": 4.9,
       "salesCount": 371,
       "seller": "MYSHOPSITE",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "23131712327",
@@ -33,6 +32,34 @@
       "hot": true
     },
     {
+      "id": "58252737415",
+      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
+      "price": 17.99,
+      "originalPrice": 22.99,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
+      "url": "https://s.shopee.com.br/3qProMwBrV",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 195,
+      "seller": "huanglw738",
+      "category": "Pet e bebê"
+    },
+    {
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/3g6RbzghrY",
+      "rating": 4.9,
+      "salesCount": 1484,
+      "seller": "Belezafemininacosmeticosoficial",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 21.32,
@@ -45,6 +72,21 @@
       "official": true,
       "seller": "Salon Line",
       "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "22296700159",
+      "title": "Conjunto Infantil Masculino De Verão – Camiseta Algodão + Bermuda Confortável | 1 a 12 Anos",
+      "price": 29.9,
+      "originalPrice": 38.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mth24blb2qypf6",
+      "url": "https://s.shopee.com.br/7Kzk0wUbPV",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 4192,
+      "seller": "Moda Kids Virtual",
+      "category": "Moda",
       "hot": true
     },
     {
@@ -63,20 +105,33 @@
       "hot": true
     },
     {
-      "id": "58266070880",
-      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-      "price": 161.42,
-      "originalPrice": 199.9,
-      "discountPercent": 19.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-      "url": "https://s.shopee.com.br/3qProIkXWc",
+      "id": "58261008017",
+      "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
+      "price": 15.79,
+      "originalPrice": 34.33,
+      "discountPercent": 54,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mog9pljnkt8gcf",
+      "url": "https://s.shopee.com.br/3LTc5ttk85",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1012,
-      "official": true,
-      "seller": "Hidrabene ",
+      "salesCount": 551,
+      "seller": "Amigão do Lar",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "23493398563",
+      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
+      "price": 18.75,
+      "originalPrice": 22.16,
+      "discountPercent": 15.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
+      "url": "https://s.shopee.com.br/3Vn1PVYEwI",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 102,
+      "seller": "YELLOW LASER 3",
+      "category": "Presentes e papelaria"
     },
     {
       "id": "22594192134",
@@ -90,8 +145,7 @@
       "rating": 4.8,
       "salesCount": 1607,
       "seller": "Yoozi 3D",
-      "category": "Casa e organização",
-      "hot": true
+      "category": "Casa e organização"
     },
     {
       "id": "22098082869",
@@ -105,6 +159,21 @@
       "rating": 4.9,
       "salesCount": 3094,
       "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "25440182699",
+      "title": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem Fio 3 Cores",
+      "price": 41.99,
+      "originalPrice": 54.99,
+      "discountPercent": 23.6,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwqnorm55rls9a",
+      "url": "https://s.shopee.com.br/40jI0RNTkb",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 579,
+      "seller": "caybax.br",
       "category": "Casa e organização",
       "hot": true
     }
