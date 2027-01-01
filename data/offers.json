@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:28:37.414Z",
+  "updatedAt": "2027-01-01T07:00:21.995Z",
   "offers": [
     {
       "id": "57951023705",
@@ -13,6 +13,22 @@
       "rating": 4.8,
       "salesCount": 686,
       "seller": "Choice Oficial",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "28895533623",
+      "title": "Celimax Hydrating Calming Cica Serum Mask, 2 Options",
+      "price": 29.99,
+      "originalPrice": 39.65,
+      "discountPercent": 24.4,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-82594-mrqwb62eccg1ff",
+      "url": "https://s.shopee.com.br/A00WmSj0l9",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 6822,
+      "official": true,
+      "seller": "GLORY OF SEOUL",
       "category": "Beleza",
       "hot": true
     },
@@ -159,6 +175,20 @@
       "category": "Beleza"
     },
     {
+      "id": "58203832002",
+      "title": "Cicatribem Clareamento Total Sérum Clareador & Clareador Dérmico 60g + Firmador Íntimo de Brinde",
+      "price": 239.04,
+      "originalPrice": 287.82,
+      "discountPercent": 16.9,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mt9ls90xgete65",
+      "url": "https://s.shopee.com.br/2BHfSFdWwy",
+      "rating": 4.9,
+      "salesCount": 1319,
+      "official": true,
+      "seller": "Cicatribem oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "58257250172",
       "title": "Principia Kit Hidratação Corporal Dupla c/ Loção Hidratante LH-02 500ml + Creme Hidratante CH-02 454g",
       "price": 69.99,
@@ -205,6 +235,21 @@
       "hot": true
     },
     {
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/1BP8EHHSrc",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 4732,
+      "official": true,
+      "seller": "UP UNDERWEAR",
+      "category": "Moda"
+    },
+    {
       "id": "55050251437",
       "title": "KIT BODY SPLASH MASCULINO BARBARIUS E MIDTOWN 200ML - PRIMACIAL PERFUME FRESCO AMADEIRADO",
       "price": 60.7,
@@ -219,19 +264,18 @@
       "category": "Beleza"
     },
     {
-      "id": "58261008017",
-      "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
-      "price": 15.79,
-      "originalPrice": 34.33,
-      "discountPercent": 54,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mog9pljnkt8gcf",
-      "url": "https://s.shopee.com.br/3Vn32hGvQ3",
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 58,
+      "originalPrice": 79.45,
+      "discountPercent": 27,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/1qep3ZTHg1",
       "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 551,
-      "seller": "Amigão do Lar",
-      "category": "Beleza",
-      "hot": true
+      "rating": 4.8,
+      "salesCount": 811,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização"
     },
     {
       "id": "55260497129",
@@ -259,6 +303,21 @@
       "salesCount": 2076,
       "official": true,
       "seller": "Salon Line",
+      "category": "Beleza"
+    },
+    {
+      "id": "58266070880",
+      "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
+      "price": 161.42,
+      "originalPrice": 199.9,
+      "discountPercent": 19.2,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
+      "url": "https://s.shopee.com.br/6VQecDN29T",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 1012,
+      "official": true,
+      "seller": "Hidrabene ",
       "category": "Beleza"
     },
     {
@@ -362,18 +421,18 @@
       "category": "Casa e organização"
     },
     {
-      "id": "23898778140",
-      "title": "Revestimento Ripado Autocolante de EVA Flexivel Rolo",
-      "price": 29.8,
-      "originalPrice": 35.8,
-      "discountPercent": 16.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mseq3ay4iqrrf4",
-      "url": "https://s.shopee.com.br/50bqnMfjHc",
+      "id": "58213009667",
+      "title": "MAIMEITE Prancha Cabelo Profissional 230º Chapinha Nano Titanium bivolt",
+      "price": 79.9,
+      "originalPrice": 97.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2hih9mgnb8d6",
+      "url": "https://s.shopee.com.br/7KzlZSStVN",
       "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 4626,
-      "seller": "Store Sasaki",
-      "category": "Presentes e papelaria"
+      "rating": 4.8,
+      "salesCount": 493,
+      "seller": "MAIMEITE.vida",
+      "category": "Beleza"
     }
   ]
 }
