@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:02:34.155Z",
+  "updatedAt": "2027-01-01T08:33:33.641Z",
   "offers": [
     {
       "id": "22799424847",
@@ -17,34 +17,34 @@
       "hot": true
     },
     {
-      "id": "22094238842",
-      "title": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-      "price": 19.9,
-      "originalPrice": 25.9,
-      "discountPercent": 23.2,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-      "url": "https://s.shopee.com.br/7AgLN9GGAQ",
-      "rating": 4.8,
-      "salesCount": 10913,
+      "id": "28895533623",
+      "title": "Celimax Hydrating Calming Cica Serum Mask, 2 Options",
+      "price": 29.99,
+      "originalPrice": 39.65,
+      "discountPercent": 24.4,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-82594-mrqwb62eccg1ff",
+      "url": "https://s.shopee.com.br/A00WmSj0l9",
+      "hasVariantPrices": true,
+      "rating": 5,
+      "salesCount": 6822,
       "official": true,
-      "seller": "Primacial",
+      "seller": "GLORY OF SEOUL",
       "category": "Beleza",
       "hot": true
     },
     {
-      "id": "22194238759",
-      "title": "BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACIAL PERFUME ORIENTAL",
-      "price": 19.9,
-      "originalPrice": 24.9,
-      "discountPercent": 20.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mukoqlfbx98j53",
-      "url": "https://s.shopee.com.br/AKdN95aiEd",
-      "rating": 4.7,
-      "salesCount": 8862,
+      "id": "23598365903",
+      "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
+      "price": 88.13,
+      "originalPrice": 119.9,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
+      "url": "https://s.shopee.com.br/BWb2QyveL",
+      "rating": 4.9,
+      "salesCount": 64,
       "official": true,
-      "seller": "Primacial",
-      "category": "Beleza",
-      "hot": true
+      "seller": "Lumiss",
+      "category": "Moda"
     },
     {
       "id": "22298665204",
@@ -61,6 +61,49 @@
       "category": "Beleza"
     },
     {
+      "id": "19071764317",
+      "title": "Bota Feminina Lumiss Salto Alto Grosso Cano Curto Bico Quadrado Calce Fácil Zíper Confortável",
+      "price": 84.12,
+      "originalPrice": 99.9,
+      "discountPercent": 15.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn737ld7b5812",
+      "url": "https://s.shopee.com.br/30qmPdo8uA",
+      "rating": 4.9,
+      "salesCount": 224,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
+      "id": "13432704835",
+      "title": "NIVEA Creme Hidratante Lata 145g",
+      "price": 25.19,
+      "originalPrice": 39.99,
+      "discountPercent": 37,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-meeb6o4j241s19",
+      "url": "https://s.shopee.com.br/4VfaGhtMxc",
+      "rating": 5,
+      "salesCount": 4910,
+      "official": true,
+      "seller": "NIVEA OFICIAL",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "4158008477",
+      "title": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
+      "price": 74,
+      "originalPrice": 94.89,
+      "discountPercent": 22,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
+      "url": "https://s.shopee.com.br/4LMA05j4CI",
+      "rating": 4.9,
+      "salesCount": 213,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
       "id": "58252737415",
       "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
       "price": 17.99,
@@ -75,34 +118,33 @@
       "category": "Pet e bebê"
     },
     {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/5LEhE4RXoU",
-      "rating": 4.9,
-      "salesCount": 1484,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza",
+      "id": "23698957179",
+      "title": "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto",
+      "price": 76.9,
+      "originalPrice": 137.32,
+      "discountPercent": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf9c0jmsto9388",
+      "url": "https://s.shopee.com.br/4qIQd3efdh",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 323,
+      "seller": "FBFS COMERCIAL",
+      "category": "Cozinha",
       "hot": true
     },
     {
-      "id": "58218169635",
-      "title": "Protetor Solar Facial Anasol FPS 70 Clareador Anti-Manchas Toque Seco 60g",
-      "price": 31.9,
-      "originalPrice": 44.9,
-      "discountPercent": 29,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mt5m3hxuij9g5b",
-      "url": "https://s.shopee.com.br/5VY7QNQuTX",
-      "hasVariantPrices": true,
+      "id": "58257250172",
+      "title": "Principia Kit Hidratação Corporal Dupla c/ Loção Hidratante LH-02 500ml + Creme Hidratante CH-02 454g",
+      "price": 69.99,
+      "originalPrice": 86.39,
+      "discountPercent": 19,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mm0tuogwuebq30",
+      "url": "https://s.shopee.com.br/BWb6k9rlC",
       "rating": 4.9,
-      "salesCount": 1335,
+      "salesCount": 1627,
       "official": true,
-      "seller": "Anasol Oficial",
-      "category": "Beleza",
-      "hot": true
+      "seller": "Principia Skincare",
+      "category": "Beleza"
     },
     {
       "id": "58214668571",
@@ -151,6 +193,20 @@
       "hot": true
     },
     {
+      "id": "55260497129",
+      "title": "Kit Estética Automotiva Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador",
+      "price": 108.32,
+      "originalPrice": 129.92,
+      "discountPercent": 16.6,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mwblzncd45xc0a",
+      "url": "https://s.shopee.com.br/AUwnLNinmF",
+      "rating": 4.9,
+      "salesCount": 3014,
+      "official": true,
+      "seller": "Yamase Loja Oficial",
+      "category": "Beleza"
+    },
+    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 21.32,
@@ -162,7 +218,8 @@
       "salesCount": 2076,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "23693686267",
@@ -176,34 +233,6 @@
       "salesCount": 1418,
       "official": true,
       "seller": "LOJA PLASÚTIL",
-      "category": "Presentes e papelaria"
-    },
-    {
-      "id": "23493398563",
-      "title": "KIT 50 UN ESPELHO ACRILICO AUTOCOLANTE  DECORATIVO ADS REDONDO VÁRIOS TAMANHOS 1CM A 6,9CM ACHADINHOS SHOPEE",
-      "price": 18.75,
-      "originalPrice": 22.16,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134211-81ztl-ml1e22udxpfn05",
-      "url": "https://s.shopee.com.br/AUwnLErFVO",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 102,
-      "seller": "YELLOW LASER 3",
-      "category": "Presentes e papelaria"
-    },
-    {
-      "id": "22594192134",
-      "title": "Kit 3 Vasinhos Cachepô Moderno com Suporte para Suculentas e Cactos Planta Artificial",
-      "price": 21.9,
-      "originalPrice": 25.9,
-      "discountPercent": 15.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mmusfovnohz62e",
-      "url": "https://s.shopee.com.br/6q3UyZyrBP",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 1607,
-      "seller": "Yoozi 3D",
       "category": "Casa e organização"
     },
     {
@@ -220,21 +249,6 @@
       "seller": "Panda Max Brasil",
       "category": "Casa e organização",
       "hot": true
-    },
-    {
-      "id": "58268233715",
-      "title": "Protetor Solar Facial Anasol Clareador FPS 90 Anti-Manchas Oil Free 60g",
-      "price": 39.9,
-      "originalPrice": 49.9,
-      "discountPercent": 20,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lz-mt6s5eywqn7p9b",
-      "url": "https://s.shopee.com.br/3BACe5ZnCn",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 3193,
-      "official": true,
-      "seller": "Anasol Oficial",
-      "category": "Beleza"
     },
     {
       "id": "40124804295",
@@ -263,34 +277,6 @@
       "salesCount": 579,
       "seller": "caybax.br",
       "category": "Casa e organização"
-    },
-    {
-      "id": "58213009667",
-      "title": "MAIMEITE Prancha Cabelo Profissional 230º Chapinha Nano Titanium bivolt",
-      "price": 79.9,
-      "originalPrice": 97.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2hih9mgnb8d6",
-      "url": "https://s.shopee.com.br/7KzlZSStVN",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 493,
-      "seller": "MAIMEITE.vida",
-      "category": "Beleza"
-    },
-    {
-      "id": "23898778140",
-      "title": "Revestimento Ripado Autocolante de EVA Flexivel Rolo",
-      "price": 29.8,
-      "originalPrice": 35.8,
-      "discountPercent": 16.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mseq3ay4iqrrf4",
-      "url": "https://s.shopee.com.br/50bqnMfjHc",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 4626,
-      "seller": "Store Sasaki",
-      "category": "Presentes e papelaria"
     }
   ]
 }
