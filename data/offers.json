@@ -1,35 +1,19 @@
 {
-  "updatedAt": "2027-01-02T04:47:47.749Z",
+  "updatedAt": "2027-01-02T05:18:47.795Z",
   "offers": [
     {
-      "id": "58264924288",
-      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
-      "price": 15.98,
-      "originalPrice": 22.98,
-      "discountPercent": 30.5,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
-      "url": "https://s.shopee.com.br/7pw2RfBWEo",
-      "hasVariantPrices": true,
+      "id": "23598365903",
+      "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
+      "price": 88.13,
+      "originalPrice": 119.9,
+      "discountPercent": 26.5,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mlno0wjs1qfbb2",
+      "url": "https://s.shopee.com.br/BWb2QyveL",
       "rating": 4.9,
-      "salesCount": 601,
-      "seller": "Cat Company",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "57951023705",
-      "title": "Eelhoe Repair Cream B5 40ml Hidratar Nutrir Melhorar A Barreira Da Pele Reparação Cuidados Faciais",
-      "price": 25.14,
-      "originalPrice": 67.95,
-      "discountPercent": 63,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134301-824go-mf3kovy2z6ywbb",
-      "url": "https://s.shopee.com.br/1W1yjKmfy4",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 644,
-      "seller": "Choice Oficial",
-      "category": "Beleza",
-      "hot": true
+      "salesCount": 63,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
     },
     {
       "id": "22298665204",
@@ -46,6 +30,34 @@
       "category": "Beleza"
     },
     {
+      "id": "19071764317",
+      "title": "Bota Feminina Lumiss Salto Alto Grosso Cano Curto Bico Quadrado Calce Fácil Zíper Confortável",
+      "price": 84.12,
+      "originalPrice": 99.9,
+      "discountPercent": 15.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn737ld7b5812",
+      "url": "https://s.shopee.com.br/30qmPdo8uA",
+      "rating": 4.9,
+      "salesCount": 214,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
+      "id": "4158008477",
+      "title": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
+      "price": 74,
+      "originalPrice": 94.89,
+      "discountPercent": 22,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
+      "url": "https://s.shopee.com.br/4LMA05j4CI",
+      "rating": 4.9,
+      "salesCount": 213,
+      "official": true,
+      "seller": "Lumiss",
+      "category": "Moda"
+    },
+    {
       "id": "58252737415",
       "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
       "price": 17.99,
@@ -60,17 +72,20 @@
       "category": "Pet e bebê"
     },
     {
-      "id": "23194335323",
-      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
-      "price": 22.99,
-      "originalPrice": 29.9,
-      "discountPercent": 23.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
-      "url": "https://s.shopee.com.br/40jK7k7zMe",
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/1BP8EHHSrc",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 1504,
-      "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza"
+      "salesCount": 4639,
+      "official": true,
+      "seller": "UP UNDERWEAR",
+      "category": "Moda",
+      "hot": true
     },
     {
       "id": "22393516179",
@@ -144,7 +159,8 @@
       "salesCount": 2099,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza"
+      "category": "Beleza",
+      "hot": true
     },
     {
       "id": "58266070880",
@@ -218,6 +234,20 @@
       "seller": "Maibe Imports",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "58213009667",
+      "title": "MAIMEITE Prancha Cabelo Profissional 230º Chapinha Nano Titanium bivolt",
+      "price": 79.9,
+      "originalPrice": 97.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2hih9mgnb8d6",
+      "url": "https://s.shopee.com.br/4qIR7BlJe0",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 485,
+      "seller": "MAIMEITE.vida",
+      "category": "Beleza"
     },
     {
       "id": "23898778140",
