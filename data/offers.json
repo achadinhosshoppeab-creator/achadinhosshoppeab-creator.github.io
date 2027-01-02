@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2027-01-02T07:24:46.161Z",
+  "updatedAt": "2027-01-02T07:56:23.594Z",
   "offers": [
+    {
+      "id": "58264924288",
+      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
+      "price": 15.98,
+      "originalPrice": 22.98,
+      "discountPercent": 30.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
+      "url": "https://s.shopee.com.br/7pw2RfBWEo",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 601,
+      "seller": "Cat Company",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "57951023705",
       "title": "Eelhoe Repair Cream B5 40ml Hidratar Nutrir Melhorar A Barreira Da Pele Reparação Cuidados Faciais",
@@ -83,8 +98,7 @@
       "rating": 4.9,
       "salesCount": 1504,
       "seller": "Belezafemininacosmeticosoficial",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "23131712327",
@@ -99,8 +113,7 @@
       "salesCount": 4639,
       "official": true,
       "seller": "UP UNDERWEAR",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "22393516179",
@@ -133,6 +146,36 @@
       "hot": true
     },
     {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 58,
+      "originalPrice": 79.45,
+      "discountPercent": 27,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/1qep3ZTHg1",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 813,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "58261008017",
+      "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
+      "price": 15.79,
+      "originalPrice": 34.33,
+      "discountPercent": 54,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mog9pljnkt8gcf",
+      "url": "https://s.shopee.com.br/3Vn32hGvQ3",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 541,
+      "seller": "Amigão do Lar",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 21.32,
@@ -144,8 +187,7 @@
       "salesCount": 2099,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "58266070880",
@@ -219,6 +261,20 @@
       "seller": "Maibe Imports",
       "category": "Beleza",
       "hot": true
+    },
+    {
+      "id": "58213009667",
+      "title": "MAIMEITE Prancha Cabelo Profissional 230º Chapinha Nano Titanium bivolt",
+      "price": 79.9,
+      "originalPrice": 97.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2hih9mgnb8d6",
+      "url": "https://s.shopee.com.br/4qIR7BlJe0",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 485,
+      "seller": "MAIMEITE.vida",
+      "category": "Beleza"
     },
     {
       "id": "23898778140",
