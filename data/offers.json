@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-02T15:21:32.290Z",
+  "updatedAt": "2027-01-02T15:43:03.088Z",
   "offers": [
+    {
+      "id": "23194335323",
+      "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
+      "price": 22.99,
+      "originalPrice": 29.9,
+      "discountPercent": 23.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mo8fh6nllp8g7d",
+      "url": "https://s.shopee.com.br/40jK7k7zMe",
+      "rating": 4.9,
+      "salesCount": 1504,
+      "seller": "Belezafemininacosmeticosoficial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "23131712327",
       "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
@@ -33,6 +47,21 @@
       "hot": true
     },
     {
+      "id": "20998201587",
+      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
+      "price": 58,
+      "originalPrice": 79.45,
+      "discountPercent": 27,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
+      "url": "https://s.shopee.com.br/1qep3ZTHg1",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 813,
+      "seller": "MAGIR MEGA Mix",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
       "id": "58261008017",
       "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
       "price": 15.79,
@@ -60,6 +89,21 @@
       "salesCount": 1557,
       "seller": "Yoozi 3D",
       "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "23898778140",
+      "title": "Revestimento Ripado Autocolante de EVA Flexivel Rolo",
+      "price": 29.8,
+      "originalPrice": 35.8,
+      "discountPercent": 16.8,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mseq3ay4iqrrf4",
+      "url": "https://s.shopee.com.br/50bqnMfjHc",
+      "hasVariantPrices": true,
+      "rating": 4.7,
+      "salesCount": 4496,
+      "seller": "Store Sasaki",
+      "category": "Presentes e papelaria",
       "hot": true
     }
   ]
