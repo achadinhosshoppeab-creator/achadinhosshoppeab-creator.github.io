@@ -1,18 +1,19 @@
 {
-  "updatedAt": "2027-01-02T12:50:54.158Z",
+  "updatedAt": "2027-01-02T13:12:25.478Z",
   "offers": [
     {
-      "id": "22694874810",
-      "title": "Suporte De Cabeça POV Para Celular GoPro Gravar Vídeos Mãos Livres Lives Tarefas Diárias Vlog Pesca Moto Bike Ajustável",
-      "price": 34.99,
-      "originalPrice": 87.48,
-      "discountPercent": 60,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mx1xvkcbelmra8",
-      "url": "https://s.shopee.com.br/8fVBJe4npP",
+      "id": "58252737415",
+      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
+      "price": 17.99,
+      "originalPrice": 22.99,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
+      "url": "https://s.shopee.com.br/BWb2SCCmO",
+      "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 50,
-      "seller": "OLIVIO NET",
-      "category": "Eletrônicos",
+      "salesCount": 187,
+      "seller": "huanglw738",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -46,6 +47,36 @@
       "hot": true
     },
     {
+      "id": "22393516179",
+      "title": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
+      "price": 29.9,
+      "originalPrice": 39.9,
+      "discountPercent": 25.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
+      "url": "https://s.shopee.com.br/BWb2RLL3Y",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 20270,
+      "seller": "KJ Company",
+      "category": "Moda",
+      "hot": true
+    },
+    {
+      "id": "18897985217",
+      "title": "Conjunto Infantil Masculino De Verão - Bermuda + Camiseta Dry-Fit Veste 2 a 12 anos",
+      "price": 29.9,
+      "originalPrice": 39.9,
+      "discountPercent": 25.1,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mpjknr5wh7ghd5",
+      "url": "https://s.shopee.com.br/907zYfni8c",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 5376,
+      "seller": "KJ Company",
+      "category": "Moda",
+      "hot": true
+    },
+    {
       "id": "20998201587",
       "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
       "price": 58,
@@ -58,6 +89,21 @@
       "salesCount": 813,
       "seller": "MAGIR MEGA Mix",
       "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "58261008017",
+      "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
+      "price": 15.79,
+      "originalPrice": 34.33,
+      "discountPercent": 54,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mog9pljnkt8gcf",
+      "url": "https://s.shopee.com.br/3Vn32hGvQ3",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 541,
+      "seller": "Amigão do Lar",
+      "category": "Beleza",
       "hot": true
     }
   ]
