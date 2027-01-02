@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:28:20.560Z",
+  "updatedAt": "2027-01-02T08:59:37.936Z",
   "offers": [
     {
       "id": "58264924288",
@@ -162,21 +162,6 @@
       "hot": true
     },
     {
-      "id": "58261008017",
-      "title": "KIT1/5 Pincel Chanfrado Ultrafino para Sobrancelhas e Delineador de Precisão Maquiagem",
-      "price": 15.79,
-      "originalPrice": 34.33,
-      "discountPercent": 54,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mog9pljnkt8gcf",
-      "url": "https://s.shopee.com.br/3Vn32hGvQ3",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 541,
-      "seller": "Amigão do Lar",
-      "category": "Beleza",
-      "hot": true
-    },
-    {
       "id": "44169267861",
       "title": "Body Splash Xêrosa Baunilha Doce 200ml",
       "price": 21.32,
@@ -232,6 +217,21 @@
       "salesCount": 1557,
       "seller": "Yoozi 3D",
       "category": "Casa e organização"
+    },
+    {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 23.65,
+      "discountPercent": 28.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/3BACblWMew",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3150,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
     },
     {
       "id": "56867593189",
