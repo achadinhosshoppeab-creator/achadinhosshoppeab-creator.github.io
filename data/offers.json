@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2027-01-02T05:18:47.795Z",
+  "updatedAt": "2027-01-02T05:50:30.237Z",
   "offers": [
+    {
+      "id": "58264924288",
+      "title": "Batom Lip Balm Girl's Night Ruby Rose Linha Blow Hidratante Labial Cremoso Efeito Natural Longa Duração",
+      "price": 15.98,
+      "originalPrice": 22.98,
+      "discountPercent": 30.5,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ah-mr1qs5h5t0ci59",
+      "url": "https://s.shopee.com.br/7pw2RfBWEo",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 601,
+      "seller": "Cat Company",
+      "category": "Beleza",
+      "hot": true
+    },
+    {
+      "id": "57951023705",
+      "title": "Eelhoe Repair Cream B5 40ml Hidratar Nutrir Melhorar A Barreira Da Pele Reparação Cuidados Faciais",
+      "price": 25.14,
+      "originalPrice": 67.95,
+      "discountPercent": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134301-824go-mf3kovy2z6ywbb",
+      "url": "https://s.shopee.com.br/1W1yjKmfy4",
+      "hasVariantPrices": true,
+      "rating": 4.8,
+      "salesCount": 644,
+      "seller": "Choice Oficial",
+      "category": "Beleza",
+      "hot": true
+    },
     {
       "id": "23598365903",
       "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
@@ -58,20 +88,6 @@
       "category": "Moda"
     },
     {
-      "id": "58252737415",
-      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
-      "price": 17.99,
-      "originalPrice": 22.99,
-      "discountPercent": 21.7,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
-      "url": "https://s.shopee.com.br/BWb2SCCmO",
-      "hasVariantPrices": true,
-      "rating": 4.9,
-      "salesCount": 187,
-      "seller": "huanglw738",
-      "category": "Pet e bebê"
-    },
-    {
       "id": "23131712327",
       "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
       "price": 52.99,
@@ -84,8 +100,7 @@
       "salesCount": 4639,
       "official": true,
       "seller": "UP UNDERWEAR",
-      "category": "Moda",
-      "hot": true
+      "category": "Moda"
     },
     {
       "id": "22393516179",
@@ -159,8 +174,7 @@
       "salesCount": 2099,
       "official": true,
       "seller": "Salon Line",
-      "category": "Beleza",
-      "hot": true
+      "category": "Beleza"
     },
     {
       "id": "58266070880",
@@ -248,20 +262,6 @@
       "salesCount": 485,
       "seller": "MAIMEITE.vida",
       "category": "Beleza"
-    },
-    {
-      "id": "23898778140",
-      "title": "Revestimento Ripado Autocolante de EVA Flexivel Rolo",
-      "price": 29.8,
-      "originalPrice": 35.8,
-      "discountPercent": 16.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mseq3ay4iqrrf4",
-      "url": "https://s.shopee.com.br/50bqnMfjHc",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 4496,
-      "seller": "Store Sasaki",
-      "category": "Presentes e papelaria"
     }
   ]
 }
