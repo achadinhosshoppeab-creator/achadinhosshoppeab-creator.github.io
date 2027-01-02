@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:43:33.801Z",
+  "updatedAt": "2027-01-02T01:04:58.605Z",
   "offers": [
     {
       "id": "28895533623",
@@ -46,6 +46,20 @@
       "category": "Beleza"
     },
     {
+      "id": "58257250172",
+      "title": "Principia Kit Hidratação Corporal Dupla c/ Loção Hidratante LH-02 500ml + Creme Hidratante CH-02 454g",
+      "price": 69.99,
+      "originalPrice": 86.39,
+      "discountPercent": 19,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mm0tuogwuebq30",
+      "url": "https://s.shopee.com.br/BWb6k9rlC",
+      "rating": 4.9,
+      "salesCount": 1517,
+      "official": true,
+      "seller": "Principia Skincare",
+      "category": "Beleza"
+    },
+    {
       "id": "55050251437",
       "title": "KIT BODY SPLASH MASCULINO BARBARIUS E MIDTOWN 200ML - PRIMACIAL PERFUME FRESCO AMADEIRADO",
       "price": 60.7,
@@ -58,21 +72,6 @@
       "official": true,
       "seller": "Primacial",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "20998201587",
-      "title": "Relógio Analógico De Parede Rústico Lindo Pêndulo Ativo 38cm Cor Da Estrutura Rustica",
-      "price": 58,
-      "originalPrice": 79.45,
-      "discountPercent": 27,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-      "url": "https://s.shopee.com.br/1qep3ZTHg1",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 813,
-      "seller": "MAGIR MEGA Mix",
-      "category": "Casa e organização",
       "hot": true
     },
     {
@@ -150,6 +149,35 @@
       "category": "Casa e organização"
     },
     {
+      "id": "22098082869",
+      "title": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem De Cama com Bomba Manual Tamanho Grande",
+      "price": 16.95,
+      "originalPrice": 23.65,
+      "discountPercent": 28.3,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
+      "url": "https://s.shopee.com.br/3BACblWMew",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 3150,
+      "seller": "Panda Max Brasil",
+      "category": "Casa e organização",
+      "hot": true
+    },
+    {
+      "id": "40124804295",
+      "title": "Secador Babyliss E Prancha Alisadora Nappo 3 Em 1 60hz 1500w",
+      "price": 159.99,
+      "originalPrice": 199.99,
+      "discountPercent": 20,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfy73psegsud16",
+      "url": "https://s.shopee.com.br/3Vn32iPFd3",
+      "rating": 4.9,
+      "salesCount": 66,
+      "official": true,
+      "seller": "LOI BRASIL",
+      "category": "Beleza"
+    },
+    {
       "id": "56867593189",
       "title": "Queridinhos Brand collection Lançamento Barato Feminino Masculino Original Barato 25 ML",
       "price": 29.19,
@@ -163,20 +191,6 @@
       "seller": "Maibe Imports",
       "category": "Beleza",
       "hot": true
-    },
-    {
-      "id": "58213009667",
-      "title": "MAIMEITE Prancha Cabelo Profissional 230º Chapinha Nano Titanium bivolt",
-      "price": 79.9,
-      "originalPrice": 97.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2hih9mgnb8d6",
-      "url": "https://s.shopee.com.br/4qIR7BlJe0",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 485,
-      "seller": "MAIMEITE.vida",
-      "category": "Beleza"
     },
     {
       "id": "23898778140",
