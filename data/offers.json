@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-02T17:08:51.409Z",
+  "updatedAt": "2027-01-02T17:30:40.865Z",
   "offers": [
+    {
+      "id": "22694874810",
+      "title": "Suporte De Cabeça POV Para Celular GoPro Gravar Vídeos Mãos Livres Lives Tarefas Diárias Vlog Pesca Moto Bike Ajustável",
+      "price": 34.99,
+      "originalPrice": 87.48,
+      "discountPercent": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mx1xvkcbelmra8",
+      "url": "https://s.shopee.com.br/8fVBJe4npP",
+      "rating": 4.9,
+      "salesCount": 50,
+      "seller": "OLIVIO NET",
+      "category": "Eletrônicos",
+      "hot": true
+    },
     {
       "id": "23194335323",
       "title": "kit 2 em 1 Acelerador De Bronze 120ml  + Parafina Bronzeadora RedFour 150g original",
@@ -16,17 +30,18 @@
       "hot": true
     },
     {
-      "id": "18897985217",
-      "title": "Conjunto Infantil Masculino De Verão - Bermuda + Camiseta Dry-Fit Veste 2 a 12 anos",
-      "price": 29.9,
-      "originalPrice": 39.9,
-      "discountPercent": 25.1,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mpjknr5wh7ghd5",
-      "url": "https://s.shopee.com.br/907zYfni8c",
+      "id": "23131712327",
+      "title": "Kit 5 Cuecas Polo Star Boxer Microfibra Confortável Adulto Sortido",
+      "price": 52.99,
+      "originalPrice": 64.9,
+      "discountPercent": 18.4,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboal9oylp5z08",
+      "url": "https://s.shopee.com.br/1BP8EHHSrc",
       "hasVariantPrices": true,
       "rating": 4.9,
-      "salesCount": 5376,
-      "seller": "KJ Company",
+      "salesCount": 4639,
+      "official": true,
+      "seller": "UP UNDERWEAR",
       "category": "Moda",
       "hot": true
     },
@@ -43,21 +58,6 @@
       "salesCount": 1557,
       "seller": "Yoozi 3D",
       "category": "Casa e organização",
-      "hot": true
-    },
-    {
-      "id": "58213009667",
-      "title": "MAIMEITE Prancha Cabelo Profissional 230º Chapinha Nano Titanium bivolt",
-      "price": 79.9,
-      "originalPrice": 97.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2hih9mgnb8d6",
-      "url": "https://s.shopee.com.br/4qIR7BlJe0",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 485,
-      "seller": "MAIMEITE.vida",
-      "category": "Beleza",
       "hot": true
     }
   ]
