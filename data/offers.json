@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-02T11:25:07.944Z",
+  "updatedAt": "2027-01-02T11:46:17.527Z",
   "offers": [
+    {
+      "id": "22694874810",
+      "title": "Suporte De Cabeça POV Para Celular GoPro Gravar Vídeos Mãos Livres Lives Tarefas Diárias Vlog Pesca Moto Bike Ajustável",
+      "price": 34.99,
+      "originalPrice": 87.48,
+      "discountPercent": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mx1xvkcbelmra8",
+      "url": "https://s.shopee.com.br/8fVBJe4npP",
+      "rating": 4.9,
+      "salesCount": 50,
+      "seller": "OLIVIO NET",
+      "category": "Eletrônicos",
+      "hot": true
+    },
     {
       "id": "23598365903",
       "title": "Bota Feminina Lumiss Salto Bloco Baixo Cano Curto Detalhe Metal",
@@ -41,7 +55,21 @@
       "salesCount": 213,
       "official": true,
       "seller": "Lumiss",
-      "category": "Moda",
+      "category": "Moda"
+    },
+    {
+      "id": "58252737415",
+      "title": "Sacola Organizadora A4/A5/A6 Kit 3/5/10 Para Peças Lego Quebra-Cabeça Papéis e Maquiagem - Armazene Tudo",
+      "price": 17.99,
+      "originalPrice": 22.99,
+      "discountPercent": 21.7,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhln7r54m9za6d",
+      "url": "https://s.shopee.com.br/BWb2SCCmO",
+      "hasVariantPrices": true,
+      "rating": 4.9,
+      "salesCount": 187,
+      "seller": "huanglw738",
+      "category": "Pet e bebê",
       "hot": true
     },
     {
@@ -146,35 +174,6 @@
       "salesCount": 1194,
       "seller": "Maibe Imports",
       "category": "Beleza",
-      "hot": true
-    },
-    {
-      "id": "58213009667",
-      "title": "MAIMEITE Prancha Cabelo Profissional 230º Chapinha Nano Titanium bivolt",
-      "price": 79.9,
-      "originalPrice": 97.9,
-      "discountPercent": 18.4,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2hih9mgnb8d6",
-      "url": "https://s.shopee.com.br/4qIR7BlJe0",
-      "hasVariantPrices": true,
-      "rating": 4.8,
-      "salesCount": 485,
-      "seller": "MAIMEITE.vida",
-      "category": "Beleza"
-    },
-    {
-      "id": "23898778140",
-      "title": "Revestimento Ripado Autocolante de EVA Flexivel Rolo",
-      "price": 29.8,
-      "originalPrice": 35.8,
-      "discountPercent": 16.8,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mseq3ay4iqrrf4",
-      "url": "https://s.shopee.com.br/50bqnMfjHc",
-      "hasVariantPrices": true,
-      "rating": 4.7,
-      "salesCount": 4496,
-      "seller": "Store Sasaki",
-      "category": "Presentes e papelaria",
       "hot": true
     }
   ]
